@@ -9,7 +9,8 @@
   // === STRIPE & CERTIFICATE CONFIGURATION ===
   const CONFIG = {
     passingPercent: 80,
-    minExamQuestions: 10,
+    bankPercentRequired: 50,   // Must complete 50% of the unit's full question bank
+    requireExamMode: true,     // Must be taken in Exam Mode (no instant answer hints)
     unitPriceUsd: 10,
     // Live $10 Stripe Payment Link (Digital completion certificate for verified unit quiz mastery)
     stripeUnitPaymentLink: "https://buy.stripe.com/eVqcN785fen2fF198O4sE01",
@@ -171,12 +172,22 @@
     } catch {}
   }
 
+  function getRequiredQuestionCount(unitId) {
+    const unit = UNITS_10.find(u => u.id === unitId);
+    if (!unit) return 25;
+    return Math.ceil((unit.count * CONFIG.bankPercentRequired) / 100);
+  }
+
   // Public API called by quiz.html when a block finishes
   function recordUnitAttempt(unitId, correct, total, mode) {
     const unit = UNITS_10.find(u => u.id === unitId);
     if (!unit || !total) return { eligible: false };
+    const reqQs = getRequiredQuestionCount(unitId);
     const pct = Math.round((correct / total) * 100);
-    const qualified = pct >= CONFIG.passingPercent && total >= Math.min(CONFIG.minExamQuestions, unit.count);
+    const modeOk = !CONFIG.requireExamMode || mode === "exam";
+    const countOk = total >= reqQs;
+    const scoreOk = pct >= CONFIG.passingPercent;
+    const qualified = modeOk && countOk && scoreOk;
     const st = loadCertState();
     const prev = st.passed[unitId];
     if (qualified && (!prev || pct >= prev.score)) {
@@ -198,8 +209,11 @@
       pct,
       unit,
       alreadyIssued: Boolean(st.issued[unitId]),
-      minRequired: CONFIG.minExamQuestions,
-      passingPercent: CONFIG.passingPercent
+      requiredQuestions: reqQs,
+      needExamMode: !modeOk,
+      needMoreQuestions: !countOk,
+      passingPercent: CONFIG.passingPercent,
+      bankPercentRequired: CONFIG.bankPercentRequired
     };
   }
 
@@ -374,14 +388,15 @@
     const rowsHtml = UNITS_10.map((u, idx) => {
       const p = st.passed[u.id];
       const iss = st.issued[u.id];
-      let statusTxt = `Pass a ≥10-question block with ≥${CONFIG.passingPercent}%`;
-      let actionHtml = `<a class="cp-cbtn cp-cbtn-navy" href="quiz.html?system=${encodeURIComponent(u.id)}">Start Unit Quiz →</a>`;
+      const reqQs = getRequiredQuestionCount(u.id);
+      let statusTxt = `Exam Mode: ${reqQs} Qs (50% of ${u.count}-Q bank) • Passing ≥${CONFIG.passingPercent}%`;
+      let actionHtml = `<a class="cp-cbtn cp-cbtn-navy" href="quiz.html?system=${encodeURIComponent(u.id)}&cert=1">🎓 Start ${reqQs}-Q Exam →</a>`;
       if (iss) {
         statusTxt = `✓ Certificate Earned (${iss.score}% • ${iss.date})`;
         const url = buildCertificateUrl({ type: "unit", unitId: u.id, unit: u.name, score: iss.score, date: iss.date, certId: iss.certId });
         actionHtml = `<a class="cp-cbtn cp-cbtn-green" href="${url}" target="_blank" rel="noopener">🖨 Download PDF</a>`;
       } else if (p) {
-        statusTxt = `★ Passed (${p.score}% on ${p.date}) — Ready to Claim`;
+        statusTxt = `★ Passed Exam (${p.score}% on ${p.date}) — Ready to Claim`;
         const lbl = CONFIG.stripeUnitPaymentLink ? `Unlock Certificate ($${CONFIG.unitPriceUsd})` : `Preview Certificate ($${CONFIG.unitPriceUsd} Tier)`;
         actionHtml = `<button class="cp-cbtn cp-cbtn-gold" onclick="window.CLINPHARM_CERTS.issueUnit('${u.id}')">🎓 ${lbl}</button>`;
       }
@@ -518,6 +533,7 @@
   window.CLINPHARM_CERTS = {
     CONFIG,
     UNITS_10,
+    getRequiredQuestionCount,
     openModal: openCertModal,
     recordUnitAttempt,
     syncFromCloud,
