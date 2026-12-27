@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Certificate of Completion | Dr. Khaled Muhsen Hasan</title>
+<style>
+  @page { size: landscape; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0f172a;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #0f2942;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh;
+  }
+  .toolbar {
+    width: 100%;
+    max-width: 1056px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Calibri, Arial, sans-serif;
+  }
+  .toolbar-left { color: #e2e8f0; font-size: 13.5px; font-weight: 600; }
+  .toolbar-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tbtn {
+    padding: 9px 16px;
+    border-radius: 9px;
+    border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .tbtn:hover { background: rgba(255,255,255,0.22); }
+  .tbtn-primary {
+    background: linear-gradient(135deg, #c59b27 0%, #9a7416 100%);
+    border-color: #fde68a;
+    color: #fff;
+  }
+  .tbtn-primary:hover { filter: brightness(1.08); }
+
+  /* Landscape Letter-aspect Executive Certificate (11 x 8.5 in @ 96dpi = 1056 x 816 px) */
+  .cert-sheet {
+    width: 1056px;
+    height: 816px;
+    background: #fffdf7;
+    position: relative;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    padding: 26px;
+    overflow: hidden;
+  }
+  .cert-outer-border {
+    width: 100%;
+    height: 100%;
+    border: 6px solid #0f2942;
+    padding: 8px;
+    position: relative;
+  }
+  .cert-inner-border {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #c59b27;
+    padding: 34px 54px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    position: relative;
+    background:
+      radial-gradient(circle at 50% 42%, rgba(197, 155, 39, 0.06) 0%, rgba(255, 253, 247, 0) 68%);
+  }
+  /* Corner flourishes */
+  .corner {
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    border-color: #6e1e2b;
+    border-style: solid;
+  }
+  .corner.tl { top: 10px; left: 10px; border-width: 4px 0 0 4px; }
+  .corner.tr { top: 10px; right: 10px; border-width: 4px 4px 0 0; }
+  .corner.bl { bottom: 10px; left: 10px; border-width: 0 0 4px 4px; }
+  .corner.br { bottom: 10px; right: 10px; border-width: 0 4px 4px 0; }
+
+  .cert-kicker {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #6e1e2b;
+    margin-bottom: 6px;
+  }
+  .cert-title {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #0f2942;
+    margin: 0;
+    line-height: 1.1;
+  }
+  .cert-sub {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9a7416;
+    margin-top: 8px;
+  }
+  .divider {
+    width: 240px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #c59b27, transparent);
+    margin: 12px auto 4px;
+  }
+
+  .presented-to {
+    font-size: 16px;
+    font-style: italic;
+    color: #475569;
+    margin: 4px 0 2px;
+  }
+  .learner-name {
+    font-size: 40px;
+    font-weight: 700;
+    color: #6e1e2b;
+    margin: 4px 0;
+    padding: 0 24px 6px;
+    border-bottom: 2px solid #cbd5e1;
+    min-width: 420px;
+  }
+  .learner-disc {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #475569;
+    margin-top: 4px;
+    letter-spacing: 0.03em;
+  }
+
+  .cert-body {
+    max-width: 780px;
+    font-size: 17px;
+    line-height: 1.55;
+    color: #1e293b;
+    margin: 6px 0;
+  }
+  .unit-highlight {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f2942;
+    margin: 8px 0 6px;
+  }
+  .score-pill {
+    display: inline-block;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: #ecfdf5;
+    border: 1px solid #86efac;
+    color: #14532d;
+    margin-top: 4px;
+  }
+
+  .cert-footer {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.2fr 0.7fr 1.2fr;
+    align-items: end;
+    gap: 16px;
+    margin-top: 10px;
+  }
+  .sig-block { text-align: center; }
+  .sig-script {
+    font-family: "Brush Script MT", "Segoe Script", "Lucida Handwriting", Georgia, cursive;
+    font-size: 32px;
+    color: #0f2942;
+    line-height: 1.05;
+    margin-bottom: 2px;
+  }
+  .sig-line {
+    border-top: 1.5px solid #0f2942;
+    padding-top: 6px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Calibri, Arial, sans-serif;
+  }
+  .sig-name { font-size: 14px; font-weight: 800; color: #0f2942; }
+  .sig-role { font-size: 11.5px; color: #475569; line-height: 1.35; }
+
+  .seal-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .seal {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fef08a 0%, #c59b27 55%, #854d0e 100%);
+    border: 3px double #fffdf7;
+    box-shadow: 0 4px 14px rgba(133, 77, 14, 0.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fffdf7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Calibri, Arial, sans-serif;
+    font-weight: 900;
+    text-align: center;
+    line-height: 1.1;
+  }
+  .seal-top { font-size: 9px; letter-spacing: 0.14em; }
+  .seal-mid { font-size: 18px; margin: 2px 0; }
+  .seal-bot { font-size: 8.5px; letter-spacing: 0.1em; }
+
+  .meta-block {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Calibri, Arial, sans-serif;
+    text-align: center;
+  }
+  .meta-val { font-size: 13.5px; font-weight: 800; color: #0f2942; }
+  .meta-lbl { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 0.08em; }
+
+  .preview-watermark {
+    display: none;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%) rotate(-24deg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    font-size: 62px;
+    font-weight: 900;
+    color: rgba(110, 30, 43, 0.10);
+    letter-spacing: 0.12em;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+  .cert-sheet.is-preview .preview-watermark { display: block; }
+
+  @media print {
+    body { background: #ffffff; padding: 0; }
+    .toolbar { display: none !important; }
+    .cert-sheet { box-shadow: none; width: 11in; height: 8.5in; }
+  }
+  @media (max-width: 1100px) {
+    .cert-sheet { transform: scale(0.82); transform-origin: top center; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="toolbar-left" id="toolbar-info">Clinical Pharmacology Certificate Preview</div>
+    <div class="toolbar-actions">
+      <a class="tbtn" href="quiz.html">← Back to Practice Quiz</a>
+      <a class="tbtn" href="index.html">🎡 Drug Wheel</a>
+      <button class="tbtn tbtn-primary" onclick="window.print()">🖨 Save as PDF / Print</button>
+    </div>
+  </div>
+
+  <div class="cert-sheet" id="cert-sheet">
+    <div class="cert-outer-border">
+      <div class="cert-inner-border">
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+        <div class="preview-watermark">SAMPLE PREVIEW</div>
+
+        <div>
+          <div class="cert-kicker">Global Clinical Pharmacology Education</div>
+          <h1 class="cert-title" id="c-title">Certificate of Completion</h1>
+          <div class="cert-sub" id="c-sub">Clinical Pharmacology &amp; Therapeutics Mastery Series</div>
+          <div class="divider"></div>
+        </div>
+
+        <div>
+          <div class="presented-to">This certificate is proudly awarded to</div>
+          <div class="learner-name" id="c-name">Learner Name</div>
+          <div class="learner-disc" id="c-disc">Healthcare Graduate Learner</div>
+        </div>
+
+        <div class="cert-body">
+          <span id="c-desc">for successfully completing the Clinical Pharmacology study module and demonstrating mastery on the board-style assessment in</span>
+          <span class="unit-highlight" id="c-unit">Cardiology &amp; Lipids</span>
+          <span class="score-pill" id="c-score">Verified Assessment Score: 92% • Mastery Standard ≥ 80%</span>
+        </div>
+
+        <div class="cert-footer">
+          <div class="sig-block">
+            <div class="sig-script">Khaled Muhsen Hasan</div>
+            <div class="sig-line">
+              <div class="sig-name">Dr. Khaled Muhsen Hasan, MD, MS, PhD</div>
+              <div class="sig-role">Professor of Clinical Pharmacology, Clinical Drug Therapy &amp; Clinical Research</div>
+            </div>
+          </div>
+
+          <div class="seal-wrap">
+            <div class="seal">
+              <div class="seal-top">VERIFIED</div>
+              <div class="seal-mid">★</div>
+              <div class="seal-bot" id="c-seal-bot">UNIT MASTERY</div>
+            </div>
+          </div>
+
+          <div class="meta-block">
+            <div class="meta-val" id="c-date">December 27, 2026</div>
+            <div class="meta-lbl" style="margin-bottom:10px;">Date of Completion</div>
+            <div class="meta-val" id="c-id" style="font-family:monospace;font-size:12.5px;">CP-2026-UNIT-0000</div>
+            <div class="meta-lbl">Certificate Verification ID</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function () {
+  const p = new URLSearchParams(location.search);
+  const type = p.get("type") || "unit";
+  const name = p.get("name") || "Dr. Khaled Muhsen Hasan (Sample Learner)";
+  const disc = p.get("disc") || "Healthcare Graduate Learner";
+  const unit = p.get("unit") || "Cardiology & Lipids";
+  const score = p.get("score") || "90";
+  const dateStr = p.get("date") || new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  const certId = p.get("id") || ("CP-" + new Date().getFullYear() + "-SAMPLE");
+  const isPreview = p.get("preview") === "1";
+
+  document.getElementById("c-name").textContent = name;
+  document.getElementById("c-disc").textContent = disc;
+  document.getElementById("c-date").textContent = dateStr;
+  document.getElementById("c-id").textContent = certId;
+
+  if (type === "comprehensive") {
+    document.getElementById("c-title").textContent = "Comprehensive Certificate of Completion";
+    document.getElementById("c-sub").textContent = "Full 10-Unit Clinical Pharmacology Mastery Honor";
+    document.getElementById("c-desc").textContent =
+      "for successfully earning all 10 Clinical Pharmacology Unit Certificates and demonstrating comprehensive therapeutic mastery across the entire curriculum:";
+    document.getElementById("c-unit").textContent =
+      "Comprehensive Clinical Pharmacology (All 10 Core Units • 1,094-Question Bank)";
+    document.getElementById("c-score").textContent =
+      "All 10 Core Units Completed • Average Verified Score: " + score + "%";
+    document.getElementById("c-seal-bot").textContent = "ALL 10 UNITS";
+    document.title = "Comprehensive Certificate of Completion | Dr. Khaled Muhsen Hasan";
+  } else {
+    document.getElementById("c-unit").textContent = unit;
+    document.getElementById("c-score").textContent =
+      "Verified Assessment Score: " + score + "% • Passing Mastery Standard ≥ 80%";
+    document.title = unit + " — Certificate of Completion | Dr. Khaled Muhsen Hasan";
+  }
+
+  if (isPreview) {
+    document.getElementById("cert-sheet").classList.add("is-preview");
+    document.getElementById("toolbar-info").textContent =
+      "Faculty / Sample Preview Mode — Click 'Save as PDF / Print' to inspect PDF output.";
+  } else {
+    document.getElementById("toolbar-info").textContent =
+      "Verified Certificate Ready — Click 'Save as PDF / Print' (choose Landscape, Background Graphics ON).";
+  }
+})();
+</script>
+</body>
+</html>

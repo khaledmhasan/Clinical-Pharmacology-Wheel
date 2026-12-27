@@ -1,0 +1,1060 @@
+# 50 High-Yield PANCE-Style Clinical Pharmacology Questions
+# 25 Antifungal Drugs + 25 Antiviral Drugs (all 5-option A-E clinical vignettes with full teaching rationales)
+# Grounded 100% in Dr. Khaled M. Hasan's uploaded Antifungal Drugs (25 slides)
+# and Antiviral Drugs.2025.Dr.Hasan.V6.pptx (54 slides) lectures.
+
+LECTURE_ID_QUESTIONS = [
+    # ==================== ANTIFUNGAL DRUGS (25) ====================
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A clinical pharmacology student reviewing systemic mycoses asks why antibacterial drugs are ineffective against Candida and Aspergillus while antifungal agents achieve selective toxicity against fungi relative to human cells. Which structural difference best explains selective antifungal targeting?",
+        "options": [
+            "Fungal cell walls contain peptidoglycan, and fungal membranes contain cholesterol",
+            "Fungal cell walls contain chitin and beta-(1,3)-D-glucan, and fungal cell membranes contain ergosterol rather than cholesterol",
+            "Fungal cells lack a cell wall and rely solely on mammalian cholesterol for membrane integrity",
+            "Fungal membranes contain lipopolysaccharide (LPS) targeted directly by azoles",
+            "Fungi use reverse transcriptase to synthesize ergosterol"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Fungi possess rigid cell walls made primarily of chitin and beta-(1,3)-D-glucan rather than bacterial peptidoglycan, and fungal cell membranes contain ergosterol instead of human cholesterol. Polyenes, azoles, and allylamines exploit ergosterol, whereas echinocandins inhibit beta-(1,3)-D-glucan synthesis.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 1,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 46-year-old immunocompromised man is hospitalized with life-threatening cryptococcal meningitis and started on intravenous conventional amphotericin B. Which mechanism of action explains the broad-spectrum fungicidal activity of amphotericin B?",
+        "options": [
+            "Binds ergosterol in the fungal cell membrane to form pores, causing leakage of intracellular electrolytes and cell death",
+            "Inhibits fungal C-14 alpha-demethylase (CYP450) to block conversion of lanosterol to ergosterol",
+            "Inhibits synthesis of beta-(1,3)-D-glucan in the fungal cell wall",
+            "Inhibits fungal squalene epoxidase to deplete membrane ergosterol",
+            "Disrupts fungal mitotic spindles to arrest mitosis"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Amphotericin B is a polyene antifungal that binds directly to ergosterol in fungal cell membranes, forming transmembrane pores that leak electrolytes and intracellular contents, causing cell death.\n\nWhy the others are incorrect:\n- B describes azoles (fluconazole, itraconazole, voriconazole, ketoconazole).\n- C describes echinocandins (caspofungin, anidulafungin).\n- D describes allylamines (terbinafine, naftifine).\n- E describes griseofulvin.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 2,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 54-year-old woman receiving intravenous conventional amphotericin B for invasive candidemia develops fever, chills, rising serum creatinine, hypokalemia, hypomagnesemia, and normocytic anemia. Which strategy is most appropriate to reduce amphotericin B-induced nephrotoxicity?",
+        "options": [
+            "Administering amphotericin B orally instead of intravenously",
+            "Combining amphotericin B with ketoconazole to reduce the required dose",
+            "Pre-infusion hydration with intravenous normal saline and/or switching to a liposomal formulation (AmBisome)",
+            "Co-administering loop diuretics immediately before each infusion",
+            "Alkalinizing the urine with sodium bicarbonate"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Dose-related nephrotoxicity (renal tubular acidosis, hypokalemia, hypomagnesemia, and anemia from decreased erythropoietin production) is a hallmark toxicity of conventional amphotericin B. Pre-infusion IV normal saline hydration and switching to a lipid or liposomal preparation (such as AmBisome) markedly decrease renal accumulation and nephrotoxicity while preserving efficacy.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 3,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 62-year-old man scheduled for his first intravenous infusion of conventional amphotericin B for disseminated coccidioidomycosis is at high risk for acute infusion-related reactions (fever, chills, rigors, muscle spasms, vomiting, headache, and hypotension). Which premedication regimen is classically administered to attenuate these reactions?",
+        "options": [
+            "Beta-blockers and ACE inhibitors",
+            "Protamine sulfate and vitamin K",
+            "N-acetylcysteine and atropine",
+            "Antihistamines and glucocorticoids",
+            "Oral ketoconazole and antacids"
+        ],
+        "correct": [3],
+        "rationale": "Correct Answer: D. Acute infusion-related reactions to conventional amphotericin B ('shake and bake': fever, chills, muscle spasms, vomiting, headache, hypotension) are minimized by premedication with antihistamines and glucocorticoids (as well as antipyretics and switching to liposomal formulations).",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 4,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 59-year-old febrile neutropenic patient with underlying stage 3 chronic kidney disease requires empirical systemic polyene therapy. Based on comparative clinical trial evidence (Study 94-0-002), why is liposomal amphotericin B (AmBisome) preferred over conventional amphotericin B deoxycholate in this patient?",
+        "options": [
+            "Liposomal packaging permits once-daily oral tablet administration",
+            "Liposomal packaging reduces drug delivery to renal tubules, producing significantly lower nephrotoxicity and infusion-related toxicity with comparable efficacy",
+            "Liposomal amphotericin B eliminates the need to monitor serum potassium or magnesium",
+            "Liposomal amphotericin B acts by inhibiting fungal squalene epoxidase rather than binding ergosterol",
+            "Liposomal amphotericin B is exclusively active against superficial dermatophytes"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Lipid-associated and liposomal formulations (such as AmBisome) alter tissue distribution, markedly lowering renal exposure, serum creatinine doubling, and acute infusion reactions compared with conventional amphotericin B deoxycholate while maintaining antifungal efficacy. They remain IV-only and bind ergosterol.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 5,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 33-year-old humanitarian worker returns from East Africa with prolonged fever, massive hepatosplenomegaly, pancytopenia, and bone marrow aspirate confirming visceral leishmaniasis (Kala-azar). Which systemic antifungal agent is also a drug of choice for this life-threatening protozoal infection?",
+        "options": [
+            "Amphotericin B (liposomal)",
+            "Terbinafine",
+            "Griseofulvin",
+            "Caspofungin",
+            "Nystatin"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. In addition to life-threatening systemic mycoses (cryptococcal meningitis, invasive candidemia, invasive aspergillosis), amphotericin B—particularly liposomal amphotericin B—is a drug of choice for visceral leishmaniasis (Kala-azar).",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 6,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 38-year-old man with advanced HIV and cryptococcal meningitis is started on induction therapy with intravenous amphotericin B plus oral flucytosine (5-FC). Why are these two agents synergistic, and which major adverse effect of flucytosine requires close laboratory monitoring?",
+        "options": [
+            "Flucytosine blocks renal clearance of amphotericin B; monitor for severe hypertension",
+            "Amphotericin B activates hepatic CYP450 conversion of 5-FC; monitor for gynecomastia",
+            "Amphotericin B increases fungal membrane permeability to enhance 5-FC entry; monitor for reversible bone marrow suppression (neutropenia, thrombocytopenia)",
+            "Both drugs inhibit beta-(1,3)-D-glucan synthase; monitor for histamine-mediated flushing",
+            "Flucytosine chelates ergosterol in the gut; monitor for transient color-vision changes"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Amphotericin B forms membrane pores and increases fungal permeability, allowing greater intracellular accumulation of flucytosine (5-FC). Flucytosine causes reversible, dose-related bone marrow depression (neutropenia, thrombocytopenia), hepatic dysfunction, and GI distress, requiring CBC and renal/hepatic monitoring.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 7,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 41-year-old man receiving flucytosine (5-FC) for severe systemic candidiasis asks how this antimetabolite kills fungal cells without immediately destroying healthy human tissues. Which fungal-specific pathway accounts for flucytosine's mechanism and selectivity?",
+        "options": [
+            "Uptake via fungal cytosine permease and conversion by fungal cytosine deaminase to 5-fluorouracil (5-FU) and 5-FdUMP, inhibiting thymidylate synthase",
+            "Direct covalent binding to fungal ergosterol to form aqueous membrane channels",
+            "Competitive inhibition of fungal C-14 alpha-demethylase within the endoplasmic reticulum",
+            "Direct inhibition of fungal beta-(1,3)-D-glucan synthase in the cell wall",
+            "Disruption of fungal microtubules during metaphase mitosis"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Flucytosine enters fungal cells via cytosine permease and is converted by fungal cytosine deaminase into 5-fluorouracil (5-FU) and subsequently 5-FdUMP, inhibiting thymidylate synthase and disrupting fungal DNA and RNA synthesis. Human cells lack cytosine deaminase, conferring selective toxicity (though gut flora conversion and high levels can still cause marrow toxicity).",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 8,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 55-year-old agricultural worker with chronic subcutaneous chromoblastomycosis and stage 3 chronic kidney disease (eGFR 38 mL/min) is evaluated for combination therapy with flucytosine plus itraconazole. Which pharmacokinetic property of flucytosine is critical to manage in this patient?",
+        "options": [
+            "Flucytosine is cleared almost exclusively by biliary secretion and needs no renal adjustment",
+            "Flucytosine cannot cross the blood-brain barrier and has negligible CSF penetration",
+            "Flucytosine is excreted unchanged by glomerular filtration, requiring dose reduction in renal impairment to prevent marrow toxicity",
+            "Flucytosine must be administered exclusively as a topical nail lacquer",
+            "Flucytosine requires a high-fat meal and high gastric pH for oral absorption"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Flucytosine is well absorbed orally, penetrates the CSF very well, and is excreted primarily by glomerular filtration; therefore, dose adjustment is mandatory in renal impairment to prevent drug accumulation and severe bone marrow suppression. Clinically, flucytosine is combined with itraconazole for chromoblastomycosis and with amphotericin B for candidiasis and cryptococcosis.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 9,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 49-year-old man treated with an oral systemic azole antifungal develops bilateral gynecomastia, decreased libido, and an elevated INR while taking warfarin. His pharmacist also notes that antacids reduce the oral absorption of this antifungal. Which medication was most likely prescribed?",
+        "options": [
+            "Fluconazole",
+            "Ketoconazole",
+            "Caspofungin",
+            "Terbinafine",
+            "Nystatin"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Ketoconazole inhibits human steroid synthesis (decreasing testosterone and cortisol production), causing endocrine adverse effects including gynecomastia, decreased libido, and menstrual irregularities. It also potently inhibits hepatic CYP450 enzymes (increasing warfarin and cyclosporine levels) and requires an acidic gastric environment for oral absorption (impaired by antacids, H2 blockers, and PPIs).",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 10,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 32-year-old hospitalized patient with disseminated fungal infection is receiving intravenous amphotericin B. A resident proposes adding oral ketoconazole to broaden coverage. Why is combining ketoconazole with amphotericin B contraindicated, and what is another key contraindication to systemic ketoconazole?",
+        "options": [
+            "Ketoconazole depletes fungal membrane ergosterol—the exact binding target of amphotericin B—resulting in pharmacologic antagonism; ketoconazole is also contraindicated in pregnancy",
+            "Amphotericin B induces CYP3A4 metabolism of ketoconazole, causing immediate treatment failure; contraindicated in hypertension",
+            "Both drugs chelate dietary calcium and cause tooth discoloration; contraindicated in elderly men",
+            "Ketoconazole directly precipitates amphotericin B in the urinary bladder; contraindicated in asthma",
+            "Ketoconazole selectively covers Aspergillus while amphotericin B covers only dermatophytes"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Azoles such as ketoconazole block C-14 alpha-demethylase and deplete ergosterol in the fungal membrane, which removes the target required for amphotericin B pore formation and reduces amphotericin B activity. Ketoconazole is also ineffective against Aspergillus and is contraindicated in pregnancy (teratogenic) and significant hepatic disease.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 11,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 41-year-old man on omeprazole for GERD requires long-term oral step-down consolidation therapy for Cryptococcus neoformans meningitis. Which triazole is preferred because it achieves excellent CSF penetration, has oral absorption independent of gastric acidity, and lacks ketoconazole's endocrine adverse effects?",
+        "options": [
+            "Ketoconazole",
+            "Griseofulvin",
+            "Fluconazole",
+            "Caspofungin",
+            "Nystatin"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Fluconazole achieves excellent cerebrospinal fluid (CSF) penetration, exhibits oral absorption completely independent of gastric pH (unaffected by PPIs/antacids), and does not inhibit human steroidogenesis. It is a drug of choice for Cryptococcus neoformans, candidemia, and coccidioidomycosis.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 12,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 29-year-old woman undergoing allogeneic bone marrow transplantation receives prophylactic antifungal therapy to prevent invasive Candida infections. Which drug is classically indicated for antifungal prophylaxis in bone marrow transplant recipients, requires renal dose adjustment, and must be avoided during pregnancy due to teratogenicity?",
+        "options": [
+            "Nystatin oral suspension",
+            "Fluconazole",
+            "Griseofulvin",
+            "Tolnaftate",
+            "Terbinafine"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Fluconazole is widely used for antifungal prophylaxis in bone marrow transplant recipients, is excreted primarily unchanged via the kidneys (requiring dose reduction in renal dysfunction), and is teratogenic (avoid in pregnancy).",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 13,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 44-year-old man with HIV/AIDS living in the Ohio River Valley is diagnosed with non-life-threatening disseminated histoplasmosis. Which broad-spectrum oral triazole replaced ketoconazole and serves as a drug of choice for blastomycosis, sporotrichosis, paracoccidioidomycosis, and AIDS-associated histoplasmosis?",
+        "options": [
+            "Nystatin",
+            "Griseofulvin",
+            "Terbinafine",
+            "Itraconazole (Sporanox)",
+            "Flucytosine monotherapy"
+        ],
+        "correct": [3],
+        "rationale": "Correct Answer: D. Oral itraconazole has a broader antifungal spectrum and fewer endocrine adverse effects than ketoconazole, making it a drug of choice for blastomycosis, sporotrichosis, paracoccidioidomycosis, and AIDS-associated histoplasmosis. It should be avoided in pregnancy.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 14,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 64-year-old man with lymphocutaneous sporotrichosis is started on oral itraconazole. His chronic medications include simvastatin, warfarin, and quinidine. Which drug-interaction consequence must the clinician anticipate?",
+        "options": [
+            "Itraconazole induces CYP450 enzymes, reducing serum levels of warfarin and statins",
+            "Itraconazole inhibits hepatic CYP450 enzymes, markedly increasing plasma levels and toxicity risk of statins (myopathy/rhabdomyolysis), warfarin (bleeding), and quinidine (QT prolongation/arrhythmia)",
+            "Itraconazole has no hepatic metabolism and zero clinically relevant CYP450 drug interactions",
+            "Itraconazole chelates simvastatin in the stomach, preventing statin absorption",
+            "Itraconazole enhances renal excretion of quinidine and warfarin"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Itraconazole is a potent CYP3A4/CYP450 inhibitor that impairs hepatic clearance of statins (risk of severe myopathy/rhabdomyolysis), anticoagulants such as warfarin (supratherapeutic INR/bleeding), and antiarrhythmics such as quinidine (QT prolongation/torsades). Medication reconciliation and dose adjustments or substitutions are essential.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 15,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 61-year-old man with acute myeloid leukemia develops invasive pulmonary aspergillosis. Shortly after starting his first-line broad-spectrum oral triazole antifungal, he reports transient blurred vision, photophobia, and altered color perception after each dose. Which antifungal is he taking?",
+        "options": [
+            "Fluconazole",
+            "Flucytosine",
+            "Terbinafine",
+            "Amphotericin B",
+            "Voriconazole (Vfend)"
+        ],
+        "correct": [4],
+        "rationale": "Correct Answer: E. Voriconazole (Vfend) is a broad-spectrum triazole and the first-line agent of choice for invasive aspergillosis. Its signature adverse effect—distinct from other azoles—is reversible, transient visual disturbance (blurred vision, altered color perception, photophobia) occurring shortly after dosing.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 16,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 58-year-old ICU patient intolerant of amphotericin B is started on caspofungin for invasive candidiasis. Which statement accurately describes the mechanism of action and route of administration of caspofungin?",
+        "options": [
+            "Inhibits beta-(1,3)-D-glucan synthesis in the fungal cell wall; must be administered intravenously because it is ineffective orally",
+            "Binds ergosterol to form membrane pores; administered as an oral suspension only",
+            "Inhibits fungal squalene epoxidase; administered as a once-daily oral tablet",
+            "Inhibits C-14 alpha-demethylase; achieves high oral bioavailability independent of stomach acid",
+            "Disrupts fungal mitotic spindles; requires a high-fat meal for oral absorption"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Caspofungin (Cancidas) and anidulafungin are echinocandins that inhibit synthesis of beta-(1,3)-D-glucan, causing osmotic instability, cell wall lysis, and fungal death. They are active against Candida and Aspergillus species and must be given intravenously (ineffective orally).",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 17,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 65-year-old man receiving intravenous anidulafungin for severe Candida glabrata fungemia develops flushing, pruritus, rash, and local venous phlebitis during infusion. What best explains these symptoms and the spectrum of echinocandins?",
+        "options": [
+            "Histamine-mediated flushing and infusion-site reactions; echinocandins cover Candida and Aspergillus species",
+            "Direct inhibition of adrenal cortisol synthesis; echinocandins cover Cryptococcus neoformans as first-line",
+            "Renal tubular potassium wasting; echinocandins cover only superficial tinea pedis",
+            "CNS serotonin syndrome; echinocandins cover only dimorphic endemic fungi",
+            "Direct visual retinal toxicity; echinocandins are active only against Mucorales"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Echinocandins (caspofungin, anidulafungin) are generally well tolerated compared with amphotericin B, with characteristic adverse effects including fever, rash, phlebitis at the infusion site, and histamine-mediated flushing (especially if infused too rapidly). Their primary clinical spectrum is Candida and Aspergillus species.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 18,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 52-year-old man presents with thickened, discolored toenails confirmed on KOH prep and culture to be dermatophyte onychomycosis. Which oral antifungal is the drug of choice because it is fungicidal via squalene epoxidase inhibition and typically cures nail infection in ~3 months?",
+        "options": [
+            "Nystatin",
+            "Caspofungin",
+            "Terbinafine (Lamisil)",
+            "Flucytosine",
+            "Amphotericin B"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Terbinafine (Lamisil) is an allylamine and the drug of choice for dermatophytoses and onychomycosis. It inhibits fungal squalene epoxidase (causing toxic squalene accumulation and ergosterol depletion), is primarily fungicidal, deposits in skin and nails, and requires a much shorter ~3-month regimen than griseofulvin.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 19,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 31-year-old postpartum woman who is actively breastfeeding requests oral terbinafine for persistent toenail onychomycosis. Which pharmacokinetic and safety counseling point is most accurate for oral terbinafine?",
+        "options": [
+            "It has a half-life of 2 hours and is completely absent from breast milk",
+            "It is highly lipophilic with a prolonged half-life (200–400 hours), accumulates in skin, nails, fat, and breast milk (avoid in nursing mothers), and carries rare risks of hepatotoxicity and neutropenia",
+            "It is cleared solely by exhalation and requires no baseline liver assessment",
+            "It is contraindicated in dermatophytes because it only treats invasive Aspergillus",
+            "It causes severe adrenal insufficiency and gynecomastia in women"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Terbinafine is highly protein-bound and lipophilic, accumulating in skin, nails, adipose tissue, and breast milk with a very long terminal half-life of 200–400 hours. Therefore, it should NOT be given to nursing mothers, and clinicians should monitor for rare but serious hepatotoxicity (check baseline LFTs) and neutropenia.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 20,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 57-year-old man taking warfarin for atrial fibrillation is prescribed oral griseofulvin for a refractory dermatophyte infection. Which counseling instructions are most accurate?",
+        "options": [
+            "Take on an empty stomach with antacids; griseofulvin inhibits CYP450 and increases warfarin levels",
+            "It is fungicidal and cures toenail onychomycosis in 14 days",
+            "Take with a high-fat meal to enhance absorption, avoid alcohol (potentiates intoxication), and monitor INR closely because griseofulvin induces hepatic CYP450 enzymes",
+            "It inhibits fungal beta-(1,3)-D-glucan synthesis and has no significant drug interactions",
+            "It is excreted unchanged in urine and has no effect on hepatic metabolism"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Griseofulvin absorption is substantially improved by high-fat meals. It induces hepatic CYP450 enzymes (accelerating warfarin clearance and lowering INR, risking thrombosis) and potentiates the intoxicating effects of alcohol (alcohol warning).",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 21,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 48-year-old man asks why oral terbinafine has largely replaced oral griseofulvin for dermatophyte infections of the nails. Which comparison accurately distinguishes griseofulvin from terbinafine?",
+        "options": [
+            "Griseofulvin is fungistatic, disrupts fungal mitotic spindles, deposits in newly synthesized keratin, and requires 6–12 months of therapy, whereas terbinafine is fungicidal and typically requires ~3 months",
+            "Griseofulvin is fungicidal and works in 2 weeks, whereas terbinafine is fungistatic and requires 12 months",
+            "Griseofulvin inhibits beta-(1,3)-D-glucan synthase, whereas terbinafine inhibits cytosine deaminase",
+            "Griseofulvin is given intravenously for systemic aspergillosis, whereas terbinafine is topical-only",
+            "Both agents are polyenes that form pores in fungal membranes"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Griseofulvin is fungistatic—it binds tubulin to disrupt the fungal mitotic spindle and accumulates in newly formed keratin-containing tissues, meaning therapy must continue for 6–12 months until infected nail/skin grows out. Terbinafine is fungicidal (squalene epoxidase inhibitor) with superior cure rates in ~3 months.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 22,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 68-year-old man with COPD using inhaled fluticasone develops white, scrapable buccal plaques diagnosed as oral candidiasis (thrush) and is prescribed nystatin oral suspension ('swish and swallow'). Why is nystatin safe for oral use despite sharing the same polyene mechanism as amphotericin B?",
+        "options": [
+            "It is rapidly degraded into inactive amino acids by salivary amylase",
+            "It selectively targets human cholesterol rather than fungal ergosterol",
+            "It is cleared exclusively by the lungs before reaching the kidneys",
+            "It has minimal gastrointestinal absorption and is excreted nearly completely unchanged in the feces, avoiding systemic toxicity",
+            "It acts exclusively against dermatophytes and has no activity against Candida"
+        ],
+        "correct": [3],
+        "rationale": "Correct Answer: D. Nystatin is a polyene structurally related to amphotericin B that binds fungal ergosterol and disrupts membrane integrity. Because it is too toxic for parenteral administration, it is limited to topical and oral 'swish and swallow' therapy for mucocutaneous Candida—it has negligible GI absorption and is excreted unchanged in feces.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 23,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 66-year-old woman on stable warfarin therapy for a mechanical mitral valve uses over-the-counter intravaginal miconazole cream for vulvovaginal candidiasis. One week later she develops ecchymoses and an INR of 6.8. What best explains this adverse event?",
+        "options": [
+            "Miconazole induces hepatic CYP450 enzymes, accelerating warfarin clearance",
+            "Miconazole potently inhibits hepatic warfarin metabolism (CYP2C9), elevating INR and bleeding risk even with topical or intravaginal application",
+            "Miconazole directly chelates vitamin K in the intestinal lumen",
+            "Miconazole irreversibly acetylates platelet COX-1",
+            "Miconazole causes acute bone marrow aplasia and severe thrombocytopenia"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Miconazole is a potent CYP2C9 inhibitor that significantly impairs warfarin metabolism and can trigger supratherapeutic INRs and serious bleeding even after topical or intravaginal administration. Patients on warfarin should avoid miconazole and use safer alternatives with close INR monitoring.",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 24,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antifungal Drugs",
+        "wheelClassId": "antifungals_lecture",
+        "type": "mcq",
+        "stem": "A 36-year-old woman presents with uncomplicated vulvovaginal candidiasis, while her husband asks about topical prescription options for mild localized toenail onychomycosis without systemic drug interactions. Which statement accurately summarizes topical cutaneous antifungal therapy?",
+        "options": [
+            "Topical azoles (clotrimazole, miconazole, butoconazole, terconazole) have efficacy comparable to nystatin for vulvar candidiasis, while ciclopirox, efinaconazole, and tavaborole are topical options for localized nail onychomycosis",
+            "Topical azoles are completely ineffective against Candida and treat only systemic aspergillosis",
+            "Nystatin cream is the first-line topical agent for dermatophyte onychomycosis",
+            "Caspofungin and amphotericin B are the preferred over-the-counter creams for vulvovaginal candidiasis",
+            "Topical terbinafine is contraindicated for tinea pedis and tinea cruris"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Topical azoles (clotrimazole, miconazole, butoconazole, terconazole) demonstrate efficacy comparable to topical nystatin for vulvovaginal candidiasis (with minor local irritation as the main ADR). For mild-to-moderate localized onychomycosis where systemic therapy is avoided, topical agents include ciclopirox (Penlac), efinaconazole (Jublia), and tavaborole (Kerydin).",
+        "sourceForm": "Dr. Hasan Lecture — Antifungal Drugs",
+        "cohort": "2025",
+        "sourceRow": 25,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+
+    # ==================== ANTIVIRAL DRUGS (25) ====================
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 34-year-old man presents within 24 hours of developing painful dermatomal vesicles of herpes zoster (shingles). His clinician prescribes oral valacyclovir (Valtrex) rather than oral acyclovir (Zovirax). What is the primary pharmacokinetic advantage of valacyclovir?",
+        "options": [
+            "It is available exclusively as a single intravenous bolus",
+            "It is an oral prodrug of acyclovir with much higher oral bioavailability (~55% vs 10–20%), allowing less frequent dosing",
+            "It bypasses viral thymidine kinase activation and treats acyclovir-resistant HSV",
+            "It inhibits viral neuraminidase rather than viral DNA polymerase",
+            "It has a half-life of 40–60 days allowing once-monthly dosing"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Valacyclovir is the L-valyl ester oral prodrug of acyclovir. Oral acyclovir has low bioavailability (~10–20%) requiring 2–5 daily doses, whereas valacyclovir achieves ~55% oral bioavailability, enabling far more convenient dosing (e.g., TID for zoster, BID for HSV). Note that valacyclovir has no IV formulation.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 26,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 52-year-old man is brought to the emergency department with fever, acute confusion, temporal lobe seizures, and CSF PCR positive for herpes simplex virus (HSV) encephalitis. Which antiviral regimen is the standard of care?",
+        "options": [
+            "Intravenous acyclovir",
+            "Oral valacyclovir",
+            "Topical penciclovir cream",
+            "Oral oseltamivir",
+            "Oral famciclovir"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Severe HSV and VZV infections—including herpes encephalitis, neonatal HSV infection, and severe/disseminated VZV—require intravenous (IV) acyclovir (typically 5–10 mg/kg IV every 8 hours). Valacyclovir and famciclovir are oral-only prodrugs, and penciclovir is topical-only.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 27,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 26-year-old woman with recurrent herpes labialis (cold sores) is prescribed topical penciclovir (Denavir) cream, while another patient receives oral famciclovir (Famvir) for acute genital herpes. What is the pharmacologic relationship between these two agents?",
+        "options": [
+            "Penciclovir is the oral prodrug converted into famciclovir",
+            "Both are pyrophosphate analogs reserved exclusively for acyclovir-resistant CMV",
+            "Famciclovir is the oral prodrug that is converted in vivo into the active antiviral penciclovir",
+            "Famciclovir is a neuraminidase inhibitor whereas penciclovir is a protease inhibitor",
+            "Penciclovir is administered intravenously for chronic hepatitis B"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Penciclovir (Denavir) is an active guanine analog used topically for HSV cold sores (minimal systemic absorption). Famciclovir (Famvir) is the oral prodrug of penciclovir used to treat HSV, genital herpes, and VZV (herpes zoster) by inhibiting viral DNA synthesis.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 28,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 42-year-old immunocompromised man with HIV develops persistent mucocutaneous HSV lesions that fail to respond to intravenous acyclovir due to a viral thymidine kinase mutation. Which intravenous antiviral is the preferred alternative because it is a pyrophosphate analog that directly inhibits viral DNA polymerase?",
+        "options": [
+            "Valacyclovir",
+            "Famciclovir",
+            "Foscarnet (Foscavir)",
+            "Oseltamivir",
+            "Penciclovir"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Foscarnet (Foscavir) is a phosphonoformate pyrophosphate analog that directly inhibits viral DNA polymerase without requiring viral thymidine kinase phosphorylation. It is the preferred alternative for acyclovir-resistant HSV/VZV and ganciclovir-resistant CMV infections.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 29,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 50-year-old kidney transplant recipient requires oral outpatient prophylaxis and therapy for cytomegalovirus (CMV) infection. Which medication is the oral prodrug of ganciclovir specifically indicated for CMV infections?",
+        "options": [
+            "Valganciclovir (Valcyte)",
+            "Valacyclovir (Valtrex)",
+            "Famciclovir (Famvir)",
+            "Cidofovir (Vistide)",
+            "Penciclovir (Denavir)"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Valganciclovir (Valcyte) is the oral prodrug of ganciclovir (Cytovene), a synthetic guanine analog that inhibits viral DNA polymerase for treatment and prophylaxis of CMV infections in immunocompromised and transplant patients.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 30,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 39-year-old patient with advanced HIV/AIDS develops sight-threatening cytomegalovirus (CMV) retinitis that cannot be managed with ganciclovir. Which synthetic nucleotide analog of cytosine is indicated for CMV retinitis in immunocompromised HIV/AIDS patients?",
+        "options": [
+            "Oseltamivir (Tamiflu)",
+            "Sofosbuvir (Sovaldi)",
+            "Lamivudine (Epivir)",
+            "Cidofovir (Vistide)",
+            "Maraviroc"
+        ],
+        "correct": [3],
+        "rationale": "Correct Answer: D. Cidofovir (Vistide) is a synthetic monophosphate nucleotide analog of cytosine indicated for CMV retinitis in HIV/AIDS and immunocompromised patients. Because it already carries a phosphate group, it bypasses initial viral kinase activation.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 31,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 29-year-old woman with moderate persistent asthma presents within 24 hours of fever, myalgias, and a positive rapid influenza A test. Which influenza antiviral is CONTRAINDICATED in this patient because of the risk of severe bronchospasm?",
+        "options": [
+            "Oseltamivir (Tamiflu)",
+            "Zanamivir (Relenza)",
+            "Peramivir (Rapivab)",
+            "Baloxavir marboxil (Xofluza)",
+            "Remdesivir"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Zanamivir (Relenza) is an orally inhaled powder neuraminidase inhibitor that can precipitate serious bronchospasm and is NOT recommended in patients with underlying asthma or COPD. Oral oseltamivir, IV peramivir, and oral baloxavir avoid inhaled airway irritation.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 32,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 27-year-old woman in her second trimester of pregnancy tests positive for influenza A within 20 hours of symptom onset. Which neuraminidase inhibitor is the preferred oral antiviral because it is widely available, well-tolerated, and safe for use in pregnant women and children?",
+        "options": [
+            "Zanamivir (Relenza)",
+            "Cidofovir (Vistide)",
+            "Ribavirin",
+            "Oseltamivir (Tamiflu)",
+            "Foscarnet (Foscavir)"
+        ],
+        "correct": [3],
+        "rationale": "Correct Answer: D. Oseltamivir (Tamiflu) is an oral neuraminidase inhibitor that is first-line for acute influenza in pregnant women and children. Common adverse effects include mild GI upset (nausea, vomiting, diarrhea). Ribavirin (C) is strongly teratogenic.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 33,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 74-year-old man is hospitalized with severe influenza A pneumonia and intractable vomiting, leaving him unable to tolerate oral or inhaled medications. Which intravenous neuraminidase inhibitor is specifically suited for this clinical scenario?",
+        "options": [
+            "Peramivir (Rapivab)",
+            "Zanamivir (Relenza)",
+            "Baloxavir marboxil (Xofluza)",
+            "Valacyclovir (Valtrex)",
+            "Entecavir (Baraclude)"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Peramivir (Rapivab) is an intravenous neuraminidase inhibitor suited for hospitalized patients or individuals unable to tolerate oral (oseltamivir, baloxavir) or inhaled (zanamivir) influenza antivirals.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 34,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 36-year-old otherwise healthy adult tests positive for acute influenza B within 30 hours of symptom onset and requests a single-dose oral therapy. The clinician prescribes baloxavir marboxil (Xofluza). What is its mechanism of action?",
+        "options": [
+            "Neuraminidase inhibitor preventing viral release from host cells",
+            "Cap-dependent endonuclease inhibitor blocking viral mRNA synthesis",
+            "Viral DNA polymerase chain terminator",
+            "HIV integrase strand transfer inhibitor",
+            "NS3/4A viral protease inhibitor"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Baloxavir marboxil (Xofluza) is an oral, single-dose cap-dependent endonuclease inhibitor that halts influenza viral mRNA synthesis early in replication (and has strong activity against influenza B). By contrast, oseltamivir, zanamivir, and peramivir inhibit viral neuraminidase.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 35,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 63-year-old man with chronic hepatitis B virus (HBV) infection, stage 3 chronic kidney disease, and osteopenia is transitioned off tenofovir disoproxil fumarate (TDF, Viread). Which alternative tenofovir formulation provides equivalent HBV DNA polymerase inhibition with significantly less renal and bone toxicity?",
+        "options": [
+            "Adefovir (Hepsera)",
+            "Lamivudine (Epivir-HBV)",
+            "Tenofovir alafenamide (TAF, Vemlidy)",
+            "Telbivudine (Tyzeka)",
+            "Interferon-alpha"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Tenofovir alafenamide (TAF, Vemlidy) delivers active tenofovir more efficiently into hepatocytes at much lower systemic plasma exposures, substantially reducing renal tubular and bone mineral density toxicity compared with TDF (Viread). Adefovir causes nephrotoxicity (A), lamivudine has high resistance rates (B), and telbivudine causes myopathy and peripheral neuropathy (D).",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 36,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 48-year-old man with newly diagnosed chronic hepatitis B (HBV) and compensated cirrhosis is started on entecavir (Baraclude), a first-line oral HBV DNA polymerase inhibitor. Which rare but potentially fatal class adverse effect must clinicians monitor for during entecavir therapy?",
+        "options": [
+            "Lactic acidosis and severe hepatomegaly with steatosis",
+            "Pulmonary fibrosis and blue-gray skin discoloration",
+            "Severe bronchospasm upon inhalation",
+            "Transient blue-tinted visual disturbances",
+            "Gynecomastia and adrenal suppression"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Entecavir (Baraclude) is a first-line oral nucleoside analog inhibiting HBV DNA polymerase. Common adverse effects include headache, fatigue, and dizziness, and like other nucleoside analogs it carries a boxed warning for lactic acidosis and severe hepatomegaly with steatosis (especially in decompensated liver disease).",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 37,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 53-year-old man with newly diagnosed chronic hepatitis B asks why his hepatologist prescribed entecavir or tenofovir instead of older lamivudine (Epivir-HBV) monotherapy. What is the primary clinical limitation of lamivudine in chronic HBV?",
+        "options": [
+            "It must be administered by continuous intravenous infusion",
+            "It has zero activity against HBV DNA polymerase",
+            "It carries a high risk of viral resistance mutations during long-term monotherapy",
+            "It causes immediate irreversible visual loss",
+            "It is only active against RNA influenza viruses"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Although lamivudine (Epivir-HBV) inhibits HBV DNA polymerase via chain termination (and is also active against HIV), it has a low genetic barrier and high rate of HBV resistance mutations during long-term therapy; entecavir and tenofovir (TDF/TAF) are therefore preferred first-line agents.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 38,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 60-year-old patient with chronic HBV on an older oral nucleoside analog develops progressive proximal muscle weakness, elevated CK, and peripheral neuropathy, while a second patient on another older HBV nucleotide analog develops rising serum creatinine. Which pairing correctly identifies each offending agent?",
+        "options": [
+            "Adefovir (myopathy/peripheral neuropathy) vs. Telbivudine (nephrotoxicity)",
+            "Telbivudine (myopathy/peripheral neuropathy) vs. Adefovir (nephrotoxicity)",
+            "Sofosbuvir (myopathy) vs. Velpatasvir (nephrotoxicity)",
+            "Zanamivir (myopathy) vs. Oseltamivir (nephrotoxicity)",
+            "Dolutegravir (myopathy) vs. Raltegravir (nephrotoxicity)"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Among older oral HBV DNA polymerase inhibitors, telbivudine (Tyzeka) is characteristically associated with myopathy (CK elevation) and peripheral neuropathy, whereas adefovir (Hepsera) is limited by dose-dependent nephrotoxicity requiring regular renal monitoring.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 39,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 44-year-old man with chronic hepatitis B receives pegylated interferon-alpha (Intron A / Roferon-A) for finite-duration immunomodulatory therapy. Which mechanism explains the antiviral activity of interferon-alpha?",
+        "options": [
+            "Directly terminates viral DNA chains as a guanine nucleoside analog",
+            "Binds fungal ergosterol to create membrane pores",
+            "Blocks viral neuraminidase on the surface of virions",
+            "Binds host cell surface receptors to induce antiviral protein synthesis and enhance cell-mediated host immune clearance",
+            "Selectively inhibits CCR5 entry receptors on CD4+ T cells"
+        ],
+        "correct": [3],
+        "rationale": "Correct Answer: D. Interferon-alpha binds host cell surface receptors, activating intracellular JAK-STAT signaling that induces synthesis of host antiviral proteins and boosts cell-mediated immune clearance of virus-infected hepatocytes.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 40,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 55-year-old woman with chronic hepatitis C virus (HCV) infection and decompensated cirrhosis is evaluated for pan-genotypic direct-acting antiviral (DAA) therapy. Which single-tablet combination pairs an NS5A inhibitor with an NS5B polymerase inhibitor and is approved across all HCV genotypes including decompensated cirrhosis?",
+        "options": [
+            "Acyclovir / Valacyclovir",
+            "Sofosbuvir / Velpatasvir (Epclusa)",
+            "Entecavir / Adefovir",
+            "Oseltamivir / Peramivir",
+            "Ganciclovir / Foscarnet"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Sofosbuvir/Velpatasvir (Epclusa) pairs an NS5B nucleotide RNA polymerase inhibitor (sofosbuvir) with an NS5A inhibitor (velpatasvir) as a pan-genotypic 12-week DAA regimen approved across all HCV genotypes, including decompensated cirrhosis (often with ribavirin in decompensated disease).",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 41,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A clinical pharmacology student reviewing hepatitis C direct-acting antivirals (DAAs) on hepatology rotation uses drug suffixes to recall viral enzyme targets. Which pairing accurately matches each HCV DAA to its molecular target?",
+        "options": [
+            "Glecaprevir = NS5B polymerase inhibitor; Velpatasvir = NS3/4A protease inhibitor; Sofosbuvir = NS5A inhibitor",
+            "Glecaprevir = NS5A inhibitor; Velpatasvir = NS5B polymerase inhibitor; Sofosbuvir = NS3/4A protease inhibitor",
+            "Glecaprevir = NS3/4A protease inhibitor; Velpatasvir = NS5A inhibitor; Sofosbuvir = NS5B polymerase inhibitor",
+            "Glecaprevir = HIV integrase inhibitor; Velpatasvir = viral neuraminidase inhibitor; Sofosbuvir = viral DNA polymerase inhibitor",
+            "All three agents inhibit host interferon receptors"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. HCV DAA nomenclature maps directly to each viral target:\n- '-previr' (glecaprevir, grazoprevir, paritaprevir) → NS3/4A Protease Inhibitors\n- '-asvir' (ledipasvir, velpatasvir, elbasvir, pibrentasvir) → NS5A Inhibitors\n- '-buvir' (sofosbuvir, dasabuvir) → NS5B RNA Polymerase Inhibitors.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 42,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 51-year-old man with chronic genotype 1 hepatitis C (without cirrhosis) is prescribed Ledipasvir/Sofosbuvir (Harvoni) for 12 weeks. Which two viral targets are inhibited by this single-tablet combination?",
+        "options": [
+            "NS5A protein (Ledipasvir) and NS5B RNA polymerase (Sofosbuvir)",
+            "NS3/4A protease (Ledipasvir) and HIV integrase (Sofosbuvir)",
+            "Viral neuraminidase (Ledipasvir) and viral DNA polymerase (Sofosbuvir)",
+            "Reverse transcriptase (Ledipasvir) and viral helicase (Sofosbuvir)",
+            "NS5B polymerase (Ledipasvir) and NS3/4A protease (Sofosbuvir)"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Harvoni combines ledipasvir (NS5A inhibitor, '-asvir') with sofosbuvir (nucleotide NS5B RNA polymerase inhibitor, '-buvir') as a 12-week single-tablet regimen effective for HCV genotypes 1, 4, 5, and 6.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 43,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 47-year-old treatment-naive patient with chronic hepatitis C (compensated liver disease) is started on the pan-genotypic fixed-dose combination Mavyret, which pairs an NS3/4A protease inhibitor with an NS5A inhibitor. Which two drugs compose Mavyret?",
+        "options": [
+            "Ledipasvir / Sofosbuvir",
+            "Tenofovir / Emtricitabine",
+            "Lopinavir / Ritonavir",
+            "Glecaprevir / Pibrentasvir",
+            "Acyclovir / Valacyclovir"
+        ],
+        "correct": [3],
+        "rationale": "Correct Answer: D. Mavyret is the pan-genotypic fixed-dose combination of glecaprevir (NS3/4A protease inhibitor, '-previr') and pibrentasvir (NS5A inhibitor, '-asvir').",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 44,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 31-year-old man newly diagnosed with HIV is started on a first-line antiretroviral regimen containing bictegravir (part of Biktarvy) or dolutegravir (Tivicay). Which HIV drug class do dolutegravir, raltegravir, and bictegravir belong to?",
+        "options": [
+            "Nucleoside Reverse Transcriptase Inhibitors (NRTIs)",
+            "Non-Nucleoside Reverse Transcriptase Inhibitors (NNRTIs)",
+            "Protease Inhibitors (PIs)",
+            "Integrase Strand Transfer Inhibitors (INSTIs)",
+            "CCR5 Entry Inhibitors"
+        ],
+        "correct": [3],
+        "rationale": "Correct Answer: D. Dolutegravir (Tivicay), raltegravir (Isentress), and bictegravir (in Biktarvy) are Integrase Strand Transfer Inhibitors (INSTIs, '-tegravir') that prevent integration of reverse-transcribed HIV viral DNA into the host genome.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 45,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 35-year-old woman starting combination antiretroviral therapy (ART) for HIV receives a dual-NRTI backbone paired with an integrase inhibitor. Which of the following regimens consists exclusively of Nucleoside/Nucleotide Reverse Transcriptase Inhibitors (NRTIs)?",
+        "options": [
+            "Dolutegravir + Darunavir",
+            "Efavirenz + Rilpivirine",
+            "Tenofovir alafenamide (TAF) + Emtricitabine (FTC)",
+            "Atazanavir + Ritonavir",
+            "Maraviroc + Raltegravir"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Tenofovir alafenamide (TAF), tenofovir disoproxil fumarate (TDF), emtricitabine (Emtriva), lamivudine, abacavir (Ziagen), and zidovudine are Nucleoside/Nucleotide Reverse Transcriptase Inhibitors (NRTIs) that serve as the backbone of HIV ART.\n\nWhy the others are incorrect:\n- A: Dolutegravir (INSTI) + Darunavir (PI).\n- B: Efavirenz and Rilpivirine are NNRTIs.\n- D: Atazanavir and Ritonavir are PIs.\n- E: Maraviroc (CCR5 entry inhibitor) + Raltegravir (INSTI).",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 46,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 43-year-old man with treatment-experienced HIV is switched from an efavirenz-based regimen to a darunavir-based regimen due to CNS side effects. Which pairing accurately classifies Efavirenz and Rilpivirine versus Atazanavir and Darunavir?",
+        "options": [
+            "Efavirenz & Rilpivirine = Protease Inhibitors; Atazanavir & Darunavir = NNRTIs",
+            "Efavirenz & Rilpivirine = NNRTIs; Atazanavir & Darunavir = Protease Inhibitors (PIs)",
+            "Efavirenz & Rilpivirine = INSTIs; Atazanavir & Darunavir = NRTIs",
+            "Efavirenz & Rilpivirine = Entry Inhibitors; Atazanavir & Darunavir = Neuraminidase Inhibitors",
+            "All four agents are HCV NS5B polymerase inhibitors"
+        ],
+        "correct": [1],
+        "rationale": "Correct Answer: B. Efavirenz (Sustiva) and rilpivirine are Non-Nucleoside Reverse Transcriptase Inhibitors (NNRTIs) that allosterically inhibit HIV reverse transcriptase, whereas atazanavir (Reyataz), darunavir (Prezista), lopinavir, and ritonavir are HIV Protease Inhibitors ('-navir') that block viral polyprotein cleavage and virion maturation.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 47,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 67-year-old man hospitalized with severe COVID-19 pneumonia requiring supplemental oxygen is started on intravenous remdesivir. Which viral enzyme is directly inhibited by the active metabolite of remdesivir?",
+        "options": [
+            "Viral neuraminidase",
+            "Viral thymidine kinase",
+            "HIV integrase",
+            "Fungal C-14 alpha-demethylase",
+            "Viral RNA-dependent RNA polymerase"
+        ],
+        "correct": [4],
+        "rationale": "Correct Answer: E. Remdesivir is an intravenous nucleotide prodrug that inhibits viral RNA-dependent RNA polymerase in SARS-CoV-2 (an RNA virus), halting viral RNA replication. Similarly, sofosbuvir inhibits RNA-dependent RNA polymerase in HCV.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 48,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "During an infectious disease pharmacology seminar on nucleic acid synthesis inhibitors, students classify clinically important human pathogens into DNA versus RNA viruses. Which group consists exclusively of DNA viruses?",
+        "options": [
+            "Herpes simplex virus (HSV), Varicella-zoster virus (VZV), Hepatitis B virus (HBV), Adenovirus, and HPV",
+            "HIV, Influenza virus, SARS-CoV-2, Dengue virus, and Ebola virus",
+            "Hepatitis B virus (HBV), Influenza virus, and Rotavirus",
+            "Poliovirus, Rhinovirus, Measles virus, and Mumps virus",
+            "Zika virus, HIV, and SARS-CoV-2"
+        ],
+        "correct": [0],
+        "rationale": "Correct Answer: A. Major DNA viruses include HSV, VZV, CMV, HBV, adenovirus, smallpox, and HPV. Major RNA viruses include HIV, influenza, coronaviruses (SARS-CoV-2), HCV, poliovirus, rhinovirus, dengue, Zika, measles, mumps, Ebola, and rotavirus.",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 49,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    },
+    {
+        "systemId": "antimicrobials",
+        "topic": "Antiviral Drugs",
+        "wheelClassId": "antivirals_lecture",
+        "type": "mcq",
+        "stem": "A 38-year-old man with multidrug-resistant CCR5-tropic HIV is prescribed an entry inhibitor to block the earliest stage of the seven-step viral life cycle, while an immunocompromised patient with refractory HSV is enrolled in a trial of a novel helicase-primase inhibitor. Which drug pairing correctly matches these two mechanisms?",
+        "options": [
+            "Raltegravir (Entry Inhibitor) and Oseltamivir (Helicase-Primase Inhibitor)",
+            "Ritonavir (Entry Inhibitor) and Acyclovir (Helicase-Primase Inhibitor)",
+            "Maraviroc (CCR5 Entry Inhibitor) and Pritelivir (Helicase-Primase Inhibitor)",
+            "Sofosbuvir (Entry Inhibitor) and Foscarnet (Helicase-Primase Inhibitor)",
+            "Tenofovir (Entry Inhibitor) and Entecavir (Helicase-Primase Inhibitor)"
+        ],
+        "correct": [2],
+        "rationale": "Correct Answer: C. Across the seven-stage viral life cycle (Attachment → Penetration → Uncoating → Replication/Transcription → Translation/Assembly → Release → Maturation), maraviroc is an HIV CCR5 Entry Inhibitor blocking viral attachment/entry, while pritelivir is an investigational helicase-primase inhibitor active against herpesviruses (HSV).",
+        "sourceForm": "Dr. Hasan Lecture — Antiviral Drugs",
+        "cohort": "2025",
+        "sourceRow": 50,
+        "recoveredOptions": False,
+        "reviewFlag": ""
+    }
+]

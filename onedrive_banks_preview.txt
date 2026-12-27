@@ -1,0 +1,885 @@
+
+==================== ans40.docx (291 paras) ====================
+  [000][BC(1F4E79)] Clinical Therapeutics of the Autonomic Nervous System
+  [001][BC(1F4E79)] PHAS Exam Review — ANS Question Bank (40 Multiple-Choice Questions with Answers)
+  [002][B         ] Dr. Khaled M. Hasan, MD, MS, PhD
+  [003][          ] Professor of Clinical Pharmacology & Clinical Research
+  [004][          ] School of Pharmacy and Health Professions, University of Maryland Eastern Shore
+  [005][          ] Note: Questions 1–22 reproduce the original 22-question ExamSoft ANS exam export (September 8, 2026), verified against the faculty answer key. Questions 23–40 are 18 newly wri
+  [006][C(1F4E79) ] 1. A 45-year-old man presents to the emergency department with signs of severe organophosphate (insecticide) poisoning, including excessive salivation, sweating, bronchoconstr
+  [007][          ] A. Pilocarpine
+  [008][BC(1F7A1F)] ✓ B. Atropine
+  [009][          ] C. Phenoxybenzamine
+  [010][          ] D. Neostigmine
+  [011][C(555555) ] Clinical Pearl: Atropine competitively blocks muscarinic receptors and reverses the SLUDGE/DUMBELS toxidrome of organophosphate poisoning; it does not reverse nicotinic (neuro
+  [012][C(888888) ] Question ID: 11272   |   Source: ExamSoft Exam
+  [013][C(1F4E79) ] 2. A 55-year-old patient with a history of hypertension is newly diagnosed with benign prostatic hypertrophy (BPH). The healthcare provider decides to prescribe a competitive 
+  [014][          ] A. Propranolol
+  [015][          ] B. Atenolol
+  [016][          ] C. Metoprolol
+  [017][BC(1F7A1F)] ✓ D. Doxazosin
+  [018][C(555555) ] Clinical Pearl: Non-selective α1 antagonists (doxazosin, terazosin, prazosin) lower blood pressure and relax prostatic/bladder-neck smooth muscle, making them useful when both
+  [019][C(888888) ] Question ID: 9724   |   Source: ExamSoft Exam
+  [020][C(1F4E79) ] 3. A 32-year-old patient presents with episodic headaches, palpitations, sweating, and persistently elevated blood pressure. Further evaluation reveals markedly elevated catec
+  [021][          ] A. Heart Failure
+  [022][          ] B. Diabetes Mellitus
+  [023][BC(1F7A1F)] ✓ C. Pheochromocytoma
+  [024][          ] D. Hypertension
+  [025][C(555555) ] Clinical Pearl: Phenoxybenzamine is an irreversible, non-selective α-blocker used preoperatively in pheochromocytoma to prevent hypertensive crisis during tumor manipulation.
+  [026][C(888888) ] Question ID: 9723   |   Source: ExamSoft Exam
+  [027][C(1F4E79) ] 4. SH is a 32-year-old pregnant woman who is in her third trimester. She has a history of hypertension, which has become more pronounced during her pregnancy. Her blood pressu
+  --- LAST 12 PARAS ---
+  [279][          ] B. Doxazosin
+  [280][BC(1F7A1F)] ✓ C. Tamsulosin
+  [281][          ] D. Phenoxybenzamine
+  [282][C(555555) ] Clinical Pearl: Tamsulosin selectively blocks α1A receptors, which predominate in the prostate and bladder neck, producing symptomatic BPH relief with less systemic vasodilati
+  [283][C(888888) ] Source: New — Faculty PDF
+  [284][C(1F4E79) ] 40. Presynaptic α2-adrenergic receptors, when stimulated by norepinephrine, provide negative feedback on further neurotransmitter release. Which of the following best describe
+  [285][          ] A. α2 receptors couple to Gq protein, increasing IP3 and DAG
+  [286][          ] B. α2 receptors couple to Gs protein, increasing cAMP
+  [287][BC(1F7A1F)] ✓ C. α2 receptors couple to Gi protein, decreasing cAMP and inhibiting norepinephrine release
+  [288][          ] D. α2 receptors directly open ligand-gated sodium channels
+  [289][C(555555) ] Clinical Pearl: α2 receptors are coupled to inhibitory Gi proteins; their activation decreases adenylyl cyclase activity and intracellular cAMP, which in turn inhibits further
+  [290][C(888888) ] Source: New — Faculty PDF
+
+==================== arrh25.docx (187 paras) ====================
+  [000][BC(1B2A4A)] CARDIAC ARRHYTHMIAS
+  [001][BC(9E2A2B)] Board-Style Quiz — 25 Questions
+  [002][C(5A5A5A) ] Khaled Muhsen Hasan, MD, MS, PhD  •  UMES Physician Assistant Program
+  [003][          ] Instructions: Select the single best answer for each question. An answer key with rationale follows the question set.
+  [004][C(1B2A4A) ] 1. Which phase of the fast-response cardiac action potential corresponds to the QRS complex on the surface ECG?
+  [005][          ] A. Phase 0 — rapid depolarization (INa)
+  [006][          ] B. Phase 1 — early repolarization (Ito)
+  [007][          ] C. Phase 2 — plateau (ICa-L)
+  [008][          ] D. Phase 3 — repolarization (IKr/IKs)
+  [009][C(1B2A4A) ] 2. A reentrant circuit requires all of the following EXCEPT:
+  [010][          ] A. Two anatomically or functionally distinct conduction pathways
+  [011][          ] B. Unidirectional block in one pathway
+  [012][          ] C. Conduction slow enough to allow recovery of the blocked pathway
+  [013][          ] D. Enhanced phase-4 diastolic depolarization
+  [014][C(1B2A4A) ] 3. Which antiarrhythmic drug class produces the greatest degree of use-dependent QRS widening with minimal effect on the QT interval?
+  [015][          ] A. Class IA
+  [016][          ] B. Class IB
+  [017][          ] C. Class IC
+  [018][          ] D. Class III
+  [019][C(1B2A4A) ] 4. The Cardiac Arrhythmia Suppression Trial (CAST) demonstrated that which class of antiarrhythmic drugs increased mortality when used to suppress asymptomatic PVCs after myoc
+  [020][          ] A. Class IA
+  [021][          ] B. Class IB
+  [022][          ] C. Class IC
+  [023][          ] D. Class II
+  [024][C(1B2A4A) ] 5. Which agent is considered the drug of choice for acute pharmacologic termination of AV-nodal-dependent paroxysmal SVT?
+  [025][          ] A. Amiodarone
+  [026][          ] B. Digoxin
+  [027][          ] C. Adenosine
+  --- LAST 12 PARAS ---
+  [175][BC(9E2A2B)] 21. Answer: B
+  [176][          ] AV-nodal blockers can preferentially block the AV node while sparing the accessory pathway, potentially accelerating ventricular rates and precipitating VF in pre-excited AF.
+  [177][BC(9E2A2B)] 22. Answer: C
+  [178][          ] ICD therapy is superior to antiarrhythmic drugs for both primary and secondary prevention of sudden cardiac death.
+  [179][BC(9E2A2B)] 23. Answer: C
+  [180][          ] Routine AAD suppression of asymptomatic PVCs is not recommended in patients with prior MI or LV dysfunction, reflecting the enduring lesson of CAST.
+  [181][BC(9E2A2B)] 24. Answer: C
+  [182][          ] Hypomagnesemia (along with hypokalemia, bradycardia, and female sex) increases the risk of early afterdepolarizations and drug-induced torsades de pointes.
+  [183][BC(9E2A2B)] 25. Answer: D
+  [184][          ] Amiodarone toxicity classically involves the lungs, thyroid, liver, cornea, and skin — it is not characteristically nephrotoxic.
+  [185][BC(9E2A2B)] 26. Answer: C
+  [186][          ] Dipyridamole inhibits cellular reuptake of adenosine, potentiating its effect and requiring dose reduction.
+
+==================== cns_alz.docx (25 paras) ====================
+  [000][B         ] Alzheimer’s disease Questions
+  [001][B         ] 1. Knowledge (Remembering)
+  [002][          ] Q1. Which of the following is an NMDA receptor antagonist used in the treatment of Alzheimer’s disease?A. DonepezilB. RivastigmineC. MemantineD. Galantamine
+  [003][          ] ✅ Answer: C. Memantine
+  [004][B         ] 2. Comprehension (Understanding)
+  [005][          ] Q2. What is the main therapeutic goal of acetylcholinesterase inhibitors in Alzheimer’s disease?A. Prevent β-amyloid plaque accumulationB. Stimulate NMDA receptorsC. Improve c
+  [006][          ] ✅ Answer: C. Improve cholinergic neurotransmission
+  [007][B         ] 3. Application (Applying)
+  [008][          ] Q3. A 76-year-old patient with moderate Alzheimer’s disease is started on a medication to reduce calcium influx via NMDA receptors. Which medication has most likely been presc
+  [009][          ] ✅ Answer: C. Memantine
+  [010][B         ] 4. Analysis (Analyzing)
+  [011][          ] Q4. Which of the following characteristics differentiates rivastigmine from other acetylcholinesterase inhibitors?A. It is used only in early-stage Alzheimer’s diseaseB. It is
+  [012][          ] ✅ Answer: B. It is available in transdermal formulation
+  [013][B         ] 5. Synthesis (Creating)
+  [014][          ] Q5. You are designing a treatment regimen for a patient with severe Alzheimer’s disease. Which combination would provide complementary mechanisms of action?A. Donepezil + Riva
+  [015][          ] ✅ Answer: B. Memantine + GalantamineExplanation: Memantine (NMDA antagonist) and Galantamine (AChE inhibitor) have different mechanisms, providing a synergistic effect.
+  [016][B         ] 6. Evaluation (Evaluating)
+  [017][          ] Q6. Which of the following statements best explains why current pharmacological treatments for Alzheimer’s disease are not curative?A. They are not well-absorbed in the CNSB. 
+  [018][          ] ✅ Answer: B. They only temporarily improve symptoms without altering neurodegeneration
+  [019][          ] A 75-year-old man presents to his neurologist for the management of newly diagnosed mild dementia of the Alzheimer type. The physician would like to prescribe an acetylcholine
+  [020][          ] A. Glatiramer
+  [021][          ] B. Memantine
+  [022][          ] C. Galantamine
+  [023][          ] D. Selegiline
+  [024][          ] Correct answer = C. Galantamine is the only acetylcholinesterase inhibitor and is indicated for mild to moderate AD. Although memantine is indicated for moderate to severe AD,
+
+==================== cns_anes.docx (279 paras) ====================
+  [000][B         ] Anesthetics Questions
+  [001][B         ] Lippincott Illustrated Reviews: Pharmacology
+  [002][          ] Karen Whalen
+  [003][          ] Study Questions
+  [004][          ] Choose the ONE best answer.
+  [005][          ] 20.1Regarding levels of sedation, which of the following indicates having some response to stimuli, but respirations may be inadequate?
+  [006][          ] A. Anxiolysis
+  [007][          ] B. General anesthesia
+  [008][          ] C. Moderate sedation
+  [009][          ] D. Deep sedation
+  [010][          ] Correct answer = D. Anxiolysis is a state of relaxation, but consciousness remains. General anesthesia is a total loss of perception and sensation to stimuli. Moderate sedatio
+  [011][          ] 20.2Which of the following decreases minimum alveolar concentration (MAC)?
+  [012][          ] A. Hyperthermia
+  [013][          ] B. Cocaine intoxication
+  [014][          ] C. Chronic ethanol abuse
+  [015][          ] D. Acute ethanol intoxication
+  [016][          ] Correct answer = D. Acute ethanol intoxication is the only choice that decreases minimum alveolar concentration. All the other options increase MAC.
+  [017][          ] 20.3
+  [018][          ] Which of the following determines the speed of recovery from intravenous anesthetics used for induction? (classroom)
+  [019][          ] A. Liver metabolism of the drug
+  [020][          ] B. Redistribution of the drug from sites in the CNS
+  [021][          ] C. Ionization of the drug
+  [022][          ] D. Protein binding of the drug
+  [023][          ] Correct answer = B. Following initial flooding of the CNS with nonionized molecules, the drug diffuses into other tissues. With secondary tissue uptake, the plasma concentrati
+  [024][          ] 20.4 A 32-year-old woman with a history of severe postoperative nausea and vomiting is coming in for plastic surgery. Which of the following anesthetic drugs would be best to 
+  [025][          ] A. Isoflurane
+  [026][          ] B. Propofol
+  [027][          ] C. Nitrous oxide
+  --- LAST 12 PARAS ---
+  [267][          ] Propofol
+  [268][B         ] E
+  [269][          ] Thiopental
+  [270][          ] The correct answer is D. You answered E.
+  [271][          ] Explanation:
+  [272][          ] Propofol is used extensively in anesthesia protocols, including those for day surgery. The favorable properties of the drug include an antiemetic effect and recovery more rapi
+  [273][          ] 72% of users answered correctly.
+  [274][          ] Source: Katzung’s Pharmacology Examination & Board Review, 14th Edition
+  [275][          ] Email Results
+  [276][          ] Return to Top of Results
+  [277][          ] Retake
+  [278][          ] Print Results
+
+==================== cns_chal.docx (10 paras) ====================
+  [000][BC(740000)] Comprehensive Antiseizure Therapeutics Challenge
+  [001][          ] file:///C:/Users/hkhal/Downloads/gemini-code-1780943415815.html
+  [002][BC(800000)] General Anesthesia Therapeutics Challenge
+  [003][          ] file:///C:/Users/hkhal/Downloads/gemini-code-1780947491066.html
+  [004][BC(1F4E79)] Migraine Therapeutics Challenge
+  [005][          ] file:///C:/Users/hkhal/Downloads/preview.html
+  [006][BC(1E8449)] Parkinson's Disease Therapeutics Challenge
+  [007][          ] file:///C:/Users/hkhal/Downloads/gemini-code-1780932031867.html
+  [008][BC(1B4F72)] Alzheimer's Disease Therapeutics Challenge
+  [009][          ] file:///C:/Users/hkhal/Downloads/gemini-code-1780931153971.html
+
+==================== cns_dep.docx (106 paras) ====================
+  [000][BC(1B1C1D)] Case studies Depression, Anxiety, and Sedation
+  [001][C(1B1C1D) ] Here are several case studies with multiple-choice questions and answer
+  [002][BC(1B1C1D)] Case-Study 1: First-Line Treatment for Major Depressive Disorder
+  [003][C(1B1C1D) ] Scenario:
+  [004][C(1B1C1D) ] Ms. Davis, a 32-year-old female, presents to your clinic with a chief complaint of persistent sadness, loss of interest in her hobbies, difficulty concentrating, and early mor
+  [005][BC(1B1C1D)] Questions:
+  [006][NC(1B1C1D)] Given Ms. Davis's presentation, which class of antidepressants would generally be considered the most appropriate first-line treatment due to its safety profile and effectiven
+  [007][C(1B1C1D) ] A) Tricyclic Antidepressants (TCAs)
+  [008][C(1B1C1D) ] B) Monoamine Oxidase Inhibitors (MAOIs)
+  [009][C(1B1C1D) ] C) Selective Serotonin Reuptake Inhibitors (SSRIs)
+  [010][C(1B1C1D) ] D) Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs)
+  [011][NC(1B1C1D)] If you choose to initiate an SSRI for Ms. Davis, which of the following common side effects should you counsel her about, specifically regarding sexual function?
+  [012][C(1B1C1D) ] A) Increased libido 2
+  [013][C(1B1C1D) ] B) Priapism
+  [014][C(1B1C1D) ] C) Anorgasmia
+  [015][C(1B1C1D) ] D) Spontaneous orgasms
+  [016][NC(1B1C1D)] Ms. Davis starts on an SSRI. She calls your office two days later, stating she feels no improvement in her mood and wants to stop the medication. What is the most appropriate 
+  [017][C(1B1C1D) ] A) Tell her to stop the medication immediately and schedule an urgent follow-up.
+  [018][C(1B1C1D) ] B) Explain that antidepressants typically take at least 2 weeks to show a noticeable improvement in mood and encourage her to continue.
+  [019][C(1B1C1D) ] C) Increase her dose immediately to achieve a faster effect.
+  [020][C(1B1C1D) ] D) Switch her to a different class of antidepressant right away.
+  [021][BC(1B1C1D)] Answers:
+  [022][NBC(1B1C1D)] C) Selective Serotonin Reuptake Inhibitors (SSRIs)
+  [023][NC(1B1C1D)] Rationale: SSRIs are often the preferred medication for treating depression due to their safety and effectiveness. TCAs have more significant adverse effects and a narrow ther
+  [024][NBC(1B1C1D)] C) Delayed ejaculation or anorgasmia
+  [025][NC(1B1C1D)] Rationale: Sexual dysfunction, including decreased libido, delayed ejaculation, and anorgasmia, is a common adverse effect of SSRIs, affecting approximately 35-50% of users. P
+  [026][NBC(1B1C1D)] B) Explain that antidepressants typically take at least 2 weeks to show a noticeable improvement in mood and encourage her to continue.
+  [027][NC(1B1C1D)] Rationale: The onset of therapeutic effects for most antidepressant drugs requires several weeks. It's crucial to manage patient expectations about the delayed onset to ensure
+  --- LAST 12 PARAS ---
+  [094][NC(1B1C1D)] If Mr. Johnson was mistakenly prescribed an SSRI in addition to his Phenelzine, what life-threatening adverse effect could result?
+  [095][C(1B1C1D) ] A) Orthostatic hypotension
+  [096][C(1B1C1D) ] B) Weight gain
+  [097][C(1B1C1D) ] C) Serotonin Syndrome
+  [098][C(1B1C1D) ] D) Delayed ejaculation
+  [099][BC(1B1C1D)] Answers:
+  [100][NBC(1B1C1D)] B) Avoiding tyramine-containing foods like aged cheeses and red wines
+  [101][NC(1B1C1D)] Rationale: MAOIs inhibit the breakdown of tyramine, which is found in certain foods like aged cheeses, meats, liver, pickled/smoked fish, and red wines. Ingesting these foods 
+  [102][NBC(1B1C1D)] B) Hypertensive crisis
+  [103][NC(1B1C1D)] Rationale: Tyramine causes the release of large amounts of stored catecholamines from nerve terminals, and since MAOIs prevent tyramine degradation, this can result in a hyper
+  [104][NBC(1B1C1D)] C) Serotonin Syndrome
+  [105][NC(1B1C1D)] Rationale: Coadministration of SSRIs with MAOIs is contraindicated due to the high risk of Serotonin Syndrome, which is a life-threatening condition. A washout period of at le
+
+==================== cns_epi.docx (306 paras) ====================
+  [000][B         ] MCQ questions and answers on Epilepsy
+  [001][          ] https://accesspharmacy.mhmedical.com/qa.aspx?resourceid=3464
+  [002][          ] Katzung’s Pharmacology Examination & Board Review, 14th Edition >
+  [003][          ] Question 1
+  [004][          ] With chronic use in seizure states, the adverse effects of this drug include coarsening of facial features, hirsutism, and gingival hyperplasia.
+  [005][          ] Carbamazepine
+  [006][          ] Ethosuximide
+  [007][          ] Phenytoin
+  [008][          ] Tiagabine
+  [009][          ] Zonisamide
+  [010][          ] Explanation:
+  [011][          ] Common adverse effects of phenytoin include nystagmus, diplopia, and ataxia. With chronic use, abnormalities of vitamin D metabolism, coarsening of facial features, gingival o
+  [012][          ] 78% of users answered correctly.
+  [013][          ] Question 2:
+  [014][          ] Which statement concerning the proposed mechanisms of action of antiseizure drugs is most accurate?
+  [015][          ] Benzodiazepines facilitate glutamate-mediated inhibitory actions
+  [016][          ] Ethosuximide selectively blocks potassium ion (K+) channels in thalamic neurons
+  [017][          ] Phenobarbital selectively blocks postsynaptic calcium ion (Ca2+) channels
+  [018][          ] Phenytoin prolongs the inactivated state of the Na+ channel
+  [019][          ] Zonisamide blocks voltage-gated K+ channels
+  [020][          ] The correct answer is D. You answered D.
+  [021][          ] Explanation:
+  [022][          ] Benzodiazepines facilitate GABA-mediated inhibitory actions. Ethosuximide selectively blocks calcium channels in thalamic neurons. Phenobarbital produces multiple effects, mai
+  [023][          ] The mechanism of antiseizure activity of carbamazepine is
+  [024][          ] Block of sodium ion channels
+  [025][          ] Block of calcium ion channels
+  [026][          ] Facilitation of GABA actions on chloride ion channels
+  [027][          ] Glutamate receptor antagonism
+  --- LAST 12 PARAS ---
+  [294][          ] **19. Which of the following anti-seizure medications is preferred in pregnancy due to their known safety?** [cite: 77, 78]
+  [295][          ] a)  Phenytoin
+  [296][          ] b)  Carbamazepine
+  [297][          ] c)  Lamotrigine and Levetiracetam
+  [298][          ] d)  Valproic acid
+  [299][          ] **Answer:** c) Lamotrigine and Levetiracetam
+  [300][          ] **20. What supplement is recommended for pregnant women taking anti-seizure medications to minimize the risk of neural tube defects?** [cite: 79, 80]
+  [301][          ] a)  Vitamin B12
+  [302][          ] b)  Vitamin D
+  [303][          ] c)  Folic acid
+  [304][          ] d)  Calcium
+  [305][          ] **Answer:** c) Folic acid
+
+==================== cns_mig.docx (476 paras) ====================
+  [000][B         ] Migraine Questions
+  [001][C(005E8D,333333)] McGraw Hill’s NAPLEX® Review Guide, 5th Edition >
+  [002][BC(333333)] Quiz Results
+  [003][BC(333333)] Your Score: 48 %
+  [004][C(333333) ] You answered 15 of 31 questions correctly.
+  [005][BC(333333)] Question 1: Correct
+  [006][C(333333) ] Treximet is a combination headache medication made up of which of the following?
+  [007][BC(333333)] A
+  [008][C(005E8D,333333)] Sumatriptan and naproxen
+  [009][BC(333333)] B
+  [010][C(333333) ] Acetaminophen, aspirin, and caffeine
+  [011][BC(333333)] C
+  [012][C(333333) ] Acetaminophen, isometheptene mucate, and dichloralphenazone
+  [013][BC(333333)] D
+  [014][C(333333) ] Acetaminophen, butalbital, and caffeine
+  [015][C(333333) ] The correct answer is A. You answered A.
+  [016][C(333333) ] Explanation:
+  [017][C(005E8D,333333)] Answer a is correct. Treximet contains sumatriptan and naproxen.
+  [018][C(333333) ] Answer b is incorrect. Acetaminophen, aspirin, and caffeine are Excedrin Migraine.
+  [019][C(333333) ] Answer c is incorrect. Acetaminophen, isometheptene mucate, and dichloralphenazone are Midrin.
+  [020][C(333333) ] Answer d is incorrect. Acetaminophen, butalbital, and caffeine are Fioricet.
+  [021][C(333333) ] 69% of users answered correctly.
+  [022][C(005E8D) ] Source: McGraw Hill’s NAPLEX® Review Guide, 5th Edition
+  [023][BC(333333)] Question 2: Incorrect
+  [024][C(333333) ] Which of the following are correct repeat dose instructions for the migraine medication?
+  [025][BC(333333)] A
+  [026][C(333333) ] Zomig tablets: take one tablet now; may repeat in 2 hours
+  [027][BC(333333)] B
+  --- LAST 12 PARAS ---
+  [464][BC(333333)] C
+  [465][C(333333) ] She may benefit from switching to a triphasic oral contraceptive
+  [466][BC(333333)] D
+  [467][C(333333) ] She should avoid physical activity.
+  [468][C(333333) ] The correct answer is A. You answered D.
+  [469][C(333333) ] Explanation:
+  [470][C(333333) ] Answer a is correct. Wine and cheese are tyramine-containing foods which are known to be headache triggers. Other potential food triggers include alcohol, chocolate, citrus fr
+  [471][C(333333) ] Answer b is incorrect. Caffeine intake or withdrawal can be a trigger and so her recent discontinuation may have been a trigger for her current headache. However, since she ha
+  [472][C(333333) ] Answer c is incorrect. Estrogen or oral contraceptives are known triggers of migraine. A monophasic oral contraceptive would be preferred over a triphasic formulation because 
+  [473][C(333333) ] Answer d is incorrect. Physical activity can be a trigger for some patients so it may be appropriate for LK to diary her headaches and physical activity to see if there is any
+  [474][C(333333) ] 71% of users answered correctly.
+  [475][C(005E8D) ] Source: McGraw Hill’s NAPLEX® Review Guide, 5th Edition
+
+==================== cns_park.docx (390 paras) ====================
+  [000][B         ] Parkinson’s Disease Questions
+  [001][C(005E8D,333333)] McGraw Hill’s NAPLEX® Review Guide, 5th Edition >
+  [002][BC(333333)] Quiz Results
+  [003][BC(333333)] Your Score: 22 %
+  [004][C(333333) ] You answered 5 of 22 questions correctly.
+  [005][BC(333333)] Question 1: Incorrect
+  [006][C(333333) ] A patient arrives at your pharmacy with a new prescription for selegiline (Eldepryl) 5 mg twice daily. What should be included in your directions to the patient when counselin
+  [007][BC(333333)] A
+  [008][C(333333) ] Take the drug on an empty stomach to increase absorption
+  [009][BC(333333)] B
+  [010][C(333333) ] Take the second dose no later than mid-day
+  [011][BC(333333)] C
+  [012][C(333333) ] Monitor for compulsive behaviors
+  [013][BC(333333)] D
+  [014][C(333333) ] Take the drug as needed when “off” time occurs
+  [015][C(333333) ] The correct answer is B. You answered C.
+  [016][C(333333) ] Explanation:
+  [017][C(005E8D,333333)] Answer b is correct. Because selegiline has an amphetamine metabolite, it can cause nighttime insomnia if taken too late in the day.
+  [018][C(005E8D,333333)] Answer a is incorrect. There is no stipulation that selegiline needs to be taken without food.
+  [019][C(005E8D,333333)] Answer c is incorrect.Selegiline (Eldepryl) is a monoamine oxidase (MAO) inhibitor (MAOI) and MAOIs do not induce compulsive behaviors. The risk of compulsive behaviors has be
+  [020][C(005E8D,333333)] Answer d is incorrect. MAOIs are indicated for chronic use to prolong the effects of carbidopa/levodopa. They are not intended for as-needed use.
+  [021][C(333333) ] 52% of users answered correctly.
+  [022][C(005E8D) ] Source: McGraw Hill’s NAPLEX® Review Guide, 5th Edition
+  [023][BC(333333)] Question 2: Incorrect
+  [024][C(333333) ] A patient with a past medical history for Parkinson disease (PD), alcohol use disorder, and liver dysfunction (Child-Pugh class B) is being seen in the pharmacotherapy clinic.
+  [025][BC(333333)] A
+  [026][C(333333) ] Entacapone
+  [027][BC(333333)] B
+  --- LAST 12 PARAS ---
+  [378][C(333333) ] No change in concentration
+  [379][BC(333333)] B
+  [380][C(333333) ] Increase in concentration
+  [381][BC(333333)] C
+  [382][C(333333) ] Decrease in concentration
+  [383][BC(333333)] D
+  [384][C(333333) ] Not enough information to determine
+  [385][C(333333) ] The correct answer is B. You answered C.
+  [386][C(333333) ] Explanation:
+  [387][C(005E8D,333333)] Answer b is correct. Coadministration of ciprofloxacin, an inhibitor of CYP1A2, increases the area under the curve and Cmax (decreases clearance) of ropinirole. Conversely, ci
+  [388][C(005E8D,333333)] Answers a, c, and d are incorrect.Ropinirole is metabolized primarily by CYP450 1A2. Ciprofloxacin is an inhibitor of this enzyme.
+  [389][C(333333) ] 71% of users answered correctly.
+
+==================== cns_psy.docx (84 paras) ====================
+  [000][          ] Antipsychotic Agents Study Questions
+  [001][          ] Lippicott’s
+  [002][          ] Choose the ONE best answer.
+  [003][          ] 18.1 An adolescent boy is newly diagnosed with schizophrenia. Which of the following antipsychotic agents may have the best chance to improve his apathy and blunted affect?
+  [004][          ] A. Chlorpromazine
+  [005][          ] B. Fluphenazine
+  [006][          ] C. Haloperidol
+  [007][          ] D. Olanzapine
+  [008][          ] Correct answer = D. While FGAs only help manage the positive symptoms associated with schizophrenia, the second-generation antipsychotics can help with the positive and negati
+  [009][          ] 18.2Which of the following antipsychotics is a partial agonist at the dopamine D2 receptor?
+  [010][          ] A. Cariprazine
+  [011][          ] B. Clozapine
+  [012][          ] C. Perphenazine
+  [013][          ] D. Risperidone
+  [014][          ] Correct answer = A. Cariprazine is the only agent listed that acts as a partial agonist at D2 receptors. Theoretically, the drug enhances action at these receptors under low d
+  [015][          ] 18.3 A 21-year-old man recently began pimozide therapy for Tourette disorder. He has been experiencing “different-appearing tics,” such as prolonged contraction of the facial 
+  [016][          ] A. Benztropine
+  [017][          ] B. Bromocriptine
+  [018][          ] C. Prochlorperazine
+  [019][          ] D. Risperidone
+  [020][          ] Correct answer = A. The patient is experiencing extrapyramidal symptoms (EPS) due to pimozide; therefore, a muscarinic antagonist such as benztropine would be effective in red
+  [021][          ] 18.4A 26-year-old woman is started on a new antipsychotic agent for the treatment of acute mania related to bipolar disorder. At her follow-up appointment, she complains that 
+  [022][          ] A. Fluphenazine
+  [023][          ] B. Thiothixene
+  [024][          ] C. Quetiapine
+  [025][          ] D. Haloperidol
+  [026][          ] Correct answer = C. Quetiapine has strong antihistaminergic effects causing sedation, and it is sometimes used at low doses as a sedative–hypnotic, even though this use is con
+  [027][          ] 18.5A 30-year-old man is treated with haloperidol for schizophrenia. His psychosis is well managed with haloperidol; however, he is reporting restlessness and the inability to
+  --- LAST 12 PARAS ---
+  [072][          ] 18.9 A 25-year-old man with schizophrenia is experiencing the extrapyramidal symptoms (EPS) of dystonic reactions in his arms and shoulders from perphenazine. He is now being 
+  [073][          ] A. Quetiapine
+  [074][          ] B. Haloperidol
+  [075][          ] C. Trifluoperazine
+  [076][          ] D. Fluphenazine
+  [077][          ] Correct answer = A. Of the antipsychotics listed, only quetiapine is a second-generation antipsychotic (SGA) and considered to have a low risk for EPS. The other drugs listed 
+  [078][          ] 18.10A 34-year-old woman has been struggling with refractory depression only partially responsive to multiple trials of various antidepressant drugs. She is a candidate for ad
+  [079][          ] A. Paliperidone
+  [080][          ] B. Risperidone
+  [081][          ] C. Brexpiprazole
+  [082][          ] D. Iloperidone
+  [083][          ] Correct answer = C. Brexpiprazole is the only listed agent that is approved as an adjunctive treatment to antidepressant therapy for refractory depression. Although the other 
+
+==================== derm.docx (83 paras) ====================
+  [000][BC(1B1C1D)] Dermatology Case study with MCQs and Answers
+  [001][BC(1B1C1D)] Six clinical cases in dermatology
+  [002][BC(1B1C1D)] Acne Vulgaris
+  [003][BC(1B1C1D)] Case 1: First-Line Therapy
+  [004][C(1B1C1D) ] A 15-year-old high school student presents with complaints of persistent "pimples" on her forehead and nose. She has tried various over-the-counter face washes with minimal su
+  [005][C(1B1C1D) ] Question: According to the treatment algorithm for comedonal acne, what is the most appropriate first-line therapy for this patient?
+  [006][C(1B1C1D) ] A. Oral doxycycline
+  [007][C(1B1C1D) ] B. Oral isotretinoin
+  [008][C(1B1C1D) ] C. A topical retinoid
+  [009][C(1B1C1D) ] D. Topical clindamycin
+  [010][C(1B1C1D) ] E. Oral contraceptives
+  [011][C(1B1C1D) ] Answer & Rationale:
+  [012][C(1B1C1D) ] The correct answer is C. A topical retinoid.
+  [013][NC(1B1C1D)] Rationale: The treatment algorithm provided in the presentation explicitly shows that for acne characterized primarily by comedones, the initial treatment of choice is a topic
+  [014][BC(1B1C1D)] Case 2: Retinoid Risks and ADRs
+  [015][C(1B1C1D) ] A 21-year-old female college student presents with severe nodulocystic acne that has been refractory to treatment with topical therapies and two courses of different oral anti
+  [016][C(1B1C1D) ] Question: When counseling this patient about the risks of isotretinoin, which of the following is the most critical point to emphasize, necessitating enrollment in a specific 
+  [017][C(1B1C1D) ] A. The high likelihood of developing hypertriglyceridemia.
+  [018][C(1B1C1D) ] B. The risk of photosensitivity, requiring consistent sunscreen use.
+  [019][C(1B1C1D) ] C. Its status as a potent teratogen, making pregnancy an absolute contraindication.
+  [020][C(1B1C1D) ] D. The potential for elevated liver function tests.
+  [021][C(1B1C1D) ] Answer & Rationale:
+  [022][C(1B1C1D) ] The correct answer is C. It's a status as a potent teratogen, making pregnancy an absolute contraindication.
+  [023][NC(1B1C1D)] Rationale: Isotretinoin carries a Black Box Warning because it is a powerful human teratogen with a high risk of causing severe, life-threatening birth defects. Due to this ri
+  [024][C(1B1C1D) ] iPLEDGE risk-management program, which requires two forms of contraception and monthly pregnancy tests before, during, and after therapy
+  [025][C(1B1C1D) ] .
+  [026][NBC(1B1C1D)] Why other options are incorrect:
+  [027][NC(1B1C1D)] A, B, and D: While hypertriglyceridemia, photosensitivity, and elevated liver enzymes are all potential and important adverse effects of isotretinoin that require monitoring, 
+  --- LAST 12 PARAS ---
+  [071][BC(1B1C1D)] Case 6: Second-Line Therapy ADRs/CI
+  [072][C(1B1C1D) ] A 9-year-old boy with moderate atopic dermatitis on his face has been managed with low-potency hydrocortisone. However, his condition is flaring frequently, and his parents ar
+  [073][C(1B1C1D) ] Question: Pimecrolimus, a topical calcineurin inhibitor, carries an FDA black box warning regarding what potential risk?
+  [074][C(1B1C1D) ] A. Severe skin atrophy
+  [075][C(1B1C1D) ] B. Hypothalamic-pituitary-adrenal (HPA) axis suppression
+  [076][C(1B1C1D) ] C. Potential cancer risk (skin malignancies and lymphoma)32.
+  [077][C(1B1C1D) ] D. Growth retardation in children
+  [078][C(1B1C1D) ] Answer & Rationale:
+  [079][C(1B1C1D) ] The correct answer is C. Potential cancer risk (skin malignancies and lymphoma).
+  [080][NC(1B1C1D,575B5F)] Rationale: The FDA has issued a black-box warning for both topical tacrolimus and pimecrolimus regarding a potential risk for cancer, including skin malignancies and lymphoma3
+  [081][NBC(1B1C1D)] Why other options are incorrect:
+  [082][NC(1B1C1D,575B5F)] A, B, and D: Skin atrophy, HPA axis suppression, and growth retardation are all potential systemic adverse effects associated with the long-term use of potent topical corticos
+
+==================== eent1.docx (333 paras) ====================
+  [000][BC(1B2450)] E-ENT Clinical Therapeutics
+  [001][C(1B2450) ] Board-Style Multiple-Choice Question Bank
+  [002][C(595959) ] Nose and Allergic Rhinitis  •  Ear  •  Eye and Glaucoma
+  [003][C(595959) ] Khaled M. Hasan, MD, MS, PhD  —  Professor of Clinical Pharmacology & Clinical Research, University of Maryland Eastern Shore
+  [004][          ] How to use this bank. 22 single-best-answer items with five options (A–E), a keyed answer, a rationale, and distractor analysis. Items are written at the PANCE/PANRE and USMLE
+  [005][BC(1B2450)] Section I — Nose, Sinuses, and Allergic Rhinitis
+  [006][BC(1B2450,595959)] Question 1  |  Topical decongestants — mechanism
+  [007][          ] A 28-year-old man presents with 4 days of nasal congestion and clear rhinorrhea following an upper respiratory tract infection. He asks about an over-the-counter nasal spray. 
+  [008][          ] A.Competitive antagonism of H₁ receptors on nasal mucosal sensory nerve endings
+  [009][          ] B.Agonism at α-adrenergic receptors, producing vasoconstriction of nasal capacitance vessels
+  [010][          ] C.Inhibition of phospholipase A₂ within nasal epithelial cells
+  [011][          ] D.Stabilization of the mast cell membrane, preventing degranulation
+  [012][          ] E.Competitive antagonism at the cysteinyl leukotriene type 1 (CysLT₁) receptor
+  [013][BC(1B2450)] Answer: B. Agonism at α-adrenergic receptors, producing vasoconstriction of nasal capacitance vessels
+  [014][          ] Rationale: Oxymetazoline is a direct-acting imidazoline sympathomimetic that stimulates α-adrenergic receptors (predominantly α₂, with α₁ activity) on the venous sinusoids of 
+  [015][          ] Why the other options are incorrect: A describes oral and intranasal antihistamines; C describes glucocorticoids acting through annexin-1; D describes cromolyn sodium; E descr
+  [016][C(1B2450) ] Clinical pearl: Limit topical decongestants to 3 consecutive days or fewer. Prolonged use produces rhinitis medicamentosa — rebound congestion driven by α-receptor downregulat
+  [017][BC(1B2450,595959)] Question 2  |  Rhinitis medicamentosa
+  [018][          ] A 34-year-old woman reports 6 weeks of progressively worsening nasal obstruction. She has used oxymetazoline nasal spray two to three times daily for the past 2 months and sta
+  [019][          ] A.Increase oxymetazoline to four times daily
+  [020][          ] B.Discontinue oxymetazoline and initiate an intranasal corticosteroid
+  [021][          ] C.Begin oral pseudoephedrine daily, indefinitely
+  [022][          ] D.Add intranasal cromolyn sodium and continue oxymetazoline
+  [023][          ] E.Refer directly for septoplasty
+  [024][BC(1B2450)] Answer: B. Discontinue oxymetazoline and initiate an intranasal corticosteroid
+  [025][          ] Rationale: This is rhinitis medicamentosa. Withdrawal of the offending topical decongestant is the definitive treatment, and an intranasal corticosteroid is started simultaneo
+  [026][          ] Why the other options are incorrect: A and D perpetuate the cause. C exchanges one decongestant for another with greater systemic toxicity and no resolution of the mucosal pat
+  [027][C(1B2450) ] Clinical pearl: Rhinitis medicamentosa is a drug-induced diagnosis made on history. Always ask specifically how long an over-the-counter nasal spray has been in use — patients
+  --- LAST 12 PARAS ---
+  [321][          ] 1.Dykewicz MS, Wallace DV, Amrol DJ, et al. Rhinitis 2020: a practice parameter update. J Allergy Clin Immunol. 2020;146(4):721-767.
+  [322][          ] 2.Wallace DV, Dykewicz MS, Oppenheimer J, Portnoy JM, Lang DM. Pharmacologic treatment of seasonal allergic rhinitis: synopsis of guidance from the 2017 Joint Task Force on Pr
+  [323][          ] 3.Seidman MD, Gurgel RK, Lin SY, et al. Clinical practice guideline: allergic rhinitis. Otolaryngol Head Neck Surg. 2015;152(1 suppl):S1-S43.
+  [324][          ] 4.US Food and Drug Administration. FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair). Drug Safety Communi
+  [325][          ] 5.Lieberthal AS, Carroll AE, Chonmaitree T, et al. The diagnosis and management of acute otitis media. Pediatrics. 2013;131(3):e964-e999.
+  [326][          ] 6.Rosenfeld RM, Schwartz SR, Cannon CR, et al. Clinical practice guideline: acute otitis externa. Otolaryngol Head Neck Surg. 2014;150(1 suppl):S1-S24.
+  [327][          ] 7.Gelman A, Chen JM, Mehdi S, Westerberg BD, Lea J. Topical antibiotic therapy of the open middle ear and ototoxicity: a review. Otol Neurotol. 2021;42(9):1283-1293.
+  [328][          ] 8.Bacharach J, Dubiner HB, Levy B, Kopczynski CC, Novack GD. Double-masked, randomized, dose-response study of AR-13324 versus latanoprost in patients with elevated intraocula
+  [329][          ] 9.Serle JB, Katz LJ, McLaurin E, et al. Two phase 3 clinical trials comparing the safety and efficacy of netarsudil to timolol in patients with elevated intraocular pressure: 
+  [330][          ] 10.Gedde SJ, Vinod K, Wright MM, et al. Primary open-angle glaucoma Preferred Practice Pattern. Ophthalmology. 2021;128(1):P71-P150.
+  [331][          ] 11.Brunton LL, Knollmann BC, eds. Goodman & Gilman’s The Pharmacological Basis of Therapeutics. 14th ed. McGraw Hill; 2023.
+  [332][          ] 12.Bennett PN, Brown MJ, Sharma P. Clinical Pharmacology. 11th ed. Churchill Livingstone/Elsevier; 2012.
+
+==================== eent2.docx (84 paras) ====================
+  [000][BC(1B2450)] Pre-class readiness quiz
+  [001][C(5A5F72) ] Glaucoma and aqueous humor pharmacology — flipped classroom session
+  [002][C(5A5F72) ] Clinical Pharmacology  ·  Department of Physician Assistant  ·  University of Maryland Eastern Shore
+  [003][BC(1B2450)] Quiz Instructions
+  [004][C(202124) ] This short quiz checks that the pre-class material landed before we meet. It covers slides 1–16 of Drugs Used for Ophthalmology Disorders and the two animations linked in the 
+  [005][C(202124) ] It is open book, untimed, and you may retake it. It is ungraded for completion, not accuracy — so answer it honestly rather than looking everything up first. I use the results
+  [006][BC(1B2450)] 1.  Aqueous humor is produced by which structure?
+  [007][          ] A.  Corneal endothelium
+  [008][          ] B.  Non-pigmented epithelium of the ciliary body
+  [009][          ] C.  Trabecular meshwork
+  [010][          ] D.  Lacrimal gland
+  [011][BC(1B2450)] 2.  Which sequence describes the normal path of aqueous humor?
+  [012][          ] A.  Ciliary body → posterior chamber → pupil → anterior chamber → trabecular meshwork → canal of Schlemm
+  [013][          ] B.  Ciliary body → anterior chamber → pupil → posterior chamber → canal of Schlemm
+  [014][          ] C.  Ciliary body → posterior chamber → trabecular meshwork → pupil → anterior chamber
+  [015][          ] D.  Lacrimal gland → anterior chamber → pupil → canal of Schlemm
+  [016][BC(1B2450)] 3.  In a healthy adult eye, roughly what share of aqueous outflow leaves by the trabecular route?
+  [017][          ] A.  About 10%
+  [018][          ] B.  About 50%
+  [019][          ] C.  About 90%
+  [020][          ] D.  All of it
+  [021][BC(1B2450)] 4.  Inhibiting which enzyme in the ciliary epithelium lowers aqueous humor production?
+  [022][          ] A.  Acetylcholinesterase
+  [023][          ] B.  Carbonic anhydrase
+  [024][          ] C.  Monoamine oxidase
+  [025][          ] D.  Rho kinase
+  [026][BC(1B2450)] 5.  Which statement about the diagnosis of glaucoma is correct?
+  [027][          ] A.  An intraocular pressure above the normal range is required for the diagnosis
+  --- LAST 12 PARAS ---
+  [072][C(202124) ] Direction of flow, and posterior versus anterior chamber
+  [073][C(202124) ] Redraw the pathway on the board before Station 2. This is the prerequisite for Case 2 — pupillary block makes no sense to a student who has the chambers reversed.
+  [074][BC(1B2450)] 3
+  [075][C(202124) ] Relative share of the two outflow routes
+  [076][C(202124) ] Spend a minute on why a drug that works on the minor route still lowers pressure by 25–30%. It reframes outflow as capacity rather than volume.
+  [077][BC(1B2450)] 4
+  [078][C(202124) ] Carbonic anhydrase as the production enzyme
+  [079][C(202124) ] Re-run the CO₂ and bicarbonate reaction. This is the item that separates students who can sort a drug into production versus outflow from students who have memorized a list.
+  [080][BC(1B2450)] 5
+  [081][C(202124) ] Glaucoma as an optic neuropathy rather than a pressure number
+  [082][C(202124) ] State it plainly before Station 2 starts, or the cases turn into pressure arithmetic and they miss that the nerve is what is being protected.
+  [083][BC(202124)] Answer key at a glance: 1-B, 2-A, 3-C, 4-B, 5-B.
+
+==================== endo100.docx (827 paras) ====================
+  [000][BC(1E3A5F)] Endocrine Clinical Pharmacology
+  [001][BC(1E3A5F)] & Therapeutics
+  [002][BC(3B82F6)] 100 Board-Style MCQs
+  [003][C(3B82F6) ] with Answers & Rationales
+  [004][C(64748B) ] 5 Options (A–E) per Question
+  [005][C(64748B) ] USMLE • PANCE • NAPLEX Exam Preparation
+  [006][BC(0F172A)] Dr. Khaled M. Hasan, MD, MS, PhD
+  [007][C(64748B) ] Professor of Clinical Pharmacology & Clinical Research
+  [008][C(64748B) ] University of Maryland Eastern Shore
+  [009][C(3B82F6) ] 2026 Guidelines Edition
+  [010][C(94A3B8) ] ADA • AACE • ATA • Endocrine Society • CDC MEC • ACOG • FDA 2025–2026 Updates
+  [011][BC(1E3A5F)] Instructions for Use
+  [012][          ] This question bank contains 100 board-style MCQs with 5 answer options (A–E) organized across 7 sections covering endocrine clinical pharmacology and therapeutics. Questions a
+  [013][          ] All questions focus exclusively on clinical pharmacology and therapeutics — mechanisms of action, drug selection, adverse effects, boxed warnings, drug interactions, monitorin
+  [014][          ] Distribution: Section 1 — Pituitary & Hypothalamic (Q1–13) • Section 2 — Thyroid (Q14–26) • Section 3 — Adrenal & Steroidogenesis (Q27–40) • Section 4 — Diabetes & Obesity (Q4
+  [015][BC(1E3A5F)] Section 1: Pituitary & Hypothalamic Pharmacology
+  [016][C(1E3A5F,3B82F6)] Q1. [Medium Case] A patient with acromegaly on octreotide LAR for 18 months develops recurrent right upper quadrant pain. Ultrasound reveals multiple gallstones. Which pharmac
+  [017][          ] A. Inhibition of cholecystokinin secretion leading to gallbladder stasis
+  [018][          ] B. Direct hepatotoxic crystal formation in bile canaliculi
+  [019][          ] C. Increased biliary cholesterol saturation from lipid metabolism alteration
+  [020][          ] D. Inhibition of bile acid synthesis via enterohepatic disruption
+  [021][          ] E. Drug-induced sphincter of Oddi spasm
+  [022][BC(059669)] Correct Answer: A
+  [023][C(059669) ] Rationale: Somatostatin analogs inhibit CCK release → decreased gallbladder contractility → bile stasis → cholelithiasis. Most common long-term ADR requiring periodic gallblad
+  [024][C(1E3A5F,3B82F6)] Q2. [Long Case] A 32-year-old woman presents with amenorrhea, galactorrhea, and a serum prolactin of 450 ng/mL. MRI reveals a 2.5 cm pituitary macroadenoma. Her physician init
+  [025][          ] A. Cabergoline is a non-ergot derivative with fewer vascular side effects
+  [026][          ] B. Cabergoline has higher D2 receptor affinity, longer duration, better tolerability, and superior tumor shrinkage compared to bromocriptine
+  [027][          ] C. Cabergoline directly destroys prolactinoma cells through cytotoxic mechanisms
+  --- LAST 12 PARAS ---
+  [815][          ] A. He should apply the gel at bedtime for optimal absorption
+  [816][          ] B. He should increase the dose if he doesn't feel improvement within 1 week
+  [817][          ] C. The gel's BBW warns of secondary virilization from skin transfer; testosterone is teratogenic — he must wash hands, cover sites, and avoid skin contact with pregnant women 
+  [818][          ] D. He should apply the gel directly to the scrotum for enhanced absorption
+  [819][          ] E. The gel can be safely shared with his daughter for her fatigue symptoms
+  [820][BC(059669)] Correct Answer: C
+  [821][C(059669) ] Rationale: Testosterone gel BBW: secondary virilization from skin-to-skin transfer. Testosterone is teratogenic to female fetuses → can cause virilization of a female fetus. M
+  [822][BC(1E3A5F)] End of Examination
+  [823][C(3B82F6) ] 100 Questions • 7 Sections • 5 Options Each • 2026 Guidelines
+  [824][BC(0F172A)] Dr. Khaled M. Hasan, MD, MS, PhD
+  [825][C(64748B) ] Professor of Clinical Pharmacology & Clinical Research
+  [826][C(94A3B8) ] © 2026 All rights reserved.
+
+==================== heme1.docx (238 paras) ====================
+  [000][BC(142D4C)] Anemia Clinical Pharmacology & Therapeutics
+  [001][BC(A61C1C)] 20 Board-Style MCQs with Answers and Rationales
+  [002][          ] PHAS 626  •  Mapped to NCCPA PANCE/PANRE and Board Readiness  •  2024–2026 Guidelines
+  [003][BC(142D4C)] Dr. Khaled M. Hasan, MD, MS, PhD
+  [004][          ] Professor of Clinical Pharmacology & Clinical Research  |  Acting Director of Student Experience
+  [005][          ] University of Maryland Eastern Shore, School of Pharmacy and Health Professions
+  [006][          ] Instructions: Choose the ONE best answer (A–E) for each question. The answer key with rationales follows Part 1.
+  [007][BC(142D4C)] Part 1. Questions
+  [008][          ] 1. A 29-year-old woman has fatigue and heavy menses. Hb 9.6 g/dL, MCV 72 fL, ferritin 6 ng/mL, TIBC 470 mcg/dL, TSAT 6%. Which finding is MOST specific for iron deficiency?
+  [009][          ] A. Low MCV
+  [010][          ] B. High TIBC
+  [011][          ] C. Low ferritin
+  [012][          ] D. Low hemoglobin
+  [013][          ] E. Low TSAT
+  [014][          ] 2. The patient above is hemodynamically stable. Per the AGA 2024 update, which regimen is MOST appropriate?
+  [015][          ] A. Ferrous sulfate 325 mg once daily or every other day
+  [016][          ] B. Ferrous sulfate 325 mg three times daily
+  [017][          ] C. Ferric carboxymaltose 750 mg IV today
+  [018][          ] D. Folic acid 1 mg daily
+  [019][          ] E. Transfuse 1 unit PRBC
+  [020][          ] 3. Why does dosing oral iron every other day improve fractional absorption?
+  [021][          ] A. It increases gastric acid secretion
+  [022][          ] B. It increases transferrin synthesis
+  [023][          ] C. It reduces ferritin synthesis
+  [024][          ] D. It avoids the hepcidin rise that follows each dose
+  [025][          ] E. It induces DMT1 in the colon
+  [026][          ] 4. A patient on levothyroxine 100 mcg daily starts ferrous sulfate. TSH rises from 2.1 to 7.8 mIU/L. What is the BEST recommendation?
+  [027][          ] A. Increase levothyroxine to 150 mcg
+  --- LAST 12 PARAS ---
+  [226][C(475569) ] Topic: Sickle cell  •  Bloom level: Apply  •  NCCPA task: Pharmaceutical therapeutics
+  [227][BC(166534)] 20. Answer: D. No transfusion; treat the cause
+  [228][          ] Rationale: The restrictive threshold for most hospitalized adults is Hb <7 g/dL (7.5 cardiac surgery; 8 orthopedic surgery or pre-existing CVD). Above threshold and asymptomat
+  [229][C(475569) ] Topic: Transfusion  •  Bloom level: Apply  •  NCCPA task: Clinical intervention
+  [230][BC(142D4C)] Key References
+  [231][          ] World Health Organization. Guideline on haemoglobin cutoffs to define anaemia in individuals and populations. Geneva: WHO; 2024.
+  [232][          ] Ko CW, et al. AGA Clinical Practice Update on Management of Iron Deficiency Anemia: Expert Review. Clin Gastroenterol Hepatol. 2024.
+  [233][          ] National Institute for Health and Care Excellence. Vitamin B12 deficiency in over 16s: diagnosis and management (NG239). 2024.
+  [234][          ] Kidney Disease: Improving Global Outcomes (KDIGO) Anemia Work Group. KDIGO 2026 Clinical Practice Guideline for Anemia in CKD. 2026.
+  [235][          ] Carson JL, et al. Red Blood Cell Transfusion: 2023 AABB International Guidelines. JAMA. 2023;330(19):1892-1902.
+  [236][          ] US Preventive Services Task Force. Folic Acid Supplementation to Prevent Neural Tube Defects. JAMA. 2023;330(5):454-459.
+  [237][          ] NCCPA. PANCE Content Blueprint (2025).
+
+==================== heme2.docx (139 paras) ====================
+  [000][B         ] Antiplatelets anticoagulants Thrombolytics Qs
+  [001][          ] Antiplatelets
+  [002][          ] A 73-year-old man with a history of coronary disease and angina pectoris is taking aspirin. The most likely mechanism of action of this agent involves which of the following?
+  [003][          ] (A) Increased levels of cAMP
+  [004][          ] (B) Increased levels of cGMP
+  [005][          ] (C) Increased levels of cGTP
+  [006][          ] (D) Increased levels of prostacyclin
+  [007][          ] (E) Increased levels of thrombin
+  [008][          ] A 61-year-old man with hypertension develops atrial fibrillation. His medications include simvastatin and
+  [009][          ] metoprolol. His physician prescribes an anticoagulant for clot prophylaxis, which directly inhibits thrombin.
+  [010][          ] Which drug is this?
+  [011][          ] (A) Aspirin
+  [012][          ] (B) Dabigatran
+  [013][          ] (C) Heparin
+  [014][          ] (D) Ticlopidine
+  [015][          ] (E) Warfarin
+  [016][          ] A 50-year-old man presents to the emergency department with acute-onset left-sided crushing chest pain.
+  [017][          ] An ECG shows ST elevations in II, III, and aVF. He is immediately rushed to the catheterization lab and
+  [018][          ] three stents are placed. Because of the insertion of stents, he has started on ticlopidine. Which of the
+  [019][          ] following is a common side effect of ticlopidine?
+  [020][          ] Gastric ulcers
+  [021][          ] Neutropenia
+  [022][          ] Osteoporosis
+  [023][          ] Seizures
+  [024][          ] Tinnitus
+  [025][          ] A 75-year-old man is brought to the emergency department with right calf pain and swelling. Three
+  [026][          ] weeks ago, he underwent a radical cystectomy for invasive bladder cancer. Ultrasound reveals a right pelvic
+  [027][          ] vein deep venous thrombosis. The patient was treated with a bolus of heparin, and a heparin drip
+  --- LAST 12 PARAS ---
+  [127][          ] overdose: abdominal pain, nausea, vomiting, and gastric
+  [128][          ] bleeding. The antidote for iron poisoning is deferoxamine,
+  [129][          ] which chelates the iron from the blood. If
+  [130][          ] this fails, the next option is dialysis. (A) Aminocaproic
+  [131][          ] acid is used as the antidote for tPA and streptokinase overdose. (C) Dimercaprol chelates many metals,
+  [132][          ] including
+  [133][          ] lead, mercury, arsenic, and copper.
+  [134][          ] (D) Penicillamine is a chelating agent used as the antidote
+  [135][          ] for lead, copper, arsenic, and gold. (E) Succimer
+  [136][          ] is a chelating agent used as the antidote for lead,
+  [137][          ] mercury,
+  [138][          ] arsenic, and gold.
+
+==================== heme3.docx (27 paras) ====================
+  [000][BC(222222)] Anemia Questions
+  [001][          ] A 28-year-old female presented to casualty with an alleged history of consumption of 90 tablets of iron tablets polyfol forte (100mg elemental iron + folic acid 0.5mg) with su
+  [002][          ] Deferoxamine
+  [003][          ] Folic acid
+  [004][          ] Ferrous gluconate
+  [005][C(222222) ] Vitamin B12Neostigmine
+  [006][          ] Atropine
+  [007][C(222222) ] The absorption of oral iron preparations can be facilitated by co-administering which of the following?A. AntacidsB. TetracyclinesC. PhosphatesD. Ascorbic acidE. H2 blockers
+  [008][C(222222) ] Drug Therapy of Anemia (part 2) QuestionsCase 1
+  [009][C(222222) ] A 25-year-old patient with a history of a duodenal ulcer came to the clinic. He as complaining of easy fatigability and palpitation. He is noted to have pallor and tachycardia
+  [010][C(222222) ] Which of the following laboratory findings would most likely be present in this patient?Normal Mean corpuscular volume (MCV)High levels of iron, ferritin, and transferrin satu
+  [011][C(222222) ] High levels of Vitamin B12 and folate
+  [012][C(222222) ] Low levels of iron, ferritin, and transferrin saturation
+  [013][C(222222) ] Normal levels of all iron-related parameters
+  [014][C(222222,FF0000)] Drug Therapy of Anemia (part 2) QuestionsA 25-year-old patient with a history of a duodenal ulcer came to the clinic. He was complaining of easy fatigability and palpitation. 
+  [015][C(222222) ] Drug Therapy of Anemia (part 2) QuestionsCase 6A child of 3 years of age has clinical and laboratory signs of moderate microcytic anemia with low serum ferritin level. Choose 
+  [016][C(222222) ] Erythropoietin
+  [017][C(222222) ] Oral B12 supplementsOral folic acid preparations Oral iron Only diet with food rich in iron.
+  [018][          ] A 57-year-old man presents with progressively worsening shortness of breath and new-onset hemoptysis.
+  [019][          ] He has a 34 pack-year history of smoking. A chest X-ray reveals a circular lesion in the right upper lobe.
+  [020][          ] He begins taking methotrexate as part of a chemotherapy regimen. Which is a potential complication of
+  [021][          ] methotrexate therapy?
+  [022][          ] (A) α-Thalassemia
+  [023][          ] (B) β-Thalassemia
+  [024][          ] (C) Macrocytic anemia
+  [025][          ] (D) Microcytic anemia
+  [026][          ] (E) Normocytic anemia
+
+==================== heme4.docx (154 paras) ====================
+  [000][B         ] Assessment Questions for Blood Disorders/Chemotherapeutic Drugs II – 2022
+  [001][B         ] Quiz I -New set of questions-02-14-2022
+  [002][N         ] A 67-year-old female visits the clinic and is being assessed for anemia. Preliminary laboratory results indicate a megaloblastic anemia. The PCP decides to initiate her on Fol
+  [003][N         ] Vitamin C
+  [004][N         ] Iron
+  [005][N         ] Vitamin K
+  [006][N         ] *Vitamin B-12
+  [007][          ] Course PHAS 626 Learning objective (7); Learning outcome (5); Spring 2022 MO
+  [008][N         ] Which of the following agents exerts its mechanism of action by binding to programmed death ligand I (PDL-1) on tumor cells?
+  [009][N         ] Rituximab
+  [010][N         ] Bevacizumab
+  [011][N         ] *Atezolizumab
+  [012][N         ] Denosumab
+  [013][          ] Course PHAS 626 Learning objective (5); Learning outcome (5); Spring 2022 MO
+  [014][N         ] Which of the following agents produce neurotoxicity as a major toxicity that manifests in the gastrointestinal tract as severe constipation that can result in colicky abdomina
+  [015][N         ] Carboplatin
+  [016][N         ] Vinorelbine
+  [017][N         ] *Vincristine
+  [018][N         ] Vinblastine
+  [019][          ] Course PHAS 626 Learning objective (5); Learning outcomes (5); Spring 2022 MO
+  [020][N         ] A 42-year-old male is being treated for Hodgkin lymphoma with the ABVD regimen. After completing 4 of the 6 scheduled cycles, he presents to the clinic with symptoms of cough 
+  [021][N         ] Adriamycin
+  [022][N         ] *Bleomycin
+  [023][N         ] Vinblastin
+  [024][N         ] Dacarbazine
+  [025][          ] Course PHAS 626 Learning objective (5); Learning outcome (5); Spring 2022 MO
+  [026][N         ] A 73 year old male with a DVT diagnoses and a baseline INR of 1.1 is started on warfarin 5 mg daily on days 1 and 2 and enoxaparin 80 mg SC BID. He does not have any history o
+  [027][N         ] Hold warfarin today
+  --- LAST 12 PARAS ---
+  [142][N         ] *Docetaxel
+  [143][N         ] Carboplatin
+  [144][N         ] Cisplatin
+  [145][          ] Course PHAS 626 Learning objective (5); Learning outcome (5); Spring 2022 MO
+  [146][N         ] Which of the following is a commonly reported adverse reaction by patients on filgrastim?
+  [147][N         ] Diarrhea
+  [148][N         ] Nausea and vomiting
+  [149][N         ] *Bone pain
+  [150][N         ] Hypertension
+  [151][          ] Course PHAS 626 Learning objective (5); Learning outcome (5); Spring 2022 MO
+  [152][B         ] Submitted By:Marie-Therese Oyalowo, PharmD, BCOP, RN
+  [153][B         ] Date:February 13, 2022
+
+==================== immuno.docx (281 paras) ====================
+  [000][C(1B1C1D) ] Multiple-choice questions of immunopharmacology based on the provided lecture material, with five answer options for each.
+  [001][C(1B1C1D) ] 1. Which of the following is an example of a cell involved in the non-specific (innate) immune response?
+  [002][C(1B1C1D) ] A. B Lymphocytes
+  [003][C(1B1C1D) ] B. T Helper Cells
+  [004][C(1B1C1D) ] C. Cytotoxic T Cells
+  [005][C(1B1C1D) ] D. Plasma Cells
+  [006][C(1B1C1D) ] E. Macrophages
+  [007][C(1B1C1D) ] Answer: E. Macrophages
+  [008][C(1B1C1D,575B5F)] Rationale: Macrophages are phagocytes listed as part of the non-specific (innate) immune system, which provides a fast but general response to pathogens11111111. B and T lymph
+  [009][C(1B1C1D) ] 2. The humoral immune response is primarily mediated by which type of cell?
+  [010][C(1B1C1D) ] A. T Lymphocytes
+  [011][C(1B1C1D) ] B. B Lymphocytes
+  [012][C(1B1C1D) ] C. Natural Killer Cells
+  [013][C(1B1C1D) ] D. Dendritic Cells
+  [014][C(1B1C1D) ] E. Monocytes
+  [015][C(1B1C1D) ] Answer: B. B Lymphocytes
+  [016][C(1B1C1D,575B5F)] Rationale: The humoral response, a component of adaptive immunity, is mediated by B lymphocytes (B cells) through the formation of antibodies333333333.
+  [017][C(1B1C1D) ] 3. What is the primary function of Cytotoxic T cells (CD8+)?
+  [018][C(1B1C1D) ] A. To produce antibodies
+  [019][C(1B1C1D) ] B. To present antigens to other immune cells
+  [020][C(1B1C1D) ] C. To kill virus-infected cells and tumor cells
+  [021][C(1B1C1D) ] D. To activate B cells
+  [022][C(1B1C1D) ] E. To phagocytose bacteria
+  [023][C(1B1C1D) ] Answer: C. To kill virus-infected cells and tumor cells
+  [024][C(1B1C1D,575B5F)] Rationale: Cytotoxic T cells are a main component of the cell-mediated response and are responsible for killing cells that are infected with viruses or have become cancerous44
+  [025][C(1B1C1D) ] 4. According to the diagrams, the interaction between an Antigen-Presenting Cell (APC) and a T helper cell involves which of the following molecules?
+  [026][C(1B1C1D) ] A. MHC, CD4, and CD28
+  [027][C(1B1C1D) ] B. IgE and Mast cells
+  --- LAST 12 PARAS ---
+  [269][C(1B1C1D) ] 19. A patient taking methyldopa develops hemolytic anemia. This reaction is an example of which type of drug allergy?
+  [270][C(1B1C1D) ] A. Type I (IgE-mediated)
+  [271][C(1B1C1D) ] B. Type II (Cytotoxic)
+  [272][C(1B1C1D) ] C. Type III (Immune complex)
+  [273][C(1B1C1D) ] D. Type IV (Cell-mediated)
+  [274][C(1B1C1D) ] E. Anaphylactoid reaction
+  [275][C(1B1C1D) ] 20. Filgrastim is an immunostimulant used to treat neutropenia. What is its mechanism of action?
+  [276][C(1B1C1D) ] A. It is a recombinant GM-CSF
+  [277][C(1B1C1D) ] B. It is a synthetic form of IL-11
+  [278][C(1B1C1D) ] C. It is a Granulocyte Colony-Stimulating Factor (G-CSF) analog
+  [279][C(1B1C1D) ] D. It directly inhibits T-cell function
+  [280][C(1B1C1D) ] E. It is a monoclonal antibody against B-cells
+
+==================== onc.docx (435 paras) ====================
+  [000][B         ] ANTICANCER DRUGS — HIGHYIELD MCQs (WITH ANSWERS & EXPLANATIONS)
+  [001][          ] (PANCE/USMLE/UWorld style)
+  [002][B         ] MCQ 1 — Bleomycin Toxicity
+  [003][          ] A 59yearold man receiving ABVD chemotherapy for Hodgkin lymphoma develops a new cough and progressive dyspnea. Which drug in his regimen is most strongly associated with pulmo
+  [004][N         ] Vinblastine
+  [005][N         ] Bleomycin
+  [006][N         ] Dacarbazine
+  [007][N         ] Cyclophosphamide
+  [008][N         ] Doxorubicin
+  [009][          ] Correct Answer: B. BleomycinExplanation: Bleomycin causes dosedependent pulmonary fibrosis due to freeradical–mediated lung injury. It is the classic pulmonarytoxic chemothera
+  [010][B         ] MCQ 2 — Methotrexate Rescue
+  [011][          ] A patient receiving highdose methotrexate develops severe mucositis and megaloblastic anemia. Which agent should be administered to reduce toxicity?
+  [012][N         ] Mesna
+  [013][N         ] Filgrastim
+  [014][N         ] Leucovorin
+  [015][N         ] Vitamin B12
+  [016][N         ] Prednisone
+  [017][          ] Correct Answer: C. LeucovorinExplanation: Leucovorin (folinic acid) bypasses DHFR inhibition and rescues normal cells from MTX toxicity.
+  [018][B         ] MCQ 3 — Cyclophosphamide Toxicity
+  [019][          ] A 45yearold woman treated with cyclophosphamide for breast cancer develops dysuria and hematuria. Which metabolite is responsible?
+  [020][N         ] Acrolein
+  [021][N         ] Doxorubicinol
+  [022][N         ] Cisplatin
+  [023][N         ] Hydroxyurea
+  [024][N         ] Oxalate
+  [025][          ] Correct Answer: A. AcroleinExplanation: Cyclophosphamide → metabolized to acrolein, which causes hemorrhagic cystitis. Prevented with mesna + hydration.
+  [026][B         ] MCQ 4 — Cisplatin Toxicity
+  [027][          ] Which chemotherapy drug is most associated with nephrotoxicity, ototoxicity, neurotoxicity, and severe nausea/vomiting?
+  --- LAST 12 PARAS ---
+  [423][B         ] **Correct Answer:** **B. Rasburicase**
+  [424][B         ] **Explanation:** Rasburicase is a recombinant urate oxidase. Unlike Allopurinol (which prevents uric acid formation), Rasburicase actively breaks down existing uric acid into 
+  [425][B         ] ---
+  [426][B         ] ### 30. Pancreatitis Side Effect
+  [427][B         ] A 6‑year‑old girl being treated for Acute Lymphoblastic Leukemia (ALL) develops severe epigastric pain radiating to her back, accompanied by nausea and vomiting. Laboratory te
+  [428][B         ] **Which chemotherapy agent is most likely responsible?**
+  [429][B         ] A. L‑Asparaginase
+  [430][B         ] B. Vincristine
+  [431][B         ] C. Prednisone
+  [432][B         ] D. Daunorubicin
+  [433][B         ] **Correct Answer:** **A. L‑Asparaginase**
+  [434][B         ] **Explanation:** L-Asparaginase deprives leukemia cells of asparagine. Its characteristic side effects include acute pancreatitis, thrombosis (due to decreased clotting factor
+
+==================== ra_oa.docx (270 paras) ====================
+  [000][C(1B1C1D) ] 20 clinical case-based multiple-choice questions—10 for Rheumatoid Arthritis and 10 for Osteoarthritis—derived from your lecture slides. Each question focuses on treatment, cl
+  [001][BC(1B1C1D)] 🩸 Rheumatoid Arthritis (RA): Clinical Case & Lab Value–Focused MCQs
+  [002][BC(1B1C1D)] 1. Initial Treatment Selection
+  [003][NC(1B1C1D)] Case: A 48-year-old woman is newly diagnosed with moderate-to-severe rheumatoid arthritis. Her lab results are positive for both Rheumatoid Factor (RF) and Anti-CCP antibodies
+  [004][NC(1B1C1D)] Question: According to the lecture, which agent is the preferred first-line DMARD due to its superior long-term outcomes?
+  [005][NC(1B1C1D)] A. Hydroxychloroquine
+  [006][NC(1B1C1D)] B. Sulfasalazine
+  [007][NC(1B1C1D)] C. Methotrexate
+  [008][NC(1B1C1D)] D. Adalimumab
+  [009][NC(1B1C1D)] ✅ Correct Answer: C. Methotrexate
+  [010][NC(1B1C1D,444746)] 💡 Rationale: Methotrexate is the preferred Disease-Modifying Antirheumatic Drug (DMARD) for most RA patients because of its superior long-term outcomes1111.
+  [011][NC(1B1C1D)] 🎯 Learning Objective: Identify the preferred first-line DMARD for a patient with newly diagnosed RA and poor prognostic factors.
+  [012][BC(1B1C1D)] 2. Monitoring for Drug Toxicity
+  [013][NC(1B1C1D)] Case: A 55-year-old patient on weekly methotrexate for RA presents for a routine check-up. His lab work reveals elevated ALT/AST levels and a decreased white blood cell count.
+  [014][NC(1B1C1D)] Question: These lab findings are most indicative of which two serious adverse reactions to methotrexate?
+  [015][NC(1B1C1D)] A. Pulmonary fibrosis and Stomatitis
+  [016][NC(1B1C1D)] B. Hepatotoxicity and Bone marrow suppression
+  [017][NC(1B1C1D)] C. Renal impairment and GI ulcerations
+  [018][NC(1B1C1D)] D. Alopecia and Thrombocytosis
+  [019][NC(1B1C1D)] ✅ Correct Answer: B. Hepatotoxicity and Bone marrow suppression
+  [020][NC(1B1C1D,444746)] 💡 Rationale: Methotrexate can cause serious adverse reactions, including hepatotoxicity (liver damage) and bone marrow suppression, which can lead to leukopenia (low white blo
+  [021][NC(1B1C1D)] 🎯 Learning Objective: Recognize key lab abnormalities associated with methotrexate toxicity.
+  [022][BC(1B1C1D)] 3. Mitigating DMARD Side Effects
+  [023][NC(1B1C1D)] Case: A 62-year-old male being treated with methotrexate for RA complains of significant nausea and develops oral ulcers.
+  [024][NC(1B1C1D)] Question: Which vitamin supplement is recommended to be co-administered to reduce these specific toxicities?
+  [025][NC(1B1C1D)] A. Vitamin D
+  [026][NC(1B1C1D)] B. Pyridoxine (Vitamin B6)
+  [027][NC(1B1C1D)] C. Thiamine (Vitamin B1)
+  --- LAST 12 PARAS ---
+  [258][          ] Case: A 74-year-old woman with OA and hypertension needs analgesia.Question: Which treatment minimizes systemic risk?A. Oral ibuprofenB. Topical diclofenac gelC. Oral celecoxi
+  [259][          ] ✅ Correct Answer: B. Topical diclofenac gel💡 Rationale: Topical NSAIDs provide local relief with minimal systemic exposure.🎯 Learning Objective: Choose analgesic therapy based
+  [260][B         ] 8. Duloxetine Monitoring
+  [261][          ] Case: A 69-year-old OA patient starts duloxetine for pain.Question: Which lab is most important to check before therapy?A. ESRB. LFTsC. CBCD. Uric acid
+  [262][          ] ✅ Correct Answer: B. LFTs💡 Rationale: Duloxetine is hepatically metabolized and may cause liver injury.🎯 Learning Objective: Implement lab monitoring for SNRIs used in OA pain
+  [263][B         ] 9. Intra-articular Corticosteroid Effects
+  [264][          ] Case: A 62-year-old man receives intra-articular corticosteroid injection for knee OA.Question: Which parameters should be monitored?A. Blood glucose and blood pressureB. ESR 
+  [265][          ] ✅ Correct Answer: A. Blood glucose and blood pressure💡 Rationale: Corticosteroids can cause transient hyperglycemia and hypertension.🎯 Learning Objective: Recognize systemic e
+  [266][B         ] 10. Glucosamine/Chondroitin Use
+  [267][          ] Case: A 71-year-old woman asks about glucosamine and chondroitin supplements.Question: What is the correct evidence-based advice?A. Strongly recommended by ACRB. Effective and
+  [268][          ] ✅ Correct Answer: C. No better than placebo💡 Rationale: Studies show minimal efficacy; ACR recommends against their routine use.🎯 Learning Objective: Evaluate supplement effic
+  [269][          ] Would you like me to format these into a PowerPoint quiz deck or Kahoot-compatible interactive file for classroom use?
+
+==================== resp.docx (521 paras) ====================
+  [000][B         ] BoardStyle Clinical Case Studies Questions
+  [001][          ] match the structure, rigor, and clinical decision framework of Asthma and COPDFaculty.2026.Access.V3.pptx, and specifically aligned with PANCE / PANRE and USMLE Step 1–3 expec
+  [002][          ] Each case includes:
+  [003][N         ] Clinical vignette (examstyle, no fluff)
+  [004][N         ] 4–5 MCQs
+  [005][NB        ] Correct answer
+  [006][NB        ] Concise but boardgrade explanation
+  [007][N         ] Explicit linkage to GINA 2025 / GOLD 2026, pharmacology, or pathophysiology emphasis
+  [008][B         ] ✅ ASTHMA CASES (1–25)
+  [009][B         ] Case 1 – Mild Asthma, Guideline Shift
+  [010][          ] A 19yearold college student has episodic wheezing once every 2 weeks. No nighttime symptoms. FEV₁ 95%. Currently uses albuterol PRN.
+  [011][          ] Best treatment per GINA 2025?A. Continue SABA onlyB. Add daily lowdose ICSC. Asneeded lowdose ICS–formoterolD. Add montelukast
+  [012][B         ] ✅ Answer: C
+  [013][          ] Explanation:GINA 2025 eliminated SABA monotherapy. Asneeded lowdose ICSformoterol provides both bronchodilation and immediate antiinflammatory protection even in Step 1 diseas
+  [014][B         ] Case 2 – Moderate Persistent Asthma
+  [015][          ] A 35yearold woman reports daily symptoms and weekly nocturnal awakenings. FEV₁ 70%.
+  [016][          ] Best controller regimen?A. Lowdose ICS aloneB. Mediumdose ICS aloneC. Lowdose ICS–formoterol MARTD. LABA alone
+  [017][B         ] ✅ Answer: C
+  [018][          ] Explanation:Moderate persistent asthma → Step 3. Preferred Track 1 therapy is lowdose ICSformoterol MART. LABA monotherapy is contraindicated.
+  [019][B         ] Case 3 – LABA Safety
+  [020][          ] Which statement explains why LABA monotherapy is dangerous in asthma?
+  [021][          ] A. Causes mucus pluggingB. Masks inflammation → fatal exacerbationsC. Causes bronchospasmD. Induces IgE release
+  [022][B         ] ✅ Answer: B
+  [023][          ] Explanation:LABAs relieve bronchospasm but do not treat eosinophilic/mastcell inflammation → ↑ mortality if used alone.
+  [024][B         ] Case 4 – ExerciseInduced Bronchoconstriction
+  [025][          ] A 16yearold athlete wheezes only during running. Rest resolves symptoms.
+  [026][          ] Best preventive option?A. Albuterol after exerciseB. Montelukast dailyC. Highdose ICSD. Oral prednisone
+  [027][B         ] ✅ Answer: B
+  --- LAST 12 PARAS ---
+  [509][C(1F1F1F) ] B) Symptom burden and impact on quality of life
+  [510][C(1F1F1F) ] C) Eosinophil count
+  [511][C(1F1F1F) ] D) Exacerbation history
+  [512][C(1F1F1F) ] Answer & Explanation: B - The Modified Medical Research Council (mMRC) questionnaire and COPD Assessment Test (CAT) evaluate the patient's symptom burden, which, along with ex
+  [513][BC(1F1F1F)] Case 50
+  [514][C(1F1F1F) ] Vignette: You are counseling a medical student on the difference between asthma and COPD pharmacotherapy paradigms.
+  [515][C(1F1F1F) ] Question: Which of the following statements summarizes the primary difference in initial maintenance therapy approaches?
+  [516][C(1F1F1F) ] A) Asthma starts with bronchodilators; COPD starts with ICS
+  [517][C(1F1F1F) ] B) Asthma starts with ICS (anti-inflammatory); COPD starts with bronchodilators (LABA/LAMA)
+  [518][C(1F1F1F) ] C) Both diseases require immediate biologic therapy
+  [519][C(1F1F1F) ] D) Neither disease utilizes short-acting relief medications
+  [520][C(1F1F1F) ] Answer & Explanation: B - Because asthma is primarily an inflammatory disease, the foundation of therapy is ICS (Track 1). Because COPD is primarily an obstructive/mechanical 

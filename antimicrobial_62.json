@@ -1,0 +1,1428 @@
+[
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A 56-year-old woman is admitted with fever, productive cough, and dyspnea. Chest radiography shows bilateral infiltrates consistent with pneumonia. Blood and sputum cultures are drawn, results are pending, and she is started on ceftriaxone plus azithromycin within one hour of presentation. Which term best describes the antimicrobial strategy used in this patient?",
+    "options": [
+      "Definitive therapy",
+      "Empiric therapy",
+      "Prophylactic therapy",
+      "Chronic suppressive therapy",
+      "Concentration-dependent therapy"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Empiric therapy is started before the causative organism is known, and is chosen to cover the pathogens most likely at that site of infection. Ceftriaxone plus azithromycin covers Streptococcus pneumoniae, Haemophilus influenzae, and the atypicals (Mycoplasma, Chlamydophila, Legionella). Once culture and susceptibility data return, the regimen is narrowed — that step is definitive (or directed) therapy (A). Prophylaxis (C) prevents infection that has not yet occurred; suppressive therapy (D) holds a chronic infection in check after the acute phase is treated. E is a pharmacodynamic descriptor, not a treatment strategy, and is in any case wrong here: both β-lactams and macrolides kill in a time-dependent fashion.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 1,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A patient with bacterial meningitis requires an antibacterial agent that achieves adequate cerebrospinal fluid (CSF) concentrations. Which of the following has the LEAST influence on how well a drug penetrates into the CSF?",
+    "options": [
+      "Lipid solubility of the drug",
+      "Degree of plasma protein binding",
+      "Minimum inhibitory concentration (MIC) of the drug",
+      "Molecular weight of the drug",
+      "Presence of meningeal inflammation"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. The MIC describes the potency of a drug against a particular organism — it says nothing about the drug's ability to cross the blood–brain barrier. Penetration is governed by physicochemical properties: small, lipophilic, minimally protein-bound molecules cross most readily (A, B, D), and inflamed meninges are far more permeable than healthy ones (E), which is why dexamethasone given with antibiotics can reduce CSF penetration of vancomycin. Note the clinical corollary: MIC and penetration are both needed — a drug must reach the site and exceed the MIC once there.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 2,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A 70-year-old man with an estimated creatinine clearance of 25 mL/min requires antimicrobial therapy. Which of the following agents most requires dose adjustment and serum concentration monitoring because of renal elimination and a narrow therapeutic index?",
+    "options": [
+      "Doxycycline",
+      "Amikacin",
+      "Rifampin",
+      "Tigecycline",
+      "Ceftriaxone"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Amikacin, like all aminoglycosides, is cleared almost entirely by glomerular filtration and has a narrow therapeutic index, so accumulation produces nephrotoxicity and irreversible ototoxicity. Dose and interval must be adjusted and concentrations monitored. Doxycycline and tigecycline (A, D) are largely eliminated by non-renal routes, rifampin (C) is hepatically metabolized and biliary excreted, and ceftriaxone (E) is the one cephalosporin that needs no renal adjustment because roughly half is excreted in bile.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 3,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A 24-year-old woman at 34 weeks' gestation presents with dysuria, urinary frequency, and low-grade fever and is diagnosed with a urinary tract infection. Which of the following antibiotics is the most appropriate choice?",
+    "options": [
+      "Trimethoprim/sulfamethoxazole",
+      "Doxycycline",
+      "Amoxicillin",
+      "Gentamicin",
+      "Ciprofloxacin"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. β-Lactams such as amoxicillin (and cephalexin) have the longest safety record in pregnancy and are first-line for uncomplicated UTI. Trimethoprim/sulfamethoxazole (A) is avoided near term because sulfonamides displace bilirubin from albumin and risk kernicterus, and trimethoprim is a folate antagonist best avoided in the first trimester. Doxycycline (B) deposits in fetal teeth and bone. Aminoglycosides (D) carry a risk of fetal eighth-nerve damage. Fluoroquinolones (E) are avoided because of cartilage toxicity in immature animals.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 4,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "Which of the following antimicrobials has a prolonged postantibiotic effect and concentration-dependent killing, making extended-interval (once-daily) dosing rational?",
+    "options": [
+      "Gentamicin",
+      "Penicillin G",
+      "Vancomycin",
+      "Aztreonam",
+      "Cefazolin"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Aminoglycosides kill in proportion to peak concentration and continue to suppress bacterial regrowth for hours after concentrations fall below the MIC. Extended-interval dosing therefore maximizes the peak-to-MIC ratio while allowing a trough low enough to let renal tubular cells recover. The β-lactams (B, D, E) show time-dependent killing with a negligible postantibiotic effect against gram-negative organisms, and efficacy tracks with the time concentrations remain above the MIC. Vancomycin (C) is best predicted by the 24-hour AUC/MIC ratio.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 5,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A gram-negative isolate is resistant to carbapenems, and molecular testing shows no carbapenemase but a marked reduction in outer membrane porin expression. This resistance is best classified as which of the following mechanisms?",
+    "options": [
+      "Alteration of the drug target",
+      "Decreased intracellular drug accumulation",
+      "Enzymatic inactivation of the drug",
+      "Bypass of the inhibited metabolic pathway",
+      "Target site protection by a ribosomal protection protein"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Carbapenems reach the periplasm of gram-negative bacteria through OprD-type porin channels. Losing or altering those channels lowers the amount of drug that accumulates at the target — the same functional category as efflux pump overexpression. Altered targets (A) describe mecA-mediated PBP2a or ribosomal methylation; enzymatic inactivation (C) describes β-lactamases and aminoglycoside-modifying enzymes; pathway bypass (D) describes sulfonamide resistance via exogenous folate uptake; ribosomal protection (E) describes tet(M)-mediated tetracycline resistance.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 6,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A 39-year-old man with no drug allergies and no history of MRSA colonization is scheduled for elective total knee arthroplasty. Which agent is the most appropriate choice for surgical prophylaxis against skin flora such as Staphylococcus aureus and Streptococcus pyogenes?",
+    "options": [
+      "Cefazolin",
+      "Vancomycin",
+      "Levofloxacin",
+      "Cefepime",
+      "Metronidazole"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Cefazolin is the standard of care for prophylaxis in orthopedic implant surgery: it is reliably active against methicillin-susceptible S. aureus and streptococci, achieves excellent bone and soft tissue concentrations, and has a half-life convenient for intraoperative redosing. Vancomycin (B) is reserved for documented MRSA colonization, a severe β-lactam allergy, or institutions with high MRSA rates — it is slower to kill MSSA and requires a prolonged infusion. Levofloxacin and cefepime (C, D) are unnecessarily broad and drive resistance. Metronidazole (E) covers only anaerobes and has no role in clean orthopedic cases.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 7,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "Which of the following adverse drug reactions is an absolute contraindication to ever rechallenging the patient with the offending agent?",
+    "options": [
+      "Pruritic maculopapular rash from amoxicillin",
+      "Stevens–Johnson syndrome from trimethoprim/sulfamethoxazole",
+      "Nausea and epigastric discomfort from clarithromycin",
+      "Clostridioides difficile infection after moxifloxacin",
+      "Infusion-related flushing from vancomycin"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Stevens–Johnson syndrome and toxic epidermal necrolysis are severe, T-cell–mediated delayed hypersensitivity reactions with substantial mortality; the offending drug and its close relatives are permanently contraindicated, and desensitization is never appropriate. A benign rash (A) does not preclude rechallenge, and penicillin allergy can be evaluated by skin testing or oral challenge — most labeled patients are not truly allergic. Gastrointestinal intolerance (C) is a predictable pharmacologic effect, not an allergy. C. difficile infection (D) is a consequence of flora disruption. Vancomycin flushing (E) is a direct mast cell degranulation reaction, not IgE-mediated, and is managed by slowing the infusion and pretreating with an antihistamine.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 8,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A patient recalls that years ago, while being treated intravenously for a methicillin-resistant Staphylococcus aureus infection, he developed intense itching and a red rash over his face, neck, and upper trunk partway through the infusion. The nurse slowed the drip and the reaction settled. Which drug most likely caused this?",
+    "options": [
+      "Ampicillin",
+      "Chloramphenicol",
+      "Erythromycin",
+      "Vancomycin",
+      "Linezolid"
+    ],
+    "correct": [
+      3
+    ],
+    "rationale": "Correct Answer: D. This is vancomycin flushing syndrome (formerly \"red man syndrome\"), caused by rate-related, non–IgE-mediated histamine release from mast cells and basophils. It is dose- and infusion-rate dependent, so it is prevented by infusing at no more than 10 mg/min (at least 60 minutes per gram) and pretreating with diphenhydramine. Because it is not a true allergy, vancomycin can be continued. Of the distractors, only vancomycin and linezolid treat MRSA, and linezolid (E) causes neither flushing nor infusion-rate reactions.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 9,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "Which of the following antimicrobial classes exerts its bactericidal effect by inhibiting synthesis of the bacterial cell wall?",
+    "options": [
+      "Aminoglycosides",
+      "β-Lactams",
+      "Macrolides",
+      "Tetracyclines",
+      "Fluoroquinolones"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. β-Lactams acylate the active site of the penicillin-binding proteins that cross-link peptidoglycan, halting cell wall assembly and leaving the organism vulnerable to osmotic lysis. Aminoglycosides, macrolides, and tetracyclines (A, C, D) are protein synthesis inhibitors acting at the 30S or 50S ribosomal subunit; fluoroquinolones (E) inhibit DNA gyrase and topoisomerase IV. Glycopeptides (vancomycin), lipoglycopeptides, fosfomycin, and bacitracin also inhibit cell wall synthesis, but at steps other than transpeptidation.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 10,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "Which of the following agents demonstrates concentration-dependent bactericidal activity, so that efficacy correlates with the peak concentration-to-MIC ratio?",
+    "options": [
+      "Amoxicillin",
+      "Daptomycin",
+      "Piperacillin/tazobactam",
+      "Clindamycin",
+      "Cefepime"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Daptomycin's rate and extent of killing rise with increasing peak concentration, which is why it is given as a single large once-daily dose. Aminoglycosides and fluoroquinolones behave the same way. All β-lactams (A, C, E) are time-dependent: what matters is the fraction of the dosing interval during which free drug exceeds the MIC, which is why prolonged or continuous infusion of piperacillin/tazobactam and cefepime is used for serious gram-negative infection. Clindamycin (D), a lincosamide protein synthesis inhibitor, is also time-dependent.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 11,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "Which of the following agents is best described as a narrow-spectrum antimicrobial?",
+    "options": [
+      "Imipenem",
+      "Ceftriaxone",
+      "Isoniazid",
+      "Ciprofloxacin",
+      "Piperacillin/tazobactam"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Isoniazid is active essentially only against mycobacteria, because it is a prodrug activated by the mycobacterial catalase-peroxidase KatG and inhibits InhA in mycolic acid synthesis — a pathway unique to that genus. The others are broad-spectrum agents covering multiple gram-positive and gram-negative species, and each carries a correspondingly higher risk of collateral damage to the normal flora, superinfection with C. difficile or Candida, and selection of resistance. Narrowing therapy once susceptibilities return is a core antimicrobial stewardship principle.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 12,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A 3-day-old term neonate develops fever, lethargy, and poor feeding, and empiric antibacterial therapy is required. Which agent is the most appropriate choice in this age group?",
+    "options": [
+      "Trimethoprim/sulfamethoxazole",
+      "Ampicillin",
+      "Chloramphenicol",
+      "Tetracycline",
+      "Ciprofloxacin"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Ampicillin is safe and effective in neonates and, combined with gentamicin or cefotaxime, is the standard empiric regimen for early-onset neonatal sepsis — it covers group B Streptococcus, Escherichia coli, and Listeria monocytogenes. Sulfonamides (A) displace bilirubin from albumin and risk kernicterus. Chloramphenicol (C) accumulates because neonatal UDP-glucuronyl transferase is immature, producing gray baby syndrome. Tetracyclines (D) bind calcium in developing teeth and bone. Fluoroquinolones (E) are avoided in this population except when no alternative exists.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 13,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Principles of Therapy",
+    "wheelClassId": "abx_principles",
+    "type": "mcq",
+    "stem": "A patient develops an exaggerated sunburn-like reaction on sun-exposed skin after several days of outpatient antibiotic therapy. Which of the following is most likely responsible?",
+    "options": [
+      "Azithromycin",
+      "Doxycycline",
+      "Gentamicin",
+      "Ceftriaxone",
+      "Linezolid"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Photosensitivity is a class effect of tetracyclines, and is most pronounced with doxycycline and demeclocycline; patients should be counseled on sun avoidance, protective clothing, and broad-spectrum sunscreen. Fluoroquinolones and sulfonamides also cause phototoxicity, so the same counseling applies. The other listed agents have different signature toxicities: azithromycin (A) gastrointestinal upset and QT prolongation, gentamicin (C) nephrotoxicity and ototoxicity, ceftriaxone (D) biliary sludging and, in neonates, bilirubin displacement, and linezolid (E) myelosuppression and serotonin syndrome.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 14,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 23-year-old man undergoes emergency surgery for a perforated appendix. Intraoperative cultures grow Escherichia coli and Bacteroides fragilis, with susceptibilities pending. Which single agent provides adequate empiric coverage of both organisms?",
+    "options": [
+      "Cefepime",
+      "Piperacillin/tazobactam",
+      "Aztreonam",
+      "Ceftaroline",
+      "Ceftriaxone"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Intra-abdominal infection after perforation is polymicrobial and requires coverage of enteric gram-negative bacilli plus anaerobes. Piperacillin/tazobactam does both: piperacillin covers Enterobacterales and Pseudomonas, and tazobactam restores activity against the β-lactamase produced by B. fragilis. Cefepime, aztreonam, ceftaroline, and ceftriaxone (A, C, D, E) all cover E. coli to varying degrees but have no reliable anaerobic activity, so each would need to be paired with metronidazole. Carbapenems other than ertapenem, and ertapenem itself, are the other single-agent options.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 15,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 68-year-old nursing home resident is admitted with fever, urinary urgency, and confusion. His chart documents anaphylaxis to penicillin. Which β-lactam is the safest choice for gram-negative coverage of his urinary tract infection?",
+    "options": [
+      "Cefepime",
+      "Ertapenem",
+      "Aztreonam",
+      "Ceftaroline",
+      "Ampicillin/sulbactam"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Aztreonam is a monobactam whose monocyclic ring lacks the fused bicyclic structure responsible for cross-reactivity, so it is the one β-lactam that can be given safely after penicillin anaphylaxis. It covers aerobic gram-negative organisms including Pseudomonas aeruginosa but has no gram-positive or anaerobic activity. Cross-reactivity with later-generation cephalosporins and carbapenems (A, B, D) is genuinely low and driven by R1 side-chain similarity rather than the β-lactam ring, but after a documented anaphylactic reaction the safer choice is preferred. Ampicillin/sulbactam (E) is an aminopenicillin and is absolutely contraindicated. One caveat worth remembering: aztreonam shares an identical side chain with ceftazidime, so cross-reactivity between those two specific drugs can occur.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 16,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 25-year-old man presents with a solitary, painless, indurated genital ulcer that appeared two weeks after unprotected intercourse. Serologic testing confirms Treponema pallidum. Which agent is the drug of choice, given as a single dose?",
+    "options": [
+      "Benzathine penicillin G",
+      "Ceftriaxone",
+      "Aztreonam",
+      "Vancomycin",
+      "Azithromycin"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. A single intramuscular dose of benzathine penicillin G 2.4 million units cures primary, secondary, and early latent syphilis. The benzathine salt forms a depot that releases drug slowly, maintaining treponemicidal concentrations for weeks — essential against an organism that divides roughly every 30 hours. No clinically significant penicillin resistance has ever been documented in T. pallidum. Doxycycline is the alternative for the non-pregnant penicillin-allergic patient; pregnant patients must be desensitized and treated with penicillin. Azithromycin (E) is no longer recommended because of documented macrolide resistance. Warn the patient about the Jarisch–Herxheimer reaction in the first 24 hours.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 17,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "Which cephalosporin retains useful in vitro activity against gram-negative anaerobes such as Bacteroides fragilis?",
+    "options": [
+      "Cefoxitin",
+      "Cefepime",
+      "Ceftriaxone",
+      "Cefazolin",
+      "Ceftazidime"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Cefoxitin and cefotetan are cephamycins — a methoxy group at position 7 of the cephem nucleus shields them from many β-lactamases, including those of Bacteroides — so they are the only cephalosporins with meaningful anaerobic activity and are used for colorectal and gynecologic surgical prophylaxis. None of the other agents listed has reliable anaerobic coverage. Resistance among Bacteroides to cefoxitin has risen, so it is no longer dependable for established severe intra-abdominal infection. Cefotetan additionally carries an N-methylthiotetrazole side chain associated with hypoprothrombinemia and a disulfiram-like reaction with alcohol.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 18,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 72-year-old man in the intensive care unit has hospital-acquired pneumonia, and sputum culture grows Pseudomonas aeruginosa. Which of the following is a β-lactam with reliable antipseudomonal activity?",
+    "options": [
+      "Ciprofloxacin",
+      "Linezolid",
+      "Cefepime",
+      "Ceftaroline",
+      "Ertapenem"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Cefepime is a fourth-generation cephalosporin: its zwitterionic structure speeds penetration through porin channels and it is relatively stable to AmpC β-lactamases, giving it dependable antipseudomonal activity along with retained gram-positive coverage. Other antipseudomonal β-lactams are ceftazidime, piperacillin/tazobactam, ceftolozane/tazobactam, aztreonam, meropenem, and imipenem. Ciprofloxacin (A) is antipseudomonal but is a fluoroquinolone, not a β-lactam. Linezolid (B) covers only gram-positives. Ceftaroline (D) is the MRSA-active cephalosporin and specifically lacks Pseudomonas coverage. Ertapenem (E) is the one carbapenem with no antipseudomonal activity.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 19,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 20-year-old woman presents with 2 days of headache, photophobia, neck stiffness, and fever, and bacterial meningitis is suspected. Which agent has the pharmacokinetic profile and spectrum needed for empiric therapy?",
+    "options": [
+      "Cefdinir",
+      "Cefazolin",
+      "Cefotaxime",
+      "Cefuroxime axetil",
+      "Cephalexin"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Cefotaxime (or ceftriaxone) achieves CSF concentrations well above the MIC for Streptococcus pneumoniae and Neisseria meningitidis and is the backbone of empiric therapy, typically with vancomycin added for possible penicillin-resistant pneumococcus and ampicillin added for Listeria in patients over 50, pregnant, or immunocompromised. Cefdinir, cefuroxime axetil, and cephalexin (A, D, E) are oral agents that cannot reach reliable CSF concentrations. Cefazolin (B) is a first-generation agent that penetrates the CSF poorly — first-generation cephalosporins should never be used for central nervous system infection. Remember to give dexamethasone before or with the first antibiotic dose in suspected pneumococcal meningitis.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 20,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "An 18-year-old woman has a urinary tract infection, and culture grows pan-susceptible Enterococcus faecalis. Which oral agent is appropriate?",
+    "options": [
+      "Vancomycin",
+      "Cefdinir",
+      "Amoxicillin",
+      "Cephalexin",
+      "Ceftriaxone"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Enterococci are intrinsically resistant to all cephalosporins, because their low-affinity PBP5 is not acylated at clinically achievable concentrations — this rules out B, D, and E regardless of what the susceptibility report says. Aminopenicillins are the drugs of choice: amoxicillin is well absorbed, concentrates in urine, and is active against susceptible E. faecalis. Oral vancomycin (A) is not absorbed and stays in the gut lumen, which is precisely why it works for C. difficile colitis but is useless for a urinary infection; intravenous vancomycin would be an option only if the isolate were ampicillin-resistant.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 21,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 74-year-old woman with lymphoma develops fever and meningismus. CSF Gram stain shows gram-positive rods, and culture confirms Listeria monocytogenes. Which agent provides reliable activity?",
+    "options": [
+      "Ampicillin",
+      "Ceftriaxone",
+      "Vancomycin",
+      "Ciprofloxacin",
+      "Cefepime"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Ampicillin (or penicillin G) is the drug of choice for listeriosis, often with gentamicin added for synergy in meningitis or endocarditis. The clinically critical point is that Listeria is intrinsically resistant to all cephalosporins (B, E) — this is exactly why ampicillin must be added to the empiric meningitis regimen for neonates, adults over 50, pregnant patients, and the immunocompromised. Vancomycin (C) and fluoroquinolones (D) have unreliable intracellular activity against this facultative intracellular pathogen. Trimethoprim/sulfamethoxazole is the alternative for the penicillin-allergic patient.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 22,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "Which genetic determinant encodes an altered penicillin-binding protein that renders antistaphylococcal β-lactams ineffective?",
+    "options": [
+      "vanA",
+      "mecA",
+      "blaKPC",
+      "ampC",
+      "ermB"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. mecA encodes PBP2a, a transpeptidase with such low affinity for β-lactams that cell wall synthesis continues despite the drug — this single gene defines MRSA and confers resistance to every penicillin and cephalosporin except ceftaroline, which binds PBP2a at the allosteric site. vanA (A) replaces the terminal D-Ala-D-Ala of the peptidoglycan precursor with D-Ala-D-Lac, a 1,000-fold drop in vancomycin affinity. blaKPC (C) and ampC (D) are β-lactamases that hydrolyze the ring rather than altering the target. ermB (E) methylates 23S rRNA and causes macrolide–lincosamide–streptogramin B resistance.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 23,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "Imipenem is co-formulated with cilastatin. Which statement best explains the purpose of cilastatin?",
+    "options": [
+      "It inhibits bacterial β-lactamases that would hydrolyze imipenem",
+      "It reduces the incidence of hypersensitivity reactions",
+      "It inhibits renal dehydropeptidase I, preventing degradation of imipenem in the proximal tubule",
+      "It inhibits hepatic metabolism of imipenem",
+      "It blocks renal tubular secretion, prolonging the serum half-life"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Dehydropeptidase I in the brush border of the proximal renal tubule hydrolyzes imipenem, lowering urinary concentrations and generating a potentially nephrotoxic metabolite. Cilastatin has no antibacterial activity of its own; it simply inhibits that enzyme, restoring urinary drug levels and reducing tubular injury. It does not affect β-lactamases (A) — imipenem's own stability does that. Contrast this with probenecid (E), which does block tubular secretion, and with meropenem, ertapenem, and doripenem, which have a 1-β-methyl group that makes them intrinsically stable to dehydropeptidase and therefore need no inhibitor.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 24,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 68-year-old man with a history of epilepsy and stage 4 chronic kidney disease is admitted with a complicated urinary tract infection. Which broad-spectrum β-lactam is best avoided in this patient because of seizure risk?",
+    "options": [
+      "Piperacillin/tazobactam",
+      "Ceftriaxone",
+      "Ciprofloxacin",
+      "Imipenem/cilastatin",
+      "Aztreonam"
+    ],
+    "correct": [
+      3
+    ],
+    "rationale": "Correct Answer: D. Imipenem has the highest seizure potential of the carbapenems — its structure antagonizes GABA-A receptors, and risk rises sharply with accumulation in renal impairment, preexisting CNS disease, or excessive dosing. Meropenem is the preferred carbapenem in this patient. Note that all β-lactams are proconvulsant at high enough concentrations, and cefepime neurotoxicity (encephalopathy, myoclonus, nonconvulsive status epilepticus) in under-dose-adjusted renal failure is a commonly missed diagnosis. Ciprofloxacin (C) does lower the seizure threshold but is a fluoroquinolone, not a β-lactam, so it does not answer the question as asked.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 25,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 75-year-old man with ventilator-associated pneumonia grows carbapenem-resistant Escherichia coli that produces a metallo-β-lactamase (NDM type). Which agent is most likely to be active?",
+    "options": [
+      "Ceftolozane/tazobactam",
+      "Cefiderocol",
+      "Meropenem/vaborbactam",
+      "Cefepime",
+      "Ceftazidime/avibactam"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Cefiderocol is a siderophore cephalosporin: it chelates ferric iron and is actively transported into the periplasm through bacterial iron uptake channels, a \"Trojan horse\" route that bypasses porin loss and efflux. It is stable to all four Ambler classes, including the class B metallo-β-lactamases, and is approved for hospital-acquired and ventilator-associated pneumonia. The newer β-lactamase inhibitors avibactam and vaborbactam (C, E) inhibit serine enzymes (KPC, AmpC, some OXA) but not metalloenzymes, which use a zinc ion rather than a serine residue at the active site. Ceftazidime/avibactam plus aztreonam is the other recognized option for metallo-β-lactamase producers.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 26,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "An elderly man who lives in a shelter and has a history of missing follow-up appointments presents with an uncomplicated skin and soft tissue infection. Which agent allows complete treatment as a single dose, avoiding hospitalization?",
+    "options": [
+      "Daptomycin",
+      "Ceftaroline",
+      "Vancomycin",
+      "Oritavancin",
+      "Linezolid"
+    ],
+    "correct": [
+      3
+    ],
+    "rationale": "Correct Answer: D. Oritavancin is a lipoglycopeptide with a terminal half-time of roughly 10 days, so one 1,200-mg infusion completes a full course for acute bacterial skin and skin structure infection, including MRSA — a decisive advantage when adherence or follow-up is uncertain. Dalbavancin offers the same advantage as a single dose or two doses a week apart. All the other agents require repeated daily administration. Two practical cautions with oritavancin: it artificially prolongs aPTT and PT/INR for up to 48 hours by interfering with phospholipid reagents, and concurrent unfractionated heparin is contraindicated.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 27,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "Which adverse effect is most characteristically associated with telavancin and distinguishes it from vancomycin?",
+    "options": [
+      "Ototoxicity",
+      "QTc prolongation",
+      "Infusion-related flushing",
+      "Bone marrow suppression",
+      "Tendon rupture"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Telavancin prolongs the QTc interval, so it should be avoided with other QT-prolonging drugs such as amiodarone, and it carries additional warnings for nephrotoxicity, fetal risk (a pregnancy test is required before use), and interference with coagulation assays. Ototoxicity (A) and infusion-related flushing (C) belong to vancomycin. Myelosuppression (D) points to linezolid, and tendinopathy (E) to the fluoroquinolones. Myalgias with creatine phosphokinase elevation suggest daptomycin.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 28,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 45-year-old man has cellulitis with a drained abscess growing MRSA and is a candidate for once-daily outpatient parenteral therapy. Which agent is most appropriate?",
+    "options": [
+      "Daptomycin",
+      "Piperacillin/tazobactam",
+      "Ertapenem",
+      "Ceftaroline",
+      "Cefazolin"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Daptomycin is a cyclic lipopeptide that inserts into the gram-positive membrane in a calcium-dependent manner, causing rapid depolarization and concentration-dependent killing; it is approved for skin and skin structure infection and is dosed once daily, which suits outpatient parenteral therapy. Piperacillin/tazobactam, ertapenem, and cefazolin (B, C, E) have no MRSA activity. Ceftaroline (D) does cover MRSA but requires twice- or thrice-daily dosing. The essential caveat: daptomycin is inactivated by pulmonary surfactant and must never be used for pneumonia.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 29,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Cell Wall Inhibitors",
+    "wheelClassId": "abx_cellwall",
+    "type": "mcq",
+    "stem": "A 65-year-old man with MRSA bacteremia has received daptomycin for two weeks. He now reports aching and weakness in his shoulders and thighs, and the creatine phosphokinase (CPK) is markedly elevated. Troponin is normal. Which statement best explains this finding?",
+    "options": [
+      "The CPK originates from cardiac muscle injury",
+      "Daptomycin causes direct skeletal muscle membrane injury, and the elevation is usually reversible on discontinuation",
+      "The elevation indicates permanent myonecrosis and precludes future use of any lipopeptide",
+      "CPK monitoring is unnecessary during daptomycin therapy",
+      "The elevation reflects an immune-mediated myositis requiring corticosteroids"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Daptomycin partitions into skeletal muscle cell membranes and disrupts them, producing a dose-related myopathy that usually appears after the first week. CPK should be measured at baseline and at least weekly, and the drug stopped if CPK exceeds roughly 5 times the upper limit of normal with symptoms, or 10 times without. The injury resolves after discontinuation, so C is wrong. Cardiac muscle is spared and troponin stays normal (A). Monitoring is explicitly required (D). The mechanism is direct membrane toxicity, not immune-mediated (E). Risk rises with concurrent statins, which many clinicians hold during therapy.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 30,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "Which statement correctly describes the mechanism of action of the tetracyclines?",
+    "options": [
+      "They bind reversibly to the 30S ribosomal subunit and block attachment of aminoacyl-tRNA to the acceptor site of the mRNA–ribosome complex",
+      "They bind irreversibly to the 30S subunit, causing misreading of mRNA and formation of nonfunctional proteins",
+      "They bind the 50S subunit and block the translocation step of elongation",
+      "They bind 23S rRNA of the 50S subunit and prevent formation of the 70S initiation complex",
+      "They bind the 50S subunit and inhibit peptidyl transferase activity"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Tetracyclines enter susceptible bacteria partly by passive diffusion and partly by an energy-dependent transporter unique to the bacterial inner membrane, then bind the 30S subunit reversibly and prevent aminoacyl-tRNA from docking at the A site — making them bacteriostatic. B describes the aminoglycosides, which bind irreversibly and are bactericidal. C describes the macrolides. D describes the oxazolidinones such as linezolid, which act at the earliest step of translation (hence no cross-resistance with other ribosomal agents). E describes chloramphenicol. Absorption of tetracyclines is reduced by divalent and trivalent cations, so counsel patients to separate doses from dairy, antacids, and iron.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 31,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "Which antibacterial should be avoided in children younger than 8 years because it is deposited in calcifying tissue?",
+    "options": [
+      "Azithromycin",
+      "Doxycycline",
+      "Linezolid",
+      "Clindamycin",
+      "Cefuroxime"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Tetracyclines chelate calcium and are incorporated into developing teeth and bone, producing permanent yellow-brown discoloration, enamel hypoplasia, and reversible growth inhibition. One important modern caveat: short courses of doxycycline (21 days or fewer) are now recommended at any age for suspected rickettsial disease such as Rocky Mountain spotted fever, where the risk of untreated infection far outweighs the dental risk, and where studies have not demonstrated significant staining. The other listed agents have no effect on dentition.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 32,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "Aminoglycosides are most commonly used for concentration-dependent bactericidal activity against which group of organisms?",
+    "options": [
+      "Gram-positive aerobes",
+      "Gram-negative aerobes",
+      "Gram-positive anaerobes",
+      "Gram-negative anaerobes",
+      "Intracellular atypical pathogens"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Aminoglycoside uptake across the cytoplasmic membrane depends on an oxygen-dependent electrochemical gradient, which means they are inert against anaerobes (C, D) and against facultative organisms in an anaerobic abscess — and explains why their activity falls in acidic, low-oxygen environments. Their primary use is aerobic gram-negative bacilli, including Pseudomonas. They are also used at low dose for synergy with a cell wall agent against gram-positive organisms such as enterococci and viridans streptococci in endocarditis (A), but that is adjunctive rather than their principal role. Atypicals (E) are covered by macrolides, tetracyclines, and fluoroquinolones.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 33,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A 77-year-old woman being treated for pneumonia has a serum creatinine that doubles after 3 days of therapy. Urinalysis shows granular casts. Which antibiotic is the most likely cause?",
+    "options": [
+      "Doxycycline",
+      "Clarithromycin",
+      "Tobramycin",
+      "Linezolid",
+      "Azithromycin"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Aminoglycosides are reabsorbed by megalin-mediated endocytosis into proximal tubular cells, where they accumulate in lysosomes and disrupt phospholipid metabolism, causing non-oliguric acute tubular necrosis — classically after several days, with granular casts and a rising creatinine. It is usually reversible if the drug is stopped early. Risk rises with prolonged therapy, elevated troughs, volume depletion, advanced age, and concurrent nephrotoxins such as vancomycin, amphotericin B, contrast, or NSAIDs. Extended-interval dosing allows a drug-free trough that limits tubular uptake. None of the other agents is appreciably nephrotoxic.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 34,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A 24-year-old woman at 20 weeks' gestation is diagnosed with community-acquired pneumonia and will be treated as an outpatient. Which agent is the most appropriate choice?",
+    "options": [
+      "Azithromycin",
+      "Doxycycline",
+      "Fidaxomicin",
+      "Gentamicin",
+      "Levofloxacin"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Azithromycin is orally available, concentrates in lung tissue and alveolar macrophages, covers both pneumococcus and the atypical pathogens, and has an extensive safety record in pregnancy. Doxycycline (B) crosses the placenta and affects fetal bone and teeth. Fidaxomicin (C) is essentially unabsorbed and acts only in the gut lumen, so it cannot treat a respiratory infection. Gentamicin (D) risks fetal eighth-nerve injury and is not an outpatient option. Fluoroquinolones (E) are generally avoided in pregnancy. A β-lactam such as amoxicillin is the other reasonable choice.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 35,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A 70-year-old woman develops profuse diarrhea after a course of clindamycin, and stool testing confirms toxigenic Clostridioides difficile. Which agent is an appropriate first-line treatment for this infection?",
+    "options": [
+      "Azithromycin",
+      "Clindamycin",
+      "Fidaxomicin",
+      "Tobramycin",
+      "Tigecycline"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Fidaxomicin is a macrocyclic agent that inhibits bacterial RNA polymerase, is minimally absorbed so it reaches very high colonic concentrations, and has a narrow spectrum that spares the protective anaerobic flora — which is why recurrence rates are lower than with vancomycin. Current guidelines list fidaxomicin and oral vancomycin as first-line for an initial episode, with fidaxomicin preferred where available, and metronidazole reserved for when neither is accessible. Clindamycin (B) is one of the classic precipitants of C. difficile infection, along with fluoroquinolones, cephalosporins, and carbapenems. Note that intravenous vancomycin is useless here — only the oral route reaches the colonic lumen.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 36,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "Linezolid would be the most appropriate choice in which of the following scenarios?",
+    "options": [
+      "Bacteremia caused by Staphylococcus aureus",
+      "Urinary tract infection caused by Escherichia coli",
+      "Pneumonia caused by drug-resistant Streptococcus pneumoniae",
+      "Diabetic foot infection caused by Pseudomonas aeruginosa",
+      "Intra-abdominal infection caused by Bacteroides fragilis"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Linezolid covers resistant gram-positive organisms including drug-resistant pneumococcus, MRSA, and VRE, and achieves excellent concentrations in epithelial lining fluid with 100% oral bioavailability — which makes it well suited to pneumonia and permits an early switch to oral therapy. It is bacteriostatic against staphylococci, so it is not preferred for bacteremia or endocarditis (A), where a bactericidal agent such as vancomycin or daptomycin is wanted. It has no gram-negative (B, D) or useful anaerobic (E) activity. It also concentrates poorly in urine.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 37,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A patient has a polymicrobial wound infection growing MRSA, vancomycin-resistant Enterococcus faecium, and an extended-spectrum β-lactamase–producing Escherichia coli. Which single agent is active against all three?",
+    "options": [
+      "Clarithromycin",
+      "Linezolid",
+      "Clindamycin",
+      "Tigecycline",
+      "Daptomycin"
+    ],
+    "correct": [
+      3
+    ],
+    "rationale": "Correct Answer: D. Tigecycline, a glycylcycline, evades both ribosomal protection and tetracycline efflux and has a very broad spectrum covering MRSA, VRE, ESBL-producing Enterobacterales, and anaerobes. Linezolid, clindamycin, and daptomycin (B, C, E) are gram-positive agents only; clarithromycin (A) lacks reliable MRSA activity. Two practical limits temper its use: tigecycline produces low serum concentrations because of a very large volume of distribution, making it unsuitable for bacteremia, and it carries a boxed warning for increased all-cause mortality — reserve it for situations without better alternatives. It also has no activity against Pseudomonas or Proteus.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 38,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A patient with pneumonia is taking sertraline for major depression. Which antibiotic poses the greatest risk of a serious drug interaction in this patient?",
+    "options": [
+      "Doxycycline",
+      "Gentamicin",
+      "Linezolid",
+      "Azithromycin",
+      "Ceftriaxone"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Linezolid is a reversible, nonselective monoamine oxidase inhibitor. Combined with an SSRI, SNRI, triptan, tramadol, or meperidine it can precipitate serotonin syndrome — altered mental status, autonomic instability, hyperthermia, and neuromuscular hyperactivity with clonus and hyperreflexia. Where linezolid is essential, the serotonergic agent is ideally stopped beforehand (allowing for fluoxetine's long half-life) and the patient monitored closely. Its MAO inhibition also means patients should limit tyramine-rich foods to avoid hypertensive crisis, and caution applies with sympathomimetics. Tedizolid shares the class but has less MAO activity.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 39,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A patient is receiving itraconazole, a strong CYP3A4 inhibitor. Which antibacterial is contraindicated with this combination?",
+    "options": [
+      "Minocycline",
+      "Lefamulin",
+      "Plazomicin",
+      "Fidaxomicin",
+      "Nitrofurantoin"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Lefamulin, a pleuromutilin approved for community-acquired bacterial pneumonia, is a CYP3A4 substrate and also prolongs the QT interval. Strong CYP3A4 inhibitors raise its concentrations and the risk of torsades de pointes, and strong inducers render it ineffective — both are contraindicated. It is additionally contraindicated in pregnancy because of embryo-fetal toxicity. The other agents are not meaningfully CYP3A4-dependent. For comparison, clarithromycin and erythromycin sit on the other side of this interaction: they are themselves potent CYP3A4 inhibitors and raise concentrations of statins, warfarin, and calcium channel blockers.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 40,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A 3-week-old premature infant receiving an antibacterial develops vomiting, abdominal distension, hypotension, cyanosis, and an ashen-gray skin color, with metabolic acidosis on laboratory testing. Which drug is responsible?",
+    "options": [
+      "Linezolid",
+      "Azithromycin",
+      "Metronidazole",
+      "Levofloxacin",
+      "Chloramphenicol"
+    ],
+    "correct": [
+      4
+    ],
+    "rationale": "Correct Answer: E. This is gray baby syndrome. Chloramphenicol is cleared by hepatic glucuronidation, and neonates — especially preterm infants — have immature UDP-glucuronosyltransferase and limited renal excretion of the unconjugated drug. Accumulation inhibits mitochondrial protein synthesis, producing circulatory collapse with high mortality if unrecognized. If the drug must be used in this population, doses are markedly reduced and serum concentrations monitored. Chloramphenicol's other serious toxicity is idiosyncratic, dose-independent aplastic anemia, which is why it is now rarely used in high-resource settings.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 41,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A 56-year-old woman with long-standing diabetes has nausea, early satiety, bloating, and a gastric emptying study confirming gastroparesis. Which macrolide can be used at low dose for its prokinetic effect?",
+    "options": [
+      "Erythromycin",
+      "Azithromycin",
+      "Clarithromycin",
+      "Fidaxomicin",
+      "Telithromycin"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Erythromycin is a motilin receptor agonist: at subantimicrobial doses it triggers antral contractions and accelerates gastric emptying, and it is used short-term for diabetic gastroparesis and to clear the stomach before endoscopy in upper gastrointestinal bleeding. Its usefulness is limited by tachyphylaxis from receptor downregulation within a few weeks. The other macrolides lack clinically meaningful prokinetic activity. This same motilin effect accounts for the cramping, nausea, and diarrhea that make erythromycin poorly tolerated as an antibiotic.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 42,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A 56-year-old man with osteomyelitis has been receiving an oral antibiotic for 4 weeks. Routine monitoring shows a platelet count of 68,000/mm³ and a falling hemoglobin. Which agent is most likely responsible?",
+    "options": [
+      "Metronidazole",
+      "Ceftazidime",
+      "Moxifloxacin",
+      "Linezolid",
+      "Doxycycline"
+    ],
+    "correct": [
+      3
+    ],
+    "rationale": "Correct Answer: D. Linezolid causes dose- and duration-dependent myelosuppression by inhibiting mitochondrial protein synthesis, with thrombocytopenia the most common finding and anemia and leukopenia also seen. Risk climbs sharply beyond 2 weeks of therapy and in renal impairment, so weekly complete blood counts are recommended and the cytopenias generally reverse after discontinuation. Prolonged courses also risk peripheral and optic neuropathy and lactic acidosis — all consequences of the same mitochondrial effect. The other agents are not typically myelosuppressive, though chloramphenicol and trimethoprim/sulfamethoxazole are.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 43,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Protein Synthesis Inhibitors",
+    "wheelClassId": "abx_protein",
+    "type": "mcq",
+    "stem": "A patient with an MRSA skin abscess has an isolate reported as erythromycin-resistant but clindamycin-susceptible. The laboratory reports a positive D-test. What is the correct interpretation?",
+    "options": [
+      "The isolate is heteroresistant to vancomycin and requires a higher dose",
+      "The isolate carries inducible macrolide–lincosamide–streptogramin B resistance, and clindamycin may fail",
+      "The isolate produces a β-lactamase and clindamycin should be combined with a β-lactamase inhibitor",
+      "The result is a laboratory artifact and clindamycin may be used with confidence",
+      "The isolate requires combination therapy with rifampin to prevent efflux-mediated resistance"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. A positive D-test — flattening of the clindamycin inhibition zone on the side facing an erythromycin disk, producing a D shape — reveals an erm-encoded methylase that erythromycin induces. The isolate looks clindamycin-susceptible on routine testing, but resistant mutants are selected during therapy and the patient relapses. Such isolates should be reported as clindamycin-resistant, and an alternative chosen. This is a standard part of staphylococcal susceptibility testing and a frequent board point, since clindamycin is otherwise attractive for skin and soft tissue infection, including for its suppression of toxin production in necrotizing infections.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 44,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 32-year-old man has a 5-day history of productive cough, purulent sputum, and dyspnea and is diagnosed with community-acquired pneumonia. His record documents anaphylaxis to ampicillin. Which agent is an acceptable monotherapy choice?",
+    "options": [
+      "Levofloxacin",
+      "Ciprofloxacin",
+      "Penicillin VK",
+      "Nitrofurantoin",
+      "Cefuroxime"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Levofloxacin and moxifloxacin are the \"respiratory\" fluoroquinolones: structural modifications give them reliable activity against Streptococcus pneumoniae in addition to Haemophilus, Moraxella, and the atypical organisms, so either works as monotherapy for community-acquired pneumonia in a patient who cannot take a β-lactam. Ciprofloxacin (B) has the weakest pneumococcal activity of the class and should not be used for pneumonia. Penicillin VK and cefuroxime (C, E) are excluded by the anaphylaxis history. Nitrofurantoin (D) concentrates in urine and achieves no meaningful tissue or serum concentrations, so it has no role outside the bladder.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 45,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "Which statement best describes the mechanism of action of the fluoroquinolones?",
+    "options": [
+      "They are hydrolyzed in acidic urine to formaldehyde, which denatures bacterial proteins and nucleic acids",
+      "They block incorporation of para-aminobenzoic acid (PABA) into dihydrofolic acid",
+      "They prevent reduction of dihydrofolate to tetrahydrofolate",
+      "They inhibit DNA gyrase and topoisomerase IV, interfering with DNA supercoiling and replication",
+      "They inhibit DNA-dependent RNA polymerase, blocking transcription"
+    ],
+    "correct": [
+      3
+    ],
+    "rationale": "Correct Answer: D. Fluoroquinolones trap the enzyme–DNA complex formed by DNA gyrase (topoisomerase II, the main target in gram-negative organisms) and topoisomerase IV (the main target in gram-positives), generating lethal double-strand breaks — a bactericidal, concentration-dependent effect. Resistance arises through point mutations in the quinolone-resistance-determining region of these enzymes, efflux pumps, and plasmid-mediated qnr genes. A describes methenamine, B sulfamethoxazole, C trimethoprim, and E rifampin. Also remember that divalent and trivalent cations in antacids, iron, and multivitamins chelate fluoroquinolones and sharply reduce oral absorption.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 46,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 68-year-old woman on chronic prednisone reports sudden posterior ankle pain while walking, and examination suggests Achilles tendon rupture. She finished an antibiotic course for pneumonia 2 weeks ago. Which agent most likely contributed?",
+    "options": [
+      "Amoxicillin/clavulanate",
+      "Cefdinir",
+      "Levofloxacin",
+      "Minocycline",
+      "Azithromycin"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Fluoroquinolones carry a boxed warning for tendinitis and tendon rupture, most often of the Achilles. Risk is highest in patients older than 60, on corticosteroids, or with solid organ transplant or renal impairment, and onset may be delayed for weeks after the course ends. The same boxed warning covers peripheral neuropathy, CNS effects, and exacerbation of myasthenia gravis; aortic aneurysm and dissection are a separate warning. Because of this cumulative toxicity profile, regulators advise reserving fluoroquinolones for uncomplicated sinusitis, bronchitis, and cystitis only when no alternative exists.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 47,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 47-year-old man has hospital-acquired pneumonia caused by Pseudomonas aeruginosa. Which fluoroquinolone is appropriate to include in the regimen?",
+    "options": [
+      "Gemifloxacin",
+      "Levofloxacin",
+      "Moxifloxacin",
+      "Delafloxacin",
+      "Norfloxacin"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Among the respiratory fluoroquinolones only levofloxacin (typically 750 mg daily) has dependable antipseudomonal activity; ciprofloxacin is the other antipseudomonal member of the class. Moxifloxacin (C) specifically lacks Pseudomonas coverage and is also not used for urinary infection because it undergoes hepatic glucuronidation rather than renal excretion. Gemifloxacin (A) is an oral respiratory agent without antipseudomonal activity. Delafloxacin (D) covers MRSA and gram-negatives but is approved for skin infections and community-acquired pneumonia. Norfloxacin (E) is a first-generation urinary agent no longer marketed in the United States.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 48,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 55-year-old man presents with a tender, fluctuant abscess on his thigh and a history of recurrent MRSA skin infections. After incision and drainage, which oral agent is appropriate for empiric coverage?",
+    "options": [
+      "Ciprofloxacin",
+      "Trimethoprim/sulfamethoxazole",
+      "Methenamine",
+      "Cephalexin",
+      "Amoxicillin/clavulanate"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Trimethoprim/sulfamethoxazole has dependable activity against community-associated MRSA and is a standard oral option after drainage; doxycycline, clindamycin (subject to a D-test), and linezolid are the alternatives. Cephalexin and amoxicillin/clavulanate (D, E) cover methicillin-susceptible S. aureus and streptococci but are inactive against MRSA because of PBP2a. Ciprofloxacin (A) has unreliable staphylococcal activity and selects resistance rapidly. Methenamine (C) is a urinary antiseptic that is only activated in acidic urine and has no systemic antibacterial effect. For a simple drained abscess in a healthy host, drainage alone is sometimes sufficient.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 49,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "Which drug is correctly paired with an adverse effect it characteristically causes?",
+    "options": [
+      "Levofloxacin — pulmonary fibrosis",
+      "Nitrofurantoin — hepatic encephalopathy",
+      "Trimethoprim/sulfamethoxazole — hyperkalemia",
+      "Methenamine — nystagmus",
+      "Ciprofloxacin — kernicterus"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Trimethoprim is structurally similar to amiloride and blocks the epithelial sodium channel in the distal tubule, reducing potassium secretion. Hyperkalemia is common with high doses, in renal impairment, and when combined with ACE inhibitors, ARBs, spironolactone, or potassium supplements. Trimethoprim also competes with creatinine for tubular secretion, raising measured creatinine without a true fall in glomerular filtration. Pulmonary toxicity (A) belongs to nitrofurantoin — acute hypersensitivity pneumonitis or chronic interstitial fibrosis with long-term suppressive use. Hepatic complications (B) relate to methenamine in hepatic insufficiency, since it liberates ammonia. Kernicterus (E) is a sulfonamide effect.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 50,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "Which adverse effect is most characteristic of sulfonamide antibacterials?",
+    "options": [
+      "Crystalluria",
+      "QTc prolongation",
+      "Peripheral neuropathy",
+      "Visual disturbance",
+      "Tendon rupture"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. The older, less soluble sulfonamides and their acetylated metabolites can precipitate in acidic urine, forming crystals that cause hematuria, flank pain, and obstructive nephropathy; adequate hydration and urinary alkalinization prevent it. Sulfonamides are also leading causes of Stevens–Johnson syndrome and toxic epidermal necrolysis, hemolysis in G6PD deficiency, hyperkalemia, and bone marrow suppression. QTc prolongation (B) is typical of fluoroquinolones and macrolides, peripheral neuropathy (C) of nitrofurantoin, metronidazole, and linezolid, visual disturbance (D) of ethambutol and linezolid, and tendon rupture (E) of fluoroquinolones.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 51,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 3-day-old term neonate is jaundiced after receiving trimethoprim/sulfamethoxazole, and the neonatologist is concerned about kernicterus. Which statement best explains the mechanism of this risk?",
+    "options": [
+      "Sulfonamides displace bilirubin from albumin, raising free bilirubin available to cross the blood–brain barrier",
+      "Sulfonamides directly disrupt the neonatal blood–brain barrier",
+      "Sulfonamides cause hemolysis only in adults with G6PD deficiency",
+      "Sulfonamides inhibit hepatic bilirubin conjugation in adults but not in neonates",
+      "Sulfonamides increase enterohepatic recirculation of conjugated bilirubin"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Sulfonamides are highly protein-bound and compete with bilirubin for the same albumin binding sites. Neonates already have low albumin concentrations, immature glucuronidation, and a permeable blood–brain barrier, so the displaced free bilirubin deposits in the basal ganglia and brainstem nuclei and produces kernicterus. This is why sulfonamides are avoided in the third trimester, in nursing mothers of young infants, and in neonates under 2 months. Ceftriaxone is avoided in neonates for the same displacement reason, and is additionally contraindicated with calcium-containing intravenous solutions. Sulfonamide-induced hemolysis in G6PD deficiency (C) is real but occurs at any age.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 52,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 56-year-old woman with acute cystitis has hypertension, hypothyroidism, chronic kidney disease with an estimated creatinine clearance of 25 mL/min, and a documented sulfa allergy. Which feature is the greatest concern for using nitrofurantoin?",
+    "options": [
+      "Her age",
+      "Her sulfa allergy",
+      "Her chronic kidney disease",
+      "Her hypertension",
+      "Her hypothyroidism"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Nitrofurantoin works only because glomerular filtration concentrates it in urine. As creatinine clearance falls below roughly 30 mL/min, urinary concentrations become subtherapeutic while systemic levels rise, so efficacy drops and the risk of peripheral neuropathy and pulmonary toxicity climbs. Nitrofurantoin is not a sulfonamide (B), so the sulfa allergy is irrelevant. Her age (A) is not in itself a contraindication, though older guidance flagged the drug in the elderly largely because of this same renal issue. Hypertension and hypothyroidism (D, E) are unrelated. Nitrofurantoin is also avoided at term in pregnancy and in G6PD deficiency.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 53,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 24-year-old woman with uncomplicated cystitis has documented anaphylaxis to cephalosporins and a history of poor adherence to multi-day regimens. Which treatment is most appropriate?",
+    "options": [
+      "Moxifloxacin",
+      "Nitrofurantoin macrocrystals",
+      "Fosfomycin",
+      "Ceftriaxone",
+      "Amoxicillin"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. Fosfomycin tromethamine is given as a single 3-g oral dose, which makes adherence a non-issue, and it is a recommended first-line option for uncomplicated cystitis. It inhibits MurA (enolpyruvyl transferase) at the very first committed step of peptidoglycan synthesis, so there is no cross-reactivity with β-lactams. Nitrofurantoin (B) is also first-line, but the plain macrocrystal formulation requires four-times-daily dosing for 5 days — a poor fit here. Moxifloxacin (A) does not achieve adequate urinary concentrations. Ceftriaxone (D) is contraindicated by the allergy. Amoxicillin alone (E) has high resistance rates among uropathogenic E. coli.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 54,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 57-year-old woman taking methenamine hippurate for chronic suppression of recurrent urinary tract infections presents with acute simple cystitis. Which agent is the best choice for the acute episode?",
+    "options": [
+      "Nitrofurantoin",
+      "Trimethoprim/sulfamethoxazole",
+      "Levofloxacin",
+      "Delafloxacin",
+      "Doxycycline"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Methenamine requires acidic urine (pH 5.5 or below) to be hydrolyzed to formaldehyde, its active antiseptic form. Sulfonamides should not be combined with it: trimethoprim/sulfamethoxazole raises urinary pH and the liberated formaldehyde can precipitate with the sulfonamide, so B is excluded by interaction rather than spectrum. Nitrofurantoin is the remaining first-line option for simple cystitis. Fluoroquinolones (C, D) should be reserved for more serious infection given resistance pressure and class toxicity. Doxycycline (E) does not concentrate adequately in urine. Methenamine itself treats nothing acutely — it is purely suppressive.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 55,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A 38-year-old woman treated for trichomoniasis is warned to avoid all alcohol during therapy and for 3 days afterward. She asks why. Which agent is responsible for this precaution?",
+    "options": [
+      "Erythromycin",
+      "Amoxicillin",
+      "Ciprofloxacin",
+      "Metronidazole",
+      "Nitrofurantoin"
+    ],
+    "correct": [
+      3
+    ],
+    "rationale": "Correct Answer: D. Metronidazole inhibits aldehyde dehydrogenase, so ethanol intake leads to acetaldehyde accumulation and a disulfiram-like reaction: flushing, throbbing headache, severe nausea and vomiting, abdominal cramps, tachycardia, and hypotension. The warning extends for about 3 days after the last dose and applies to hidden sources of alcohol such as elixirs and mouthwash. Metronidazole is a prodrug reduced to a cytotoxic nitro radical only under anaerobic or microaerophilic conditions, which explains its selective activity against anaerobes, Trichomonas, Giardia, and Entamoeba. Other notable effects are a persistent metallic taste and, with prolonged use, peripheral neuropathy. Cefotetan can cause a similar alcohol reaction.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 56,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+    "wheelClassId": "abx_nucleic",
+    "type": "mcq",
+    "stem": "A patient starting treatment for a prosthetic joint infection is told his urine, sweat, and tears may turn orange-red and that soft contact lenses can be permanently stained. Which agent was added to the regimen?",
+    "options": [
+      "Rifampin",
+      "Metronidazole",
+      "Nitrofurantoin",
+      "Trimethoprim/sulfamethoxazole",
+      "Doxycycline"
+    ],
+    "correct": [
+      0
+    ],
+    "rationale": "Correct Answer: A. Rifampin inhibits DNA-dependent RNA polymerase and is added to regimens for staphylococcal prosthetic device and bone infection because it penetrates biofilm and kills adherent organisms. The orange-red discoloration of body fluids is harmless but must be explained in advance. Two further counseling points matter more: rifampin is a powerful inducer of CYP3A4 and other enzymes, which lowers concentrations of warfarin, oral contraceptives, protease inhibitors, and many other drugs, and resistance develops rapidly through single-step rpoB mutations, so rifampin must never be used as monotherapy for an active infection. Nitrofurantoin (C) can darken urine brown, which is a useful contrast point.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 57,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Clinical Vignettes & Stewardship",
+    "wheelClassId": "abx_stewardship",
+    "type": "mcq",
+    "stem": "A 72-year-old man with COPD is admitted to the intensive care unit from a nursing home with severe pneumonia. He was discharged one week ago after cardiac surgery and has no known drug allergies. Sputum culture grows Pseudomonas aeruginosa, and the team also wants empiric MRSA coverage given his recent hospitalization. Which regimen is most appropriate?",
+    "options": [
+      "Daptomycin + cefepime + ciprofloxacin",
+      "Vancomycin + cefazolin + ciprofloxacin",
+      "Telavancin + cefepime + ciprofloxacin",
+      "Vancomycin + cefepime + ciprofloxacin",
+      "Linezolid + ceftriaxone + azithromycin"
+    ],
+    "correct": [
+      3
+    ],
+    "rationale": "Correct Answer: D. Vancomycin (or linezolid) covers MRSA, while cefepime plus ciprofloxacin gives two antipseudomonal agents of different classes — appropriate dual coverage in a critically ill patient at high risk of resistance. Daptomycin (A) is inactivated by pulmonary surfactant and is never used for pneumonia. Cefazolin (B) has no antipseudomonal activity. Telavancin (C) prolongs the QT interval and should not be stacked with ciprofloxacin, and it is also nephrotoxic. Option E covers neither MRSA adequately in this setting nor Pseudomonas at all. Once susceptibilities return, the regimen should be narrowed to a single active agent.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 58,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Clinical Vignettes & Stewardship",
+    "wheelClassId": "abx_stewardship",
+    "type": "mcq",
+    "stem": "A patient in the medical intensive care unit has been on cefepime for a urinary tract infection, with the dose reduced for declining renal function. On day 4 the urine culture grows Proteus mirabilis susceptible to piperacillin/tazobactam and colistin, intermediate to cefepime, and resistant to ceftriaxone. The patient remains febrile. What is the most appropriate next step?",
+    "options": [
+      "Switch to colistin",
+      "Switch to ceftriaxone",
+      "Switch to piperacillin/tazobactam",
+      "Continue cefepime at the current reduced dose",
+      "Add an aminoglycoside to the current cefepime"
+    ],
+    "correct": [
+      2
+    ],
+    "rationale": "Correct Answer: C. The organism is frankly susceptible to piperacillin/tazobactam, which is effective, well tolerated, and achieves high urinary concentrations. Colistin (A) is also active but is a last-line agent with substantial nephrotoxicity — an unacceptable choice in a patient whose renal function is already declining when a safer alternative exists. Ceftriaxone (B) is reported resistant. Continuing a drug reported as intermediate in a patient who is not responding (D) is inappropriate, particularly at a reduced dose. Adding an aminoglycoside (E) compounds nephrotoxicity without need. This is a textbook de-escalation decision: choose the narrowest effective agent with the best safety profile for this patient.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 59,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Clinical Vignettes & Stewardship",
+    "wheelClassId": "abx_stewardship",
+    "type": "mcq",
+    "stem": "A 58-year-old woman receiving chemotherapy presents with a temperature of 38.6°C and an absolute neutrophil count of 300/mm³. She is hemodynamically stable with no localizing findings and no indwelling catheter. Which empiric regimen is most appropriate?",
+    "options": [
+      "Ceftriaxone plus azithromycin",
+      "Cefepime monotherapy",
+      "Vancomycin monotherapy",
+      "Trimethoprim/sulfamethoxazole",
+      "Ciprofloxacin plus metronidazole"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Empiric therapy for febrile neutropenia must be started within an hour and must cover Pseudomonas aeruginosa; antipseudomonal monotherapy with cefepime, piperacillin/tazobactam, meropenem, or ceftazidime is standard. Ceftriaxone (A) lacks antipseudomonal activity. Vancomycin (C) is not added routinely — it is reserved for suspected catheter-related infection, skin or soft tissue infection, hemodynamic instability, known MRSA colonization, or severe mucositis — because routine use has not improved outcomes and promotes resistance. Trimethoprim/sulfamethoxazole (D) is used for Pneumocystis prophylaxis, not empiric neutropenic fever. Option E provides no reliable gram-positive coverage and is not a recommended empiric regimen.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 60,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Clinical Vignettes & Stewardship",
+    "wheelClassId": "abx_stewardship",
+    "type": "mcq",
+    "stem": "A 60-year-old man with MSSA bacteremia from a peripheral line is improving on day 3. Blood cultures drawn at 48 hours are negative, the line has been removed, and echocardiography shows no vegetation. The team asks about narrowing therapy. Which change is most appropriate?",
+    "options": [
+      "Continue vancomycin for the full course",
+      "Switch to cefazolin or nafcillin",
+      "Switch to oral trimethoprim/sulfamethoxazole to complete therapy",
+      "Switch to daptomycin",
+      "Add rifampin for synergy"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. For methicillin-susceptible S. aureus, an antistaphylococcal β-lactam — nafcillin, oxacillin, or cefazolin — is distinctly superior to vancomycin, with faster clearance of bacteremia and lower mortality. Leaving a patient on vancomycin for a susceptible organism (A) is both less effective and more nephrotoxic. Oral step-down (C) is not standard for S. aureus bacteremia, which requires at least 14 days of intravenous therapy from the first negative culture, with longer courses if the source is not controlled or complications are present. Daptomycin (D) is an alternative for resistance or intolerance, not a first choice here. Rifampin (E) is added only for retained prosthetic material.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 61,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  },
+  {
+    "systemId": "antimicrobials",
+    "topic": "Antibacterials — Clinical Vignettes & Stewardship",
+    "wheelClassId": "abx_stewardship",
+    "type": "mcq",
+    "stem": "A 34-year-old woman needs treatment for a serious infection, and her chart carries a childhood label of \"penicillin allergy\" described as a rash during an amoxicillin course for otitis media, with no hives, swelling, or breathing difficulty. Which approach is most appropriate?",
+    "options": [
+      "Treat with vancomycin indefinitely and never evaluate the label",
+      "Refer for allergy evaluation with skin testing or a direct oral challenge, since most such labels are not true allergies",
+      "Give a full therapeutic dose of penicillin without any evaluation",
+      "Treat with a fluoroquinolone to avoid all β-lactams permanently",
+      "Assume cross-reactivity with all cephalosporins and carbapenems and avoid the entire class"
+    ],
+    "correct": [
+      1
+    ],
+    "rationale": "Correct Answer: B. Roughly 10% of patients carry a penicillin allergy label, yet more than 90% tolerate penicillin on formal testing — IgE sensitivity wanes over time, and many childhood rashes were viral or a benign ampicillin exanthem. The label itself causes harm: broader, costlier, more toxic alternatives, more MRSA and C. difficile, and worse surgical outcomes. Evaluation and delabeling is the correct response, and a low-risk history like this one can often be cleared by direct oral challenge. Indefinite avoidance (A, D, E) perpetuates that harm, and the old \"10% cephalosporin cross-reactivity\" figure is now known to be an overestimate driven by side-chain similarity rather than the β-lactam ring. An unevaluated full-dose challenge (C) is unsafe.",
+    "sourceForm": "Antimicrobial Therapy Review Questions 2026 (Dr. Hasan)",
+    "cohort": "2026",
+    "sourceRow": 62,
+    "recoveredOptions": false,
+    "reviewFlag": ""
+  }
+]

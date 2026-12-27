@@ -1,0 +1,1102 @@
+{
+  "rawDataRows": 1062,
+  "shiftedRowsNormalized": 281,
+  "duplicatesRemoved": 661,
+  "uniqueBeforeValidation": 401,
+  "excludedCount": 1,
+  "usableFromExcel": 400,
+  "addedFromAntimicrobialReview2026": 62,
+  "addedFromAntifungalAntiviralLectures": 50,
+  "addedFromOneDriveSpecialtyBanks": 526,
+  "addedFromDermCohort2028PDF": 56,
+  "rationalesUpgradedFromOneDrive": 0,
+  "usableQuestions": 1094,
+  "withRationale": 825,
+  "mcqCount": 1035,
+  "sataCount": 59,
+  "excludedRows": [
+    {
+      "row": 281,
+      "form": "Post-lecture evaluation-Chemotherapeutic Drugs",
+      "qnum": "1",
+      "stem": "Antimicrobial is a general term that refers to which of the following group of drugs?",
+      "reason": "Missing Correct Answer(s) cell"
+    }
+  ],
+  "recoveredBeyondECount": 29,
+  "recoveredBeyondERows": [
+    {
+      "row": 31,
+      "form": "Post-LQ Angina&Arrhythmias-C28",
+      "qnum": "11",
+      "stem": "A 64‑year‑old man with stable angina uses sublingual nitroglycerin for chest pain. He is counseled to avoid ce",
+      "recovered": [
+        "F: Sildenafil"
+      ]
+    },
+    {
+      "row": 32,
+      "form": "Post-LQ Angina&Arrhythmias-C28",
+      "qnum": "12",
+      "stem": "A pharmacology review session discusses the pharmacokinetics of antiarrhythmic medications. One of the drugs i",
+      "recovered": [
+        "G: Amiodarone"
+      ]
+    },
+    {
+      "row": 34,
+      "form": "Post-LQ Diuretics.C28",
+      "qnum": "2",
+      "stem": "Clinical vignette (PANCE/USMLE/UWorld style): A 62-year-old man with hypertension and a history of gout presen",
+      "recovered": [
+        "F: Hydrochlorothiazide (Microzide)"
+      ]
+    },
+    {
+      "row": 54,
+      "form": "Post-LQ-Antihypertensives-C28",
+      "qnum": "16",
+      "stem": "Clinical Pharmacology Case – Hyperkalemia-Associated Antihypertensives A 72-year-old man with hypertension and",
+      "recovered": [
+        "F: Finerenone"
+      ]
+    },
+    {
+      "row": 56,
+      "form": "Post-LQ-Antihypertensives-C28",
+      "qnum": "18",
+      "stem": "Clinical Pharmacology Case – Mortality Reduction in CHF A 64-year-old male with a history of ischemic cardiomy",
+      "recovered": [
+        "F: Spironolactone"
+      ]
+    },
+    {
+      "row": 65,
+      "form": "Post-LQ-Antihypertensives-C28",
+      "qnum": "27",
+      "stem": "Clinical Pharmacology Case – Intravenous Agents for Hypertensive Emergency A 65-year-old man with a history of",
+      "recovered": [
+        "F: Nitroprusside (Nitropress)",
+        "G: Fenoldopam (Corlopam)",
+        "H: Enalaprilat (Vasotec IV)"
+      ]
+    },
+    {
+      "row": 75,
+      "form": "Post-LQ-Heart Failure C28",
+      "qnum": "8",
+      "stem": "A 56-year-old man presents to the emergency department with a blood pressure of 228/132 mm Hg, severe headache",
+      "recovered": [
+        "F: Esmolol",
+        "G: Labetalol",
+        "H: Hydralazine",
+        "I: Fenoldopam",
+        "J: Enalaprilat"
+      ]
+    },
+    {
+      "row": 76,
+      "form": "Post-LQ-Heart Failure C28",
+      "qnum": "9",
+      "stem": "A 61-year-old man with heart failure with reduced ejection fraction (HFrEF) (EF 28%) presents for routine foll",
+      "recovered": [
+        "F: Carvedilol",
+        "G: Spironolactone"
+      ]
+    },
+    {
+      "row": 79,
+      "form": "Post.LQ.Antihyperlipidemic-C28",
+      "qnum": "3",
+      "stem": "Which of the following is/are high risk conditions for future atherosclerotic cardiovascular disease (ASCVD) e",
+      "recovered": [
+        "G: History of congestive heart failure"
+      ]
+    },
+    {
+      "row": 112,
+      "form": "Post-LQ. Male H. Cohort 2026",
+      "qnum": "8",
+      "stem": "Select the correct statements about erectile dysfunction: (select all that apply)",
+      "recovered": [
+        "F: Vardenafil (Staxyn) should be placed on the tongue where it will dissolve."
+      ]
+    },
+    {
+      "row": 116,
+      "form": "Post-LQ. Female H. Cohort 2026",
+      "qnum": "3",
+      "stem": "Which of the following are adverse effects of estrogen therapy? (Select all that apply)",
+      "recovered": [
+        "F: Increased risk of myocardial infarction",
+        "G: Increased risk of breast cancer",
+        "H: Increased risk of endometrial cancer"
+      ]
+    },
+    {
+      "row": 145,
+      "form": "Post-LQ-Diabetes Mellitus-Cohort 2027",
+      "qnum": "12",
+      "stem": "Which of the following are acute metabolic complications of diabetes mellitus? (Select All That Apply)",
+      "recovered": [
+        "F: Hyperglycemic Hyperosmolar State"
+      ]
+    },
+    {
+      "row": 159,
+      "form": "Post-LQ-Spasm.Opioid.LA-Cohort 2027",
+      "qnum": "10",
+      "stem": "A 29-year-old patient requires a local anesthetic for a minor surgical procedure. The clinician is reviewing o",
+      "recovered": [
+        "F: ropivacaine"
+      ]
+    },
+    {
+      "row": 161,
+      "form": "Post-LQ Quiz: NV,Constipation,Diarrhea,IBS,IBD-Cohort 2027",
+      "qnum": "1",
+      "stem": "Clinical vignette (PANCE/USMLE/UWorld style): A 39-year-old woman presents with recurrent burning substernal c",
+      "recovered": [
+        "F: Heartburn"
+      ]
+    },
+    {
+      "row": 163,
+      "form": "Post-LQ Quiz: NV,Constipation,Diarrhea,IBS,IBD-Cohort 2027",
+      "qnum": "3",
+      "stem": "Clinical vignette (PANCE/USMLE/UWorld style):  A 56-year-old man with obesity and a 20-pack-year smoking histo",
+      "recovered": [
+        "F: Use antacids as needed"
+      ]
+    },
+    {
+      "row": 175,
+      "form": "Post-LQ. Antihyperlipidemic-Cohort 2027",
+      "qnum": "3",
+      "stem": "ASCVD High-Risk Conditions  A 67-year-old diabetic man smokes and was recently hospitalized for unstable angin",
+      "recovered": [
+        "F: Recent ACS"
+      ]
+    },
+    {
+      "row": 225,
+      "form": "Post-Lecture.PKPDPG.ANS.PHAS 625.Cohort 2028",
+      "qnum": "45",
+      "stem": "All the following are correct about beta blockers, EXCEPT:",
+      "recovered": [
+        "F: Peripheral vasodilation"
+      ]
+    },
+    {
+      "row": 230,
+      "form": "Post-Lecture.PKPDPG.ANS.PHAS 625.Cohort 2028",
+      "qnum": "50",
+      "stem": "Which of the following represent pharmacokinetic processes? (SATA)",
+      "recovered": [
+        "F: Human body metabolizes the drug by the liver."
+      ]
+    },
+    {
+      "row": 235,
+      "form": "Post-Lecture.PKPDPG.ANS.PHAS 625.Cohort 2028",
+      "qnum": "55",
+      "stem": "Which of the following are disadvantages of parenteral (injection) route of administration?  (SATA)",
+      "recovered": [
+        "F: Expensive"
+      ]
+    },
+    {
+      "row": 247,
+      "form": "Post-Lecture.PKPDPG.ANS.PHAS 625.Cohort 2028",
+      "qnum": "67",
+      "stem": "Which of the following drug is inactive prodrug and needs to activate by metabolism to active drug? (Select Al",
+      "recovered": [
+        "F: Zidovudine",
+        "G: Prednisone"
+      ]
+    },
+    {
+      "row": 264,
+      "form": "Post-lecture Quiz: GERD, Nausea, Vomiting, Constipation, diarrhea, IBS, and IBD",
+      "qnum": "2",
+      "stem": "Non-pharmacologic treatments of GERD include all the following, EXCEPT:",
+      "recovered": [
+        "F: Use Antacids as needed"
+      ]
+    },
+    {
+      "row": 365,
+      "form": "Post LQ-Spasm.Opioid.LA-Cohort 2026",
+      "qnum": "10",
+      "stem": "Which of the following is/are example(s) of Amides-type local anesthetics? (SATA)",
+      "recovered": [
+        "F: ropivacaine"
+      ]
+    },
+    {
+      "row": 383,
+      "form": "Post-LQ Angina & Arrhythmias-Cohort 2026",
+      "qnum": "12",
+      "stem": "Certain drugs can cause severe hypotension when combined with nitrates. Which of the following interacts with ",
+      "recovered": [
+        "F: Sildenafil"
+      ]
+    },
+    {
+      "row": 384,
+      "form": "Post-LQ Angina & Arrhythmias-Cohort 2026",
+      "qnum": "13",
+      "stem": "Which of the following has the longest half-life of all antiarrhythmic drugs?",
+      "recovered": [
+        "G: Amiodarone"
+      ]
+    },
+    {
+      "row": 394,
+      "form": "Post-LQ-Antihypertensives-Cohort 2026",
+      "qnum": "15",
+      "stem": "Which of the following antihypertensive medications is associated with an increased risk of hyperkalemia?",
+      "recovered": [
+        "F: Finerenone"
+      ]
+    },
+    {
+      "row": 396,
+      "form": "Post-LQ-Antihypertensives-Cohort 2026",
+      "qnum": "17",
+      "stem": "Which of the following agents decrease mortality in CHF? (SATA)",
+      "recovered": [
+        "F: Carvedilol",
+        "G: Spironolactone"
+      ]
+    },
+    {
+      "row": 399,
+      "form": "Post-LQ-Antihypertensives-Cohort 2026",
+      "qnum": "26",
+      "stem": "Which of the following drugs are used  intravenously for the treatment of hypertensive emergency? (SATA)",
+      "recovered": [
+        "F: Nitroprusside (Nitropress)",
+        "G: Fenoldopam (Corlopam)",
+        "H: Enalaprilat (Vasotec IV)"
+      ]
+    },
+    {
+      "row": 402,
+      "form": "Post-LQ-Heart Failure Cohort 2026",
+      "qnum": "8",
+      "stem": "Which of the following drugs is used for emergency hypertension? (SATA)",
+      "recovered": [
+        "F: Esmolol",
+        "G: Labetalol",
+        "H: Hydralazine",
+        "I: Fenoldopam",
+        "J: Enalaprilat"
+      ]
+    },
+    {
+      "row": 403,
+      "form": "Post-LQ-Heart Failure Cohort 2026",
+      "qnum": "9",
+      "stem": "Which of the following medications has been shown to decrease mortality and enhance survival in patients with ",
+      "recovered": [
+        "F: Carvedilol",
+        "G: Spironolactone"
+      ]
+    }
+  ],
+  "allCorrectOptionsRows": [
+    {
+      "row": 75,
+      "form": "Post-LQ-Heart Failure C28",
+      "qnum": "8",
+      "stem": "A 56-year-old man presents to the emergency department with a blood pressure of 228/132 mm Hg, severe headache",
+      "note": "All 10 options are marked correct (distractors beyond Option E were truncated in Excel export)."
+    },
+    {
+      "row": 79,
+      "form": "Post.LQ.Antihyperlipidemic-C28",
+      "qnum": "3",
+      "stem": "Which of the following is/are high risk conditions for future atherosclerotic cardiovascular disease (ASCVD) e",
+      "note": "All 6 options are marked correct (distractors beyond Option E were truncated in Excel export)."
+    },
+    {
+      "row": 131,
+      "form": "Post-LQ. Female H. Cohort 2026",
+      "qnum": "18",
+      "stem": "Which of the following are correct about the clinical uses of female reproductive hormones?",
+      "note": "All 5 options are marked correct (distractors beyond Option E were truncated in Excel export)."
+    },
+    {
+      "row": 402,
+      "form": "Post-LQ-Heart Failure Cohort 2026",
+      "qnum": "8",
+      "stem": "Which of the following drugs is used for emergency hypertension? (SATA)",
+      "note": "All 10 options are marked correct (distractors beyond Option E were truncated in Excel export)."
+    }
+  ],
+  "clinicalReviewFlags": [
+    {
+      "row": 38,
+      "form": "Post-LQ Diuretics.C28",
+      "qnum": "6",
+      "stem": "Clinical Vignette (PANCE/USMLE/UWorld Style) A 62‑year‑old woman is evaluated for recurrent mild hypercalcemia",
+      "note": "Option C states 'Decreased activity of the Na+/Ca2+ exchanger' while its own explanation states enhanced/upregulated exchanger activity (cf. Row 67)."
+    },
+    {
+      "row": 170,
+      "form": "Post-LQ Quiz: NV,Constipation,Diarrhea,IBS,IBD-Cohort 2027",
+      "qnum": "10",
+      "stem": "Clinical vignette (PANCE/USMLE/UWorld style): A 58-year-old man with chronic low back pain has been on long-te",
+      "note": "Options A ('Loperamide') and C ('Loperamide (Imodium)') were duplicated in source; stray 'Option 5' was cleaned."
+    },
+    {
+      "row": 175,
+      "form": "Post-LQ. Antihyperlipidemic-Cohort 2027",
+      "qnum": "3",
+      "stem": "ASCVD High-Risk Conditions  A 67-year-old diabetic man smokes and was recently hospitalized for unstable angin",
+      "note": "Answer key omits C (Diabetes mellitus) even though its own explanation lists 'Correct Answers: A, B, C, E, F'."
+    },
+    {
+      "row": 294,
+      "form": "Post-lecture Evaluation CNS Pharmacology 2019",
+      "qnum": "4",
+      "stem": "Regarding drug therapy for Parkinson’s disease (PD), which of the following is correct?",
+      "note": "Keyed C ('Carbidopa increases risk of levodopa toxicity'); clinically Carbidopa reduces peripheral toxicity while D is true. Please verify key."
+    },
+    {
+      "row": 350,
+      "form": "Post-LQ PKPD Cohort 2027",
+      "qnum": "32",
+      "stem": "Which of the following terminologies describes Drug distribution?",
+      "note": "Answer key matches 'Drug absorption' (Option E) instead of 'Drug distribution' (Option F was likely truncated in Excel export)."
+    },
+    {
+      "row": 353,
+      "form": "Post-LQ PKPD Cohort 2027",
+      "qnum": "35",
+      "stem": "Which of the following drugs has a narrow therapeutic index? SATA",
+      "note": "Rationale text begins with 'Answer: C. Penicillin' copied from Q34, although correct SATA keys (A, B, D, E) are right."
+    }
+  ],
+  "systemBreakdown": [
+    {
+      "id": "ans_foundations",
+      "name": "Foundations (PK/PD/PGx) & Autonomic Nervous System",
+      "onWheel": true,
+      "count": 137,
+      "topics": [
+        {
+          "name": "PK, PD & Pharmacogenomics",
+          "count": 47
+        },
+        {
+          "name": "Adrenergic Antagonists",
+          "count": 24
+        },
+        {
+          "name": "Anticholinergics & NMBs",
+          "count": 23
+        },
+        {
+          "name": "Cholinergic Agonists & AChEIs",
+          "count": 23
+        },
+        {
+          "name": "Adrenergic Agonists & Sympathetic",
+          "count": 19
+        },
+        {
+          "name": "Cholinergic & ANS Physiology",
+          "count": 1
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "pkpd_pgx",
+          "name": "PK, PD & Pharmacogenomics",
+          "count": 47
+        },
+        {
+          "id": "chol_ag",
+          "name": "Cholinergic Agonists & AChEIs",
+          "count": 24
+        },
+        {
+          "id": "antichol",
+          "name": "Anticholinergics & NMBs",
+          "count": 23
+        },
+        {
+          "id": "adr_ag",
+          "name": "Adrenergic Agonists",
+          "count": 19
+        },
+        {
+          "id": "adr_ant",
+          "name": "Adrenergic Antagonists (α & β)",
+          "count": 24
+        }
+      ]
+    },
+    {
+      "id": "msk_immuno",
+      "name": "Rheumatology, MSK, Pain & Immunology",
+      "onWheel": true,
+      "count": 95,
+      "topics": [
+        {
+          "name": "Osteoarthritis & Osteoporosis",
+          "count": 20
+        },
+        {
+          "name": "Rheumatoid Arthritis (DMARDs)",
+          "count": 20
+        },
+        {
+          "name": "NSAIDs, Acetaminophen & Eicosanoids",
+          "count": 14
+        },
+        {
+          "name": "Glucocorticoids",
+          "count": 11
+        },
+        {
+          "name": "Immunosuppressants (Calcineurin & mTOR)",
+          "count": 9
+        },
+        {
+          "name": "Immunopharmacology & Hypersensitivity",
+          "count": 8
+        },
+        {
+          "name": "Osteoporosis",
+          "count": 6
+        },
+        {
+          "name": "Gout & Hyperuricemia",
+          "count": 3
+        },
+        {
+          "name": "Monoclonal Antibodies & Biologics",
+          "count": 2
+        },
+        {
+          "name": "Antiproliferative Immunosuppressants",
+          "count": 1
+        },
+        {
+          "name": "DMARDs & Autoimmune",
+          "count": 1
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "nsaids",
+          "name": "NSAIDs & Acetaminophen",
+          "count": 14
+        },
+        {
+          "id": "glucocort",
+          "name": "Glucocorticoids",
+          "count": 11
+        },
+        {
+          "id": "ra_dmards",
+          "name": "Rheumatoid Arthritis (DMARDs)",
+          "count": 21
+        },
+        {
+          "id": "osteoporosis",
+          "name": "Osteoporosis & Osteoarthritis",
+          "count": 26
+        },
+        {
+          "id": "gout",
+          "name": "Gout & Hyperuricemia",
+          "count": 3
+        },
+        {
+          "id": "calcineurin_mtor",
+          "name": "Calcineurin & mTOR Inhibitors",
+          "count": 9
+        },
+        {
+          "id": "antiprolif",
+          "name": "Antiproliferative Immunosuppressants",
+          "count": 1
+        },
+        {
+          "id": "immuno_mabs",
+          "name": "Monoclonal Antibodies & Biologics",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "derm",
+      "name": "Dermatology",
+      "onWheel": true,
+      "count": 62,
+      "topics": [
+        {
+          "name": "Eczema & Psoriasis",
+          "count": 34
+        },
+        {
+          "name": "Acne & Rosacea",
+          "count": 22
+        },
+        {
+          "name": "Acne & Rosacea — Brand & Generic Names",
+          "count": 6
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "acne_rosacea",
+          "name": "Acne & Rosacea",
+          "count": 28
+        },
+        {
+          "id": "eczema_psoriasis",
+          "name": "Eczema & Psoriasis (2026 Updated)",
+          "count": 34
+        }
+      ]
+    },
+    {
+      "id": "cardio",
+      "name": "Cardiology & Lipids",
+      "onWheel": true,
+      "count": 154,
+      "topics": [
+        {
+          "name": "Antihypertensives",
+          "count": 38
+        },
+        {
+          "name": "Antiarrhythmics",
+          "count": 32
+        },
+        {
+          "name": "Dyslipidemia & Lipid-Lowering",
+          "count": 27
+        },
+        {
+          "name": "Heart Failure",
+          "count": 23
+        },
+        {
+          "name": "Diuretics",
+          "count": 16
+        },
+        {
+          "name": "Angina & Antianginals",
+          "count": 11
+        },
+        {
+          "name": "Angina & Beta Blockers",
+          "count": 2
+        },
+        {
+          "name": "Angina & Calcium Channel Blockers",
+          "count": 2
+        },
+        {
+          "name": "Hypertensive Emergency",
+          "count": 2
+        },
+        {
+          "name": "Pulmonary Hypertension & Prostanoids",
+          "count": 1
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "bb",
+          "name": "Beta Blockers",
+          "count": 10
+        },
+        {
+          "id": "acei",
+          "name": "ACE Inhibitors",
+          "count": 4
+        },
+        {
+          "id": "arb",
+          "name": "ARBs & Renin Inh.",
+          "count": 1
+        },
+        {
+          "id": "ccb",
+          "name": "Calcium Channel Blockers",
+          "count": 3
+        },
+        {
+          "id": "other_htn",
+          "name": "Other Antihypertensives",
+          "count": 28
+        },
+        {
+          "id": "diuretics",
+          "name": "Diuretics & SGLT2i",
+          "count": 16
+        },
+        {
+          "id": "hf_angina",
+          "name": "HF, Angina & PAH",
+          "count": 33
+        },
+        {
+          "id": "arrhythmia",
+          "name": "Antiarrhythmics",
+          "count": 32
+        },
+        {
+          "id": "lipids",
+          "name": "Lipid-Lowering (2026 Updated)",
+          "count": 27
+        }
+      ]
+    },
+    {
+      "id": "resp_eent",
+      "name": "Respiratory, ENT & Ophthalmology",
+      "onWheel": true,
+      "count": 100,
+      "topics": [
+        {
+          "name": "Asthma & COPD — Biologics, LTRAs & PDE4i",
+          "count": 38
+        },
+        {
+          "name": "Asthma & COPD — Inhaled & Systemic Steroids",
+          "count": 14
+        },
+        {
+          "name": "Ophthalmology — Glaucoma",
+          "count": 14
+        },
+        {
+          "name": "Asthma & COPD — Long-Acting Bronchodilators & GOLD/GINA",
+          "count": 12
+        },
+        {
+          "name": "ENT — Rhinitis, Sinusitis & Otology",
+          "count": 12
+        },
+        {
+          "name": "Asthma & COPD — Short-Acting Bronchodilators",
+          "count": 6
+        },
+        {
+          "name": "Asthma & Leukotriene Modifiers",
+          "count": 2
+        },
+        {
+          "name": "Long-Acting Bronchodilators",
+          "count": 1
+        },
+        {
+          "name": "Ophthalmology — Ocular Therapeutics",
+          "count": 1
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "sab",
+          "name": "Short-Acting Bronchodilators",
+          "count": 6
+        },
+        {
+          "id": "lab",
+          "name": "Long-Acting Bronchodilators",
+          "count": 13
+        },
+        {
+          "id": "steroids_resp",
+          "name": "Inhaled & Systemic Steroids",
+          "count": 14
+        },
+        {
+          "id": "novel_resp",
+          "name": "PDE Inh., LTRAs & Biologics (2026)",
+          "count": 40
+        },
+        {
+          "id": "glaucoma",
+          "name": "Glaucoma Medications",
+          "count": 14
+        },
+        {
+          "id": "ocular_inf_all",
+          "name": "Ocular Anti-Infectives, Dry Eye & Anti-VEGF",
+          "count": 1
+        },
+        {
+          "id": "ent_agents",
+          "name": "Otology, Rhinology & Vestibular",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "gi",
+      "name": "GI & Hepatobiliary",
+      "onWheel": true,
+      "count": 47,
+      "topics": [
+        {
+          "name": "Peptic Ulcer Disease (PUD)",
+          "count": 24
+        },
+        {
+          "name": "GERD & Acid-Peptic Disorders",
+          "count": 11
+        },
+        {
+          "name": "Constipation, Diarrhea, IBS & IBD",
+          "count": 10
+        },
+        {
+          "name": "Antiemetics & GI Motility",
+          "count": 2
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "acid",
+          "name": "Acid-Peptic & P-CAB",
+          "count": 35
+        },
+        {
+          "id": "antiemetic",
+          "name": "Antiemetics & Motility",
+          "count": 2
+        },
+        {
+          "id": "lax_ibs",
+          "name": "Laxatives, IBS & Diarrhea",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "heme_onc",
+      "name": "Hematology & Oncology",
+      "onWheel": true,
+      "count": 80,
+      "topics": [
+        {
+          "name": "Anemias & Hematopoietic Growth Factors",
+          "count": 23
+        },
+        {
+          "name": "Oncology — Targeted, mAbs, Hormonal & Supportive",
+          "count": 19
+        },
+        {
+          "name": "Oncology — Alkylating & Platinum Agents",
+          "count": 12
+        },
+        {
+          "name": "Oncology — Anthracyclines, Mitotics & Topo Inhibitors",
+          "count": 9
+        },
+        {
+          "name": "Oncology — Antimetabolites",
+          "count": 9
+        },
+        {
+          "name": "Anticoagulants, Thrombolytics & Reversal",
+          "count": 5
+        },
+        {
+          "name": "Antiplatelets & Hemostasis",
+          "count": 3
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "anemia",
+          "name": "Anemias & Growth Factors",
+          "count": 23
+        },
+        {
+          "id": "anticoag",
+          "name": "Anticoagulants & Reversal",
+          "count": 5
+        },
+        {
+          "id": "antiplt",
+          "name": "Antiplatelets & Hemophilia (2026)",
+          "count": 3
+        },
+        {
+          "id": "alkyl_plat",
+          "name": "Alkylating & Platinum",
+          "count": 12
+        },
+        {
+          "id": "antimetab",
+          "name": "Antimetabolites",
+          "count": 9
+        },
+        {
+          "id": "anthra_mitotic",
+          "name": "Anthracyclines, Taxanes & Topo",
+          "count": 9
+        },
+        {
+          "id": "targeted_horm",
+          "name": "Oral Targeted, mAbs & Hormonal",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "id": "endo",
+      "name": "Endocrinology & Reproductive",
+      "onWheel": true,
+      "count": 152,
+      "topics": [
+        {
+          "name": "Female Reproductive & Menopause",
+          "count": 34
+        },
+        {
+          "name": "Thyroid & Parathyroid Pharmacology",
+          "count": 25
+        },
+        {
+          "name": "Pituitary, Hypothalamic & Adrenal Pharmacology",
+          "count": 24
+        },
+        {
+          "name": "Male Reproductive, BPH & ED",
+          "count": 21
+        },
+        {
+          "name": "Diabetes & Obesity — Oral, GLP-1 & SGLT2i",
+          "count": 18
+        },
+        {
+          "name": "Diabetes — Insulins & Hypoglycemia",
+          "count": 17
+        },
+        {
+          "name": "Diabetes — Oral, GLP-1 & SGLT2i",
+          "count": 10
+        },
+        {
+          "name": "Adrenal & Corticosteroids",
+          "count": 3
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "insulins",
+          "name": "Diabetes — Insulins (2026 Updated)",
+          "count": 17
+        },
+        {
+          "id": "dm_noninsulin",
+          "name": "Diabetes — Oral & GLP-1/GIP (2026 Updated)",
+          "count": 28
+        },
+        {
+          "id": "thyroid_para",
+          "name": "Thyroid & Parathyroid",
+          "count": 25
+        },
+        {
+          "id": "pituitary_adrenal",
+          "name": "Hypothalamic, Pituitary & Adrenal",
+          "count": 27
+        },
+        {
+          "id": "repro_female",
+          "name": "Female Reproductive & Menopause",
+          "count": 34
+        },
+        {
+          "id": "repro_male",
+          "name": "Male Reproductive & Urology",
+          "count": 21
+        }
+      ]
+    },
+    {
+      "id": "cns",
+      "name": "Central Nervous System & Psychiatry",
+      "onWheel": true,
+      "count": 147,
+      "topics": [
+        {
+          "name": "Migraine Therapeutics",
+          "count": 25
+        },
+        {
+          "name": "Antiseizure / Epilepsy Drugs",
+          "count": 23
+        },
+        {
+          "name": "Parkinson's Disease Therapeutics",
+          "count": 22
+        },
+        {
+          "name": "General & Local Anesthetics",
+          "count": 20
+        },
+        {
+          "name": "Opioids & Skeletal Muscle Relaxants",
+          "count": 16
+        },
+        {
+          "name": "Antidepressants",
+          "count": 12
+        },
+        {
+          "name": "Antipsychotics & Mood Stabilizers",
+          "count": 10
+        },
+        {
+          "name": "Alzheimer's & Neurodegenerative",
+          "count": 7
+        },
+        {
+          "name": "Local Anesthetics",
+          "count": 5
+        },
+        {
+          "name": "Neurodegenerative & CNS Neurotransmitters",
+          "count": 5
+        },
+        {
+          "name": "Sedative-Hypnotics & Anxiolytics",
+          "count": 2
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "epilepsy",
+          "name": "Antiseizure / Epilepsy Drugs",
+          "count": 23
+        },
+        {
+          "id": "anesthetics",
+          "name": "General & Local Anesthetics",
+          "count": 25
+        },
+        {
+          "id": "opioids_spasm",
+          "name": "Opioids, Non-Opioids & Spasmolytics (2025 Updated)",
+          "count": 16
+        },
+        {
+          "id": "neuro_degen",
+          "name": "Migraine, Parkinson's & Alzheimer's",
+          "count": 59
+        },
+        {
+          "id": "antidepressants",
+          "name": "Antidepressants",
+          "count": 12
+        },
+        {
+          "id": "sed_anx",
+          "name": "Sedative-Hypnotics & Anxiolytics",
+          "count": 2
+        },
+        {
+          "id": "psych_mood",
+          "name": "Antipsychotics & Mood Stabilizers (2024 Updated)",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "antimicrobials",
+      "name": "Infectious Disease & Antimicrobials",
+      "onWheel": false,
+      "count": 120,
+      "topics": [
+        {
+          "name": "Antifungal Drugs",
+          "count": 25
+        },
+        {
+          "name": "Antiviral Drugs",
+          "count": 25
+        },
+        {
+          "name": "Antibacterials — Cell Wall Inhibitors",
+          "count": 16
+        },
+        {
+          "name": "Antibacterials — Principles of Therapy",
+          "count": 14
+        },
+        {
+          "name": "Antibacterials — Protein Synthesis Inhibitors",
+          "count": 14
+        },
+        {
+          "name": "Antibacterials — Nucleic Acid, Folate & Urinary Agents",
+          "count": 13
+        },
+        {
+          "name": "Antibiotics & Antifungals",
+          "count": 8
+        },
+        {
+          "name": "Antibacterials — Clinical Vignettes & Stewardship",
+          "count": 5
+        }
+      ],
+      "classesWithQuestions": [
+        {
+          "id": "abx_principles",
+          "name": "Antibacterials — Principles of Therapy",
+          "count": 14
+        },
+        {
+          "id": "abx_cellwall",
+          "name": "Antibacterials — Cell Wall Inhibitors",
+          "count": 16
+        },
+        {
+          "id": "abx_protein",
+          "name": "Antibacterials — Protein Synthesis Inhibitors",
+          "count": 14
+        },
+        {
+          "id": "abx_nucleic",
+          "name": "Antibacterials — Nucleic Acid, Folate & Urinary",
+          "count": 13
+        },
+        {
+          "id": "abx_stewardship",
+          "name": "Antibacterials — Clinical Vignettes & Stewardship",
+          "count": 5
+        },
+        {
+          "id": "antifungals_lecture",
+          "name": "Antifungal Drugs",
+          "count": 25
+        },
+        {
+          "id": "antivirals_lecture",
+          "name": "Antiviral Drugs",
+          "count": 25
+        },
+        {
+          "id": "antimicrobials_core",
+          "name": "Antibiotics & Antifungals",
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Clinical Pharmacology — Practice Quiz Bank | Dr. Khaled Muhsen Hasan</title>
+<style>
+  body {
+    --ui-bg: #f4f6f9;
+    --ui-surface: #ffffff;
+    --ui-surface-alt: #f8fafc;
+    --ui-text: #1e293b;
+    --ui-muted: #475569;
+    --ui-border: #cbd5e1;
+    --ui-maroon: #6e1e2b;
+    --ui-navy: #1f3a5f;
+    --ui-green: #1e6b47;
+    --ui-green-bg: #ecfdf5;
+    --ui-green-border: #86efac;
+    --ui-green-text: #14532d;
+    --ui-amber-bg: #fef3c7;
+    --ui-amber-border: #fcd34d;
+    --ui-amber-text: #92400e;
+    --ui-danger-bg: #fef2f2;
+    --ui-danger-border: #fecaca;
+    --ui-danger-text: #991b1b;
+    --ui-info-bg: #eaf1f8;
+    --ui-info-border: #bfd3ea;
+    --ui-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Calibri, Arial, sans-serif;
+    background: var(--ui-bg);
+    color: var(--ui-text);
+    line-height: 1.5;
+    transition: background 0.2s, color 0.2s;
+  }
+  body.dark {
+    --ui-bg: #0f172a;
+    --ui-surface: #1e293b;
+    --ui-surface-alt: #0f172a;
+    --ui-text: #f1f5f9;
+    --ui-muted: #94a3b8;
+    --ui-border: #334155;
+    --ui-green-bg: #052e16;
+    --ui-green-border: #166534;
+    --ui-green-text: #bbf7d0;
+    --ui-amber-bg: #451a03;
+    --ui-amber-border: #92400e;
+    --ui-amber-text: #fde68a;
+    --ui-danger-bg: #3b1116;
+    --ui-danger-border: #7f1d1d;
+    --ui-danger-text: #fca5a5;
+    --ui-info-bg: #172554;
+    --ui-info-border: #1e3a8a;
+    --ui-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 14px 16px 32px; }
+
+  /* Hero matching Clinical Pharmacology Wheel */
+  .hero {
+    background: linear-gradient(135deg, #7d2231 0%, #52131e 100%);
+    color: #fff;
+    border-radius: 14px;
+    padding: 16px 20px;
+    box-shadow: var(--ui-shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .hero-top-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+  }
+  .hero-left { flex: 1 1 380px; }
+  .hero-kicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #f8d4da;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .faculty-badge {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    color: #fff;
+  }
+  .hero h1 { margin: 0; font-size: 26px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.2; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.22); }
+  .hero-kicker span { letter-spacing: 0.12em; color: #fde68a; font-weight: 800; }
+  .author-byline {
+    margin: 2px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 10px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.28);
+    border-left: 4px solid #fbbf24;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    border-right: 1px solid rgba(255, 255, 255, 0.18);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  .author-byline .author-name {
+    font-size: 21px;
+    font-weight: 900;
+    color: #fde047;
+    letter-spacing: 0.015em;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  }
+  .author-byline .author-role {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+  .free-access-banner {
+    display: block;
+    width: 100%;
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgba(16, 185, 129, 0.28) 0%, rgba(13, 148, 136, 0.24) 100%);
+    border: 1px solid rgba(110, 231, 183, 0.62);
+    color: #ecfdf5;
+    font-size: 13.8px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 1.45;
+  }
+  .hero-sub { margin: 4px 0 0; font-size: 13px; color: #f3dce0; }
+  .hero-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+  .btn {
+    border: 1px solid var(--ui-border);
+    background: var(--ui-surface);
+    color: var(--ui-text);
+    border-radius: 9px;
+    padding: 8px 13px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s;
+  }
+  .btn:hover { transform: translateY(-1px); filter: brightness(0.97); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
+  .btn-ghost {
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+  .btn-ghost:hover { background: rgba(255, 255, 255, 0.24); }
+  .btn-wheel {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
+    font-weight: 800;
+  }
+  .btn-wheel:hover { background: #ffffff; color: #6e1e2b; }
+  .btn-quiz-active {
+    background: #ffffff;
+    color: #6e1e2b;
+    border-color: #ffffff;
+    font-weight: 800;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+  }
+  .btn-quiz-active:hover { background: #fdf2f4; }
+  .btn-wheel:hover { background: #fdf2f4; }
+  .btn-yt {
+    background: #dc2626;
+    color: #fff;
+    border-color: #b91c1c;
+  }
+  .btn-primary {
+    background: var(--ui-navy);
+    color: #fff;
+    border-color: var(--ui-navy);
+  }
+  .btn-maroon {
+    background: var(--ui-maroon);
+    color: #fff;
+    border-color: var(--ui-maroon);
+  }
+  .btn-green {
+    background: var(--ui-green);
+    color: #fff;
+    border-color: var(--ui-green);
+  }
+
+  /* Filter panels */
+  .panel {
+    background: var(--ui-surface);
+    border: 1px solid var(--ui-border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    box-shadow: var(--ui-shadow);
+    margin-top: 14px;
+  }
+  .section-label {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ui-muted);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .system-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .sys-tab {
+    border: 1.5px solid var(--ui-border);
+    background: var(--ui-surface-alt);
+    color: var(--ui-text);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s;
+  }
+  .sys-tab:hover { border-color: var(--ui-navy); }
+  .sys-tab.active {
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);
+  }
+  .sys-tab.empty-sys {
+    opacity: 0.5;
+  }
+  .cnt-pill {
+    font-size: 11px;
+    font-weight: 800;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.09);
+  }
+  body.dark .cnt-pill { background: rgba(255, 255, 255, 0.14); }
+  .sys-tab.active .cnt-pill { background: rgba(255, 255, 255, 0.24); color: #fff; }
+
+  .topic-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--ui-border);
+  }
+  .topic-pill {
+    border: 1px solid var(--ui-border);
+    background: var(--ui-surface);
+    color: var(--ui-text);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .topic-pill:hover { border-color: var(--ui-navy); }
+  .topic-pill.active {
+    background: var(--ui-navy);
+    color: #fff;
+    border-color: var(--ui-navy);
+  }
+
+  .toolbar {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--ui-border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .toolbar-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .seg {
+    display: inline-flex;
+    border: 1px solid var(--ui-border);
+    border-radius: 9px;
+    overflow: hidden;
+    background: var(--ui-surface-alt);
+  }
+  .seg button {
+    border: none;
+    background: transparent;
+    color: var(--ui-muted);
+    padding: 7px 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .seg button.active {
+    background: var(--ui-navy);
+    color: #fff;
+  }
+  .ctrl-select, .ctrl-input {
+    border: 1px solid var(--ui-border);
+    background: var(--ui-surface);
+    color: var(--ui-text);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+  .ctrl-input { width: 220px; }
+
+  /* Active filter banner */
+  .context-banner {
+    margin-top: 12px;
+    background: var(--ui-info-bg);
+    border: 1px solid var(--ui-info-border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 13px;
+  }
+  .context-banner strong { color: var(--ui-text); }
+
+  /* Progress & Stats */
+  .stats-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .progress-wrap {
+    flex: 1 1 280px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .progress-bar {
+    flex: 1;
+    height: 9px;
+    background: var(--ui-border);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #1f3a5f, #0f766e);
+    width: 0%;
+    transition: width 0.25s ease;
+  }
+  .score-pills {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  .stat-chip {
+    background: var(--ui-surface-alt);
+    border: 1px solid var(--ui-border);
+    border-radius: 999px;
+    padding: 4px 11px;
+  }
+
+  /* Question Card */
+  .q-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .badge {
+    font-size: 11.5px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .badge-sys { color: #fff; }
+  .badge-topic {
+    background: var(--ui-surface-alt);
+    border: 1px solid var(--ui-border);
+    color: var(--ui-text);
+  }
+  .badge-sata {
+    background: var(--ui-amber-bg);
+    border: 1px solid var(--ui-amber-border);
+    color: var(--ui-amber-text);
+  }
+  .badge-mcq {
+    background: var(--ui-info-bg);
+    border: 1px solid var(--ui-info-border);
+    color: var(--ui-text);
+  }
+  .badge-flag {
+    background: var(--ui-danger-bg);
+    border: 1px solid var(--ui-danger-border);
+    color: var(--ui-danger-text);
+  }
+
+  .q-stem {
+    font-size: 16.5px;
+    font-weight: 600;
+    line-height: 1.6;
+    white-space: pre-line;
+    margin: 0 0 16px;
+    color: var(--ui-text);
+  }
+
+  .options-list {
+    display: grid;
+    gap: 9px;
+  }
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    border: 1.5px solid var(--ui-border);
+    background: var(--ui-surface-alt);
+    color: var(--ui-text);
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 14.5px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    transition: all 0.14s;
+    line-height: 1.45;
+  }
+  .opt-btn:hover:not(:disabled) {
+    border-color: var(--ui-navy);
+    background: var(--ui-info-bg);
+  }
+  .opt-btn:disabled { cursor: default; }
+  .opt-key {
+    flex: 0 0 26px;
+    height: 26px;
+    border-radius: 7px;
+    border: 1.5px solid var(--ui-border);
+    background: var(--ui-surface);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--ui-navy);
+    margin-top: 1px;
+  }
+  body.dark .opt-key { color: #cbd5e1; }
+  .opt-btn.selected {
+    border-color: #2563eb;
+    background: var(--ui-info-bg);
+  }
+  .opt-btn.selected .opt-key {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #fff;
+  }
+  .opt-btn.correct {
+    border-color: #16a34a;
+    background: var(--ui-green-bg);
+    color: var(--ui-green-text);
+  }
+  .opt-btn.correct .opt-key {
+    background: #16a34a;
+    border-color: #16a34a;
+    color: #fff;
+  }
+  .opt-btn.missed-correct {
+    border-color: #d97706;
+    background: var(--ui-amber-bg);
+    color: var(--ui-amber-text);
+  }
+  .opt-btn.missed-correct .opt-key {
+    background: #d97706;
+    border-color: #d97706;
+    color: #fff;
+  }
+  .opt-btn.wrong {
+    border-color: #dc2626;
+    background: var(--ui-danger-bg);
+    color: var(--ui-danger-text);
+  }
+  .opt-btn.wrong .opt-key {
+    background: #dc2626;
+    border-color: #dc2626;
+    color: #fff;
+  }
+  .opt-tag {
+    margin-left: auto;
+    font-size: 11.5px;
+    font-weight: 800;
+    white-space: nowrap;
+    padding-left: 8px;
+  }
+
+  .feedback-box {
+    margin-top: 14px;
+    border-radius: 10px;
+    padding: 14px 16px;
+    display: none;
+  }
+  .feedback-box.show { display: block; }
+  .feedback-box.ok {
+    background: var(--ui-green-bg);
+    border: 1px solid var(--ui-green-border);
+  }
+  .feedback-box.bad {
+    background: var(--ui-danger-bg);
+    border: 1px solid var(--ui-danger-border);
+  }
+  .feedback-box.info {
+    background: var(--ui-info-bg);
+    border: 1px solid var(--ui-info-border);
+  }
+  .fb-title {
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 6px;
+  }
+  .fb-rationale {
+    font-size: 13.8px;
+    white-space: pre-line;
+    line-height: 1.55;
+    color: var(--ui-text);
+  }
+
+  .q-actions {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--ui-border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  /* Summary view */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+  }
+  .summary-card {
+    background: var(--ui-surface-alt);
+    border: 1px solid var(--ui-border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .summary-val { font-size: 28px; font-weight: 900; color: var(--ui-navy); }
+  body.dark .summary-val { color: #93c5fd; }
+  .summary-lbl { font-size: 12px; font-weight: 700; color: var(--ui-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+
+  .review-item {
+    border: 1px solid var(--ui-border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 10px;
+    background: var(--ui-surface-alt);
+  }
+  .review-item.correct-item { border-left: 4px solid #16a34a; }
+  .review-item.wrong-item { border-left: 4px solid #dc2626; }
+
+  .empty-state {
+    text-align: center;
+    padding: 36px 20px;
+  }
+  .empty-state h3 { margin: 0 0 8px; font-size: 19px; }
+  .empty-state p { color: var(--ui-muted); max-width: 560px; margin: 0 auto 16px; }
+
+  .kbd-hint {
+    font-size: 11.5px;
+    color: var(--ui-muted);
+    margin-top: 10px;
+  }
+  .footer-note {
+    margin-top: 22px;
+    font-size: 12px;
+    color: var(--ui-muted);
+    text-align: center;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top-row">
+      <div class="hero-left">
+        <div class="hero-kicker">
+          <span>GLOBAL CLINICAL PHARMACOLOGY EDUCATION</span>
+        </div>
+        <h1>Clinical Pharmacology — Interactive Practice Quiz Bank</h1>
+        <p class="hero-sub" id="hero-sub">Loading universal clinical pharmacology question bank for healthcare graduate students...</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-wheel" id="back-wheel-btn" href="index.html" title="Open the Clinical Pharmacology Interactive Drug Wheel">🎡 Drug Wheel</a>
+        <a class="btn btn-quiz-active" id="hero-quiz-btn" href="quiz.html" title="Clinical Pharmacology Practice Quiz Bank (Current Page)">📝 Practice Quiz</a>
+        <a class="btn btn-yt" href="https://www.youtube.com/@AcdemicEducation" target="_blank" rel="noopener noreferrer">▶ Dr. Hasan's YouTube</a>
+        <button class="btn btn-ghost" id="theme-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
+      </div>
+    </div>
+    <div class="author-byline">
+      <span class="author-name">Dr. Khaled Muhsen Hasan</span>
+      <span class="author-role">— Professor of Clinical Pharmacology, Clinical Drug Therapy &amp; Clinical Research</span>
+    </div>
+    <div class="free-access-banner">✓ 100% Free Courses, Drug Wheel &amp; Practice Questions Worldwide • Optional Signed Unit Certificates ($10 / Unit) — Earn All 10 &amp; Receive the Comprehensive Certificate FREE</div>
+  </header>
+
+  <section class="panel" id="filter-panel">
+    <div class="section-label">
+      <span>1. Choose Organ System or Module</span>
+      <span id="bank-summary" style="font-weight:600;text-transform:none;letter-spacing:0;"></span>
+    </div>
+    <div class="system-tabs" id="system-tabs"></div>
+
+    <div class="topic-bar" id="topic-bar" style="display:none"></div>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <div class="seg" role="tablist" aria-label="Quiz Mode">
+          <button id="mode-study" class="active" onclick="setMode('study')">📘 Study Mode</button>
+          <button id="mode-exam" onclick="setMode('exam')">⏱ Exam Mode</button>
+        </div>
+        <select id="filter-subset" class="ctrl-select" onchange="rebuildSession()">
+          <option value="all">All Questions</option>
+          <option value="rationale">With Detailed Rationale</option>
+          <option value="sata">Select All That Apply (SATA)</option>
+          <option value="missed">Previously Missed</option>
+        </select>
+        <select id="block-size" class="ctrl-select" onchange="rebuildSession()">
+          <option value="all">All Matching</option>
+          <option value="10">10-Question Block</option>
+          <option value="20" selected>20-Question Block</option>
+          <option value="40">40-Question Block</option>
+        </select>
+        <label style="font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;gap:5px;cursor:pointer;">
+          <input type="checkbox" id="shuffle-chk" checked onchange="rebuildSession()" /> Shuffle
+        </label>
+      </div>
+      <div class="toolbar-group">
+        <input id="search-box" class="ctrl-input" type="search" placeholder="Search drug, mechanism, disease..." oninput="onSearchInput()" />
+        <button class="btn" onclick="rebuildSession(true)">↻ New Block</button>
+      </div>
+    </div>
+
+    <div class="context-banner" id="context-banner" style="display:none"></div>
+  </section>
+
+  <section class="panel" id="quiz-panel">
+    <div id="loading-msg" style="text-align:center;padding:30px;color:var(--ui-muted);font-weight:700;">
+      Loading questions.json...
+    </div>
+
+    <div id="empty-state" class="empty-state" style="display:none">
+      <h3 id="empty-title">No questions match this filter yet</h3>
+      <p id="empty-desc">Try selecting another system, clearing your search, or practicing the full question bank.</p>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-primary" onclick="clearFilters()">Show All Questions</button>
+        <a class="btn" id="empty-wheel-link" href="index.html">🎡 Return to Drug Wheel</a>
+      </div>
+    </div>
+
+    <div id="active-quiz" style="display:none">
+      <div class="stats-row">
+        <div class="progress-wrap">
+          <span style="font-size:13px;font-weight:800;white-space:nowrap;" id="q-counter">Q 1 / 20</span>
+          <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+        <div class="score-pills">
+          <span class="stat-chip">Score: <strong id="score-txt">0 / 0</strong></span>
+          <span class="stat-chip">Streak: <strong id="streak-txt">0</strong> 🔥</span>
+          <span class="stat-chip" id="mode-pill">Study Mode</span>
+        </div>
+      </div>
+
+      <div class="q-meta" id="q-meta"></div>
+      <div class="q-stem" id="q-stem"></div>
+      <div class="options-list" id="options-list"></div>
+
+      <div class="feedback-box" id="feedback-box">
+        <div class="fb-title" id="fb-title"></div>
+        <div class="fb-rationale" id="fb-rationale"></div>
+      </div>
+
+      <div class="q-actions">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button class="btn" id="prev-btn" onclick="goPrev()">← Previous</button>
+          <button class="btn btn-maroon" id="submit-sata-btn" style="display:none" onclick="submitCurrentAnswer()">Check Answer</button>
+          <button class="btn" id="reveal-btn" style="display:none" onclick="revealAnswer()">Reveal Answer</button>
+          <button class="btn btn-primary" id="next-btn" onclick="goNext()">Next Question →</button>
+          <button class="btn btn-green" id="finish-btn" style="display:none" onclick="finishBlock()">Finish &amp; Review Block ✓</button>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <a class="btn" id="yt-topic-btn" href="https://www.youtube.com/@AcdemicEducation" target="_blank" rel="noopener noreferrer" style="font-size:12px;padding:6px 10px;">▶ Topic on YouTube ↗</a>
+        </div>
+      </div>
+      <div class="kbd-hint">Shortcuts: Press <strong>1–9</strong> to pick options • <strong>Enter</strong> to check/advance • <strong>← / →</strong> to navigate</div>
+    </div>
+
+    <div id="summary-view" style="display:none">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+        <div>
+          <h2 style="margin:0;font-size:21px;">Block Complete — Performance Summary</h2>
+          <p id="summary-subtitle" style="margin:3px 0 0;color:var(--ui-muted);font-size:13.5px;"></p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="rebuildSession(true)">↻ Practice Another Block</button>
+          <button class="btn btn-maroon" id="retry-missed-btn" style="display:none" onclick="practiceMissedFromBlock()">Practice Missed Only</button>
+          <a class="btn" id="summary-wheel-link" href="index.html">🎡 Back to Drug Wheel</a>
+        </div>
+      </div>
+
+      <div class="summary-grid" id="summary-grid"></div>
+      <div id="cert-banner" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;border:1.5px solid #c59b27;background:linear-gradient(135deg,rgba(15,41,66,0.07) 0%,rgba(197,155,39,0.16) 100%);"></div>
+      <div class="section-label" style="margin-top:16px;">Detailed Question Review</div>
+      <div id="review-list"></div>
+    </div>
+  </section>
+
+  <div class="footer-note">
+    © 2026 Dr. Khaled Muhsen Hasan, MD, MS, PhD • Educational use only — not medical advice. •
+    <a href="index.html" style="color:inherit;font-weight:700;">Interactive Clinical Pharmacology Drug Wheel</a> •
+    <a href="https://www.youtube.com/@AcdemicEducation" target="_blank" rel="noopener noreferrer" style="color:inherit;font-weight:700;">YouTube Lectures (@AcdemicEducation)</a>
+  </div>
+</div>
+
+<script src="questions_data.js?v=10"></script>
+<script>
+const STORAGE_KEY = "drhasan_pharm_quiz_progress_v1";
+const THEME_KEY = "clinpharm_wheel_dark";
+
+let DATA = null;
+let SYS_MAP = {};
+let CLASS_NAME_MAP = {};
+
+let appState = {
+  systemId: "all",
+  topic: "all",
+  wheelClassId: "",
+  mode: "study", // "study" | "exam"
+  search: "",
+  block: [],
+  idx: 0,
+  responses: {}, // qId -> { selected: number[], submitted: boolean, isCorrect: boolean }
+  streak: 0,
+  history: loadProgress()
+};
+
+function loadProgress() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_KEY)) || { missed: [], mastered: [] };
+  } catch {
+    return { missed: [], mastered: [] };
+  }
+}
+
+function saveProgress() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(appState.history));
+  } catch {}
+}
+
+function initTheme() {
+  if (localStorage.getItem(THEME_KEY) === "1") {
+    document.body.classList.add("dark");
+    document.getElementById("theme-btn").textContent = "☀ Light Mode";
+  }
+}
+
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+  const isDark = document.body.classList.contains("dark");
+  try { localStorage.setItem(THEME_KEY, isDark ? "1" : "0"); } catch {}
+  document.getElementById("theme-btn").textContent = isDark ? "☀ Light Mode" : "🌙 Dark Mode";
+}
+
+function esc(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function shuffleArr(arr) {
+  const copy = arr.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function syncUrl() {
+  const params = new URLSearchParams();
+  if (appState.systemId && appState.systemId !== "all") params.set("system", appState.systemId);
+  if (appState.wheelClassId) params.set("class", appState.wheelClassId);
+  else if (appState.topic && appState.topic !== "all") params.set("topic", appState.topic);
+  const qs = params.toString();
+  const nextUrl = qs ? `${location.pathname}?${qs}` : location.pathname;
+  try { history.replaceState(null, "", nextUrl); } catch {}
+
+  // Update back-to-wheel links so returning lands on the right wheel unit/class
+  const wheelParams = new URLSearchParams();
+  const sys = SYS_MAP[appState.systemId];
+  if (sys && sys.onWheel) {
+    let targetWheelSys = sys.id;
+    if (targetWheelSys === "ans_foundations") {
+      targetWheelSys = "ans";
+    } else if (targetWheelSys === "msk_immuno") {
+      targetWheelSys = ["calcineurin_mtor", "antiprolif", "immuno_mabs", "immunostim"].includes(appState.wheelClassId) ? "immuno" : "msk";
+    } else if (targetWheelSys === "resp_eent") {
+      targetWheelSys = ["glaucoma", "ocular_inf_all", "ent_agents"].includes(appState.wheelClassId) ? "eent" : "resp";
+    } else if (targetWheelSys === "heme_onc") {
+      targetWheelSys = ["alkyl_plat", "antimetab", "anthra_mitotic", "targeted_horm"].includes(appState.wheelClassId) ? "onc" : "heme";
+    }
+    wheelParams.set("system", targetWheelSys);
+    if (appState.wheelClassId && appState.wheelClassId !== "pkpd_pgx") wheelParams.set("class", appState.wheelClassId);
+  }
+  const wHref = wheelParams.toString() ? `index.html?${wheelParams.toString()}` : "index.html";
+  ["back-wheel-btn", "empty-wheel-link", "summary-wheel-link"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.href = wHref;
+  });
+}
+
+function readInitialParams() {
+  const params = new URLSearchParams(location.search);
+  const sys = (params.get("system") || "").trim().toLowerCase();
+  const cls = (params.get("class") || "").trim().toLowerCase();
+  const topic = (params.get("topic") || "").trim();
+
+  const LEGACY_SYS = {
+    foundations: "ans_foundations",
+    ans: "ans_foundations",
+    msk: "msk_immuno",
+    immuno: "msk_immuno",
+    resp: "resp_eent",
+    eent: "resp_eent",
+    heme: "heme_onc",
+    onc: "heme_onc"
+  };
+  const mappedSys = LEGACY_SYS[sys] || sys;
+  if (mappedSys && SYS_MAP[mappedSys]) {
+    appState.systemId = mappedSys;
+  }
+  if (cls) {
+    // Verify class exists (or infer system if not specified)
+    for (const s of DATA.systems) {
+      const found = (s.classes || []).find(c => c.id.toLowerCase() === cls);
+      if (found) {
+        appState.systemId = s.id;
+        appState.wheelClassId = found.id;
+        break;
+      }
+    }
+  }
+  if (!appState.wheelClassId && topic) {
+    appState.topic = topic;
+  }
+}
+
+function renderSystemTabs() {
+  const wrap = document.getElementById("system-tabs");
+  wrap.innerHTML = "";
+
+  const allBtn = document.createElement("button");
+  allBtn.className = "sys-tab" + (appState.systemId === "all" ? " active" : "");
+  if (appState.systemId === "all") allBtn.style.background = "#1f3a5f";
+  allBtn.innerHTML = `All Systems <span class="cnt-pill">${DATA.meta.totalQuestions}</span>`;
+  allBtn.onclick = () => selectSystem("all");
+  wrap.appendChild(allBtn);
+
+  DATA.systems.forEach(s => {
+    const btn = document.createElement("button");
+    const isActive = appState.systemId === s.id;
+    btn.className = "sys-tab" + (isActive ? " active" : "") + (s.count === 0 ? " empty-sys" : "");
+    if (isActive) btn.style.background = s.color;
+    btn.title = s.count === 0 ? `${s.name} — Coming soon` : `${s.name} (${s.count} questions)`;
+    btn.innerHTML = `${esc(s.short)} <span class="cnt-pill">${s.count}</span>`;
+    btn.onclick = () => selectSystem(s.id);
+    wrap.appendChild(btn);
+  });
+}
+
+function renderTopicBar() {
+  // Keep interface clean and uncluttered: hide extra sub-topic pill row
+  const bar = document.getElementById("topic-bar");
+  if (bar) {
+    bar.style.display = "none";
+    bar.innerHTML = "";
+  }
+  return;
+  if (appState.systemId === "all") {
+    bar.style.display = "none";
+    bar.innerHTML = "";
+    return;
+  }
+  const sys = SYS_MAP[appState.systemId];
+  if (!sys || (!sys.topics.length && !appState.wheelClassId)) {
+    bar.style.display = "none";
+    bar.innerHTML = "";
+    return;
+  }
+
+  bar.style.display = "flex";
+  bar.innerHTML = "";
+
+  const allTop = document.createElement("button");
+  const isAllTop = appState.topic === "all" && !appState.wheelClassId;
+  allTop.className = "topic-pill" + (isAllTop ? " active" : "");
+  allTop.innerHTML = `All ${esc(sys.short)} <span class="cnt-pill">${sys.count}</span>`;
+  allTop.onclick = () => {
+    appState.topic = "all";
+    appState.wheelClassId = "";
+    renderTopicBar();
+    rebuildSession();
+  };
+  bar.appendChild(allTop);
+
+  // If currently filtered by a wheel class, show a clear active pill for it
+  if (appState.wheelClassId) {
+    const clsName = CLASS_NAME_MAP[appState.wheelClassId] || appState.wheelClassId;
+    const clsCount = DATA.questions.filter(q => q.systemId === sys.id && q.wheelClassId === appState.wheelClassId).length;
+    const clsPill = document.createElement("button");
+    clsPill.className = "topic-pill active";
+    clsPill.style.background = "#6e1e2b";
+    clsPill.style.borderColor = "#6e1e2b";
+    clsPill.innerHTML = `🎡 Drug Class: ${esc(clsName)} <span class="cnt-pill">${clsCount}</span> ✕`;
+    clsPill.title = "Click to clear Drug Class filter and view all topics in this system";
+    clsPill.onclick = () => {
+      appState.wheelClassId = "";
+      renderTopicBar();
+      rebuildSession();
+    };
+    bar.appendChild(clsPill);
+  }
+
+  sys.topics.forEach(t => {
+    const pill = document.createElement("button");
+    const active = !appState.wheelClassId && appState.topic === t.name;
+    pill.className = "topic-pill" + (active ? " active" : "");
+    pill.innerHTML = `${esc(t.name)} <span class="cnt-pill">${t.count}</span>`;
+    pill.onclick = () => {
+      appState.wheelClassId = "";
+      appState.topic = t.name;
+      renderTopicBar();
+      rebuildSession();
+    };
+    bar.appendChild(pill);
+  });
+}
+
+function selectSystem(sysId) {
+  appState.systemId = sysId;
+  appState.topic = "all";
+  appState.wheelClassId = "";
+  renderSystemTabs();
+  renderTopicBar();
+  rebuildSession();
+}
+
+function setMode(m) {
+  appState.mode = m;
+  document.getElementById("mode-study").classList.toggle("active", m === "study");
+  document.getElementById("mode-exam").classList.toggle("active", m === "exam");
+  document.getElementById("mode-pill").textContent = m === "study" ? "Study Mode" : "Exam Mode";
+  renderQuestion();
+}
+
+let searchTimer = null;
+function onSearchInput() {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => {
+    appState.search = document.getElementById("search-box").value.trim().toLowerCase();
+    rebuildSession();
+  }, 180);
+}
+
+function clearFilters() {
+  appState.systemId = "all";
+  appState.topic = "all";
+  appState.wheelClassId = "";
+  appState.search = "";
+  document.getElementById("search-box").value = "";
+  document.getElementById("filter-subset").value = "all";
+  renderSystemTabs();
+  renderTopicBar();
+  rebuildSession();
+}
+
+function getFilteredQuestions() {
+  const subset = document.getElementById("filter-subset").value;
+  const qSearch = appState.search;
+  const missedSet = new Set(appState.history.missed || []);
+
+  return DATA.questions.filter(q => {
+    if (appState.systemId !== "all" && q.systemId !== appState.systemId) return false;
+    if (appState.wheelClassId && q.wheelClassId !== appState.wheelClassId) return false;
+    if (!appState.wheelClassId && appState.topic !== "all" && q.topic !== appState.topic) return false;
+    if (subset === "rationale" && !q.rationale) return false;
+    if (subset === "sata" && q.type !== "sata") return false;
+    if (subset === "missed" && !missedSet.has(q.id)) return false;
+    if (qSearch) {
+      const hay = (q.stem + " " + q.options.join(" ") + " " + q.rationale + " " + q.topic).toLowerCase();
+      if (!hay.includes(qSearch)) return false;
+    }
+    return true;
+  });
+}
+
+function renderContextBanner(totalMatching) {
+  const banner = document.getElementById("context-banner");
+  if (appState.systemId === "all" && !appState.search && document.getElementById("filter-subset").value === "all") {
+    banner.style.display = "none";
+    return;
+  }
+  const sys = SYS_MAP[appState.systemId];
+  let scopeText = "All Systems";
+  if (sys) {
+    scopeText = sys.name;
+    if (appState.wheelClassId) {
+      scopeText += ` › ${CLASS_NAME_MAP[appState.wheelClassId] || appState.wheelClassId}`;
+    } else if (appState.topic !== "all") {
+      scopeText += ` › ${appState.topic}`;
+    }
+  }
+  banner.style.display = "flex";
+  banner.innerHTML =
+    `<div><strong>Active Filter:</strong> ${esc(scopeText)} • <strong>${totalMatching}</strong> matching question${totalMatching === 1 ? "" : "s"}</div>` +
+    `<div style="display:flex;gap:8px;flex-wrap:wrap;">` +
+    (appState.wheelClassId && sys ? `<button class="btn" style="padding:4px 10px;font-size:12px;" onclick="appState.wheelClassId='';renderTopicBar();rebuildSession();">Practice All ${esc(sys.short)} (${sys.count})</button>` : "") +
+    `<button class="btn" style="padding:4px 10px;font-size:12px;" onclick="clearFilters()">Reset Filters</button>` +
+    `</div>`;
+}
+
+function rebuildSession(forceReshuffle = false) {
+  syncUrl();
+  let pool = getFilteredQuestions();
+  renderContextBanner(pool.length);
+
+  document.getElementById("loading-msg").style.display = "none";
+  document.getElementById("summary-view").style.display = "none";
+
+  if (!pool.length) {
+    document.getElementById("active-quiz").style.display = "none";
+    const emptyEl = document.getElementById("empty-state");
+    emptyEl.style.display = "block";
+    const sys = SYS_MAP[appState.systemId];
+    if (sys && sys.count === 0) {
+      document.getElementById("empty-title").textContent = `${sys.name} — Practice Questions Coming Soon`;
+      document.getElementById("empty-desc").textContent = `This system currently has 0 questions uploaded in the question bank. Explore ${sys.name} medications and clinical cases on the Interactive Drug Wheel, or practice another system above.`;
+    } else if (appState.wheelClassId && sys && sys.count > 0) {
+      const clsName = CLASS_NAME_MAP[appState.wheelClassId] || appState.wheelClassId;
+      document.getElementById("empty-title").textContent = `No specific questions tagged for "${clsName}" yet`;
+      document.getElementById("empty-desc").textContent = `Good news — ${sys.name} has ${sys.count} practice questions available! Click "Practice All ${sys.short}" above to start right away.`;
+    } else {
+      document.getElementById("empty-title").textContent = "No questions match your current filter";
+      document.getElementById("empty-desc").textContent = "Try switching back to All Questions or clearing your search box.";
+    }
+    return;
+  }
+
+  document.getElementById("empty-state").style.display = "none";
+  document.getElementById("active-quiz").style.display = "block";
+
+  if (document.getElementById("shuffle-chk").checked || forceReshuffle) {
+    pool = shuffleArr(pool);
+  }
+  const sz = document.getElementById("block-size").value;
+  if (sz !== "all") {
+    pool = pool.slice(0, parseInt(sz, 10));
+  }
+
+  appState.block = pool;
+  appState.idx = 0;
+  appState.responses = {};
+  appState.streak = 0;
+  renderQuestion();
+}
+
+function getScoreCounts() {
+  let answered = 0, correct = 0;
+  for (const q of appState.block) {
+    const r = appState.responses[q.id];
+    if (r && r.submitted) {
+      answered++;
+      if (r.isCorrect) correct++;
+    }
+  }
+  return { answered, correct };
+}
+
+function renderQuestion() {
+  if (!appState.block.length) return;
+  const q = appState.block[appState.idx];
+  const sys = SYS_MAP[q.systemId] || { name: q.systemId, color: "#1f3a5f" };
+  const resp = appState.responses[q.id] || { selected: [], submitted: false, isCorrect: false };
+
+  const total = appState.block.length;
+  const { answered, correct } = getScoreCounts();
+  document.getElementById("q-counter").textContent = `Question ${appState.idx + 1} of ${total}`;
+  document.getElementById("progress-fill").style.width = `${Math.round(((appState.idx + 1) / total) * 100)}%`;
+  document.getElementById("score-txt").textContent = appState.mode === "exam" && answered < total
+    ? `${answered} answered`
+    : `${correct} / ${answered}` + (answered ? ` (${Math.round(correct / answered * 100)}%)` : "");
+  document.getElementById("streak-txt").textContent = appState.streak;
+
+  // Badges
+  const metaEl = document.getElementById("q-meta");
+  metaEl.innerHTML =
+    `<span class="badge badge-sys" style="background:${sys.color}">${esc(sys.name)}</span>` +
+    `<span class="badge badge-topic">${esc(q.topic)}</span>` +
+    (q.type === "sata"
+      ? `<span class="badge badge-sata">☑ Select All That Apply (${q.correct.length} correct)</span>`
+      : `<span class="badge badge-mcq">◉ Single Best Answer</span>`) +
+    (q.reviewFlag ? `<span class="badge badge-flag" title="${esc(q.reviewFlag)}">⚑ Faculty Review Flag</span>` : "");
+
+  document.getElementById("q-stem").textContent = q.stem;
+
+  // Options
+  const optsEl = document.getElementById("options-list");
+  optsEl.innerHTML = "";
+  const showGraded = resp.submitted && appState.mode === "study";
+
+  q.options.forEach((optText, i) => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    const isSel = resp.selected.includes(i);
+    const isCorr = q.correct.includes(i);
+
+    let tagHtml = "";
+    if (showGraded) {
+      btn.disabled = true;
+      if (isSel && isCorr) {
+        btn.classList.add("correct");
+        tagHtml = `<span class="opt-tag">✓ Correct</span>`;
+      } else if (isSel && !isCorr) {
+        btn.classList.add("wrong");
+        tagHtml = `<span class="opt-tag">✕ Your pick</span>`;
+      } else if (!isSel && isCorr) {
+        btn.classList.add(q.type === "sata" ? "missed-correct" : "correct");
+        tagHtml = `<span class="opt-tag">${q.type === "sata" ? "★ Missed correct" : "✓ Correct answer"}</span>`;
+      }
+    } else if (isSel) {
+      btn.classList.add("selected");
+    }
+
+    const letter = String.fromCharCode(65 + i);
+    btn.innerHTML = `<span class="opt-key">${letter}</span><span>${esc(optText)}</span>${tagHtml}`;
+    btn.onclick = () => onOptionClick(i);
+    optsEl.appendChild(btn);
+  });
+
+  // Feedback box
+  const fbBox = document.getElementById("feedback-box");
+  const fbTitle = document.getElementById("fb-title");
+  const fbRat = document.getElementById("fb-rationale");
+  if (showGraded) {
+    fbBox.className = "feedback-box show " + (resp.isCorrect ? "ok" : "bad");
+    const ansLetters = q.correct.map(ci => `${String.fromCharCode(65 + ci)}) ${q.options[ci]}`).join("  •  ");
+    fbTitle.textContent = resp.isCorrect ? "✓ Correct!" : `✕ Incorrect — Correct Answer: ${ansLetters}`;
+    let ratText = q.rationale || `Correct Answer: ${ansLetters}`;
+    if (q.reviewFlag) {
+      ratText += `\n\n⚑ Editorial QA Note: ${q.reviewFlag}`;
+    }
+    fbRat.textContent = ratText;
+  } else if (resp.submitted && appState.mode === "exam") {
+    fbBox.className = "feedback-box show info";
+    fbTitle.textContent = "Answer Recorded (Exam Mode)";
+    fbRat.textContent = "Your selection is saved. Full score and rationales will appear when you click Finish & Review Block.";
+  } else {
+    fbBox.className = "feedback-box";
+  }
+
+  // Buttons
+  document.getElementById("prev-btn").disabled = appState.idx === 0;
+  const needSubmitBtn = !resp.submitted && (q.type === "sata" || appState.mode === "exam");
+  const subBtn = document.getElementById("submit-sata-btn");
+  subBtn.style.display = needSubmitBtn ? "inline-flex" : "none";
+  subBtn.textContent = appState.mode === "exam" ? "Save Answer" : "Check Answer";
+  subBtn.disabled = resp.selected.length === 0;
+
+  const revBtn = document.getElementById("reveal-btn");
+  revBtn.style.display = (!resp.submitted && appState.mode === "study") ? "inline-flex" : "none";
+
+  const isLast = appState.idx === total - 1;
+  document.getElementById("next-btn").style.display = isLast ? "none" : "inline-flex";
+  const finBtn = document.getElementById("finish-btn");
+  finBtn.style.display = (isLast || answered === total) ? "inline-flex" : "none";
+
+  // YouTube search link for this topic
+  const ytQ = encodeURIComponent(q.topic);
+  document.getElementById("yt-topic-btn").href = `https://www.youtube.com/@AcdemicEducation/search?query=${ytQ}`;
+}
+
+function onOptionClick(optIdx) {
+  const q = appState.block[appState.idx];
+  const cur = appState.responses[q.id] || { selected: [], submitted: false, isCorrect: false };
+  if (cur.submitted && appState.mode === "study") return;
+
+  if (q.type === "sata") {
+    const pos = cur.selected.indexOf(optIdx);
+    if (pos >= 0) cur.selected.splice(pos, 1);
+    else cur.selected.push(optIdx);
+    cur.selected.sort((a, b) => a - b);
+    cur.submitted = false;
+    appState.responses[q.id] = cur;
+    renderQuestion();
+  } else {
+    cur.selected = [optIdx];
+    appState.responses[q.id] = cur;
+    if (appState.mode === "study") {
+      submitCurrentAnswer();
+    } else {
+      cur.submitted = true;
+      cur.isCorrect = evaluateCorrect(q, cur.selected);
+      renderQuestion();
+    }
+  }
+}
+
+function evaluateCorrect(q, selected) {
+  if (selected.length !== q.correct.length) return false;
+  const s1 = selected.slice().sort((a, b) => a - b);
+  const s2 = q.correct.slice().sort((a, b) => a - b);
+  return s1.every((v, i) => v === s2[i]);
+}
+
+function submitCurrentAnswer() {
+  const q = appState.block[appState.idx];
+  const cur = appState.responses[q.id] || { selected: [], submitted: false, isCorrect: false };
+  if (!cur.selected.length) return;
+  cur.submitted = true;
+  cur.isCorrect = evaluateCorrect(q, cur.selected);
+  appState.responses[q.id] = cur;
+
+  // Track persistent missed/mastered
+  const missed = new Set(appState.history.missed || []);
+  const mastered = new Set(appState.history.mastered || []);
+  if (cur.isCorrect) {
+    appState.streak++;
+    missed.delete(q.id);
+    mastered.add(q.id);
+  } else {
+    appState.streak = 0;
+    missed.add(q.id);
+    mastered.delete(q.id);
+  }
+  appState.history = { missed: [...missed], mastered: [...mastered] };
+  saveProgress();
+  renderQuestion();
+}
+
+function revealAnswer() {
+  const q = appState.block[appState.idx];
+  const cur = appState.responses[q.id] || { selected: [], submitted: false, isCorrect: false };
+  cur.submitted = true;
+  cur.isCorrect = false;
+  appState.responses[q.id] = cur;
+  appState.streak = 0;
+  renderQuestion();
+}
+
+function goPrev() {
+  if (appState.idx > 0) {
+    appState.idx--;
+    renderQuestion();
+  }
+}
+
+function goNext() {
+  if (appState.idx < appState.block.length - 1) {
+    appState.idx++;
+    renderQuestion();
+  }
+}
+
+function finishBlock() {
+  // Grade any selected-but-unsubmitted exam answers
+  appState.block.forEach(q => {
+    const r = appState.responses[q.id];
+    if (r && r.selected.length && !r.submitted) {
+      r.submitted = true;
+      r.isCorrect = evaluateCorrect(q, r.selected);
+    }
+  });
+
+  const total = appState.block.length;
+  let correct = 0, answered = 0, missedIds = [];
+  appState.block.forEach(q => {
+    const r = appState.responses[q.id];
+    if (r && r.submitted) {
+      answered++;
+      if (r.isCorrect) correct++;
+      else missedIds.push(q.id);
+    } else {
+      missedIds.push(q.id);
+    }
+  });
+  const pct = total ? Math.round((correct / total) * 100) : 0;
+
+  document.getElementById("active-quiz").style.display = "none";
+  document.getElementById("summary-view").style.display = "block";
+  document.getElementById("summary-subtitle").textContent =
+    `Completed ${answered} of ${total} questions in ${appState.mode === "study" ? "Study" : "Exam"} Mode.`;
+
+  document.getElementById("summary-grid").innerHTML = `
+    <div class="summary-card"><div class="summary-val">${pct}%</div><div class="summary-lbl">Score</div></div>
+    <div class="summary-card"><div class="summary-val" style="color:#16a34a">${correct}</div><div class="summary-lbl">Correct</div></div>
+    <div class="summary-card"><div class="summary-val" style="color:#dc2626">${total - correct}</div><div class="summary-lbl">Missed / Unanswered</div></div>
+    <div class="summary-card"><div class="summary-val">${(appState.history.mastered || []).length}</div><div class="summary-lbl">Total Mastered</div></div>
+  `;
+
+  // Automatic Unit Certificate eligibility check (>=80% on >=10 questions of a specific unit)
+  const cb = document.getElementById("cert-banner");
+  if (cb && window.CLINPHARM_CERTS && appState.systemId && appState.systemId !== "all") {
+    const res = window.CLINPHARM_CERTS.recordUnitAttempt(appState.systemId, correct, total, appState.mode);
+    if (res && res.eligible) {
+      cb.style.display = "flex";
+      cb.style.flexWrap = "wrap";
+      cb.style.alignItems = "center";
+      cb.style.justifyContent = "space-between";
+      cb.style.gap = "10px";
+      cb.innerHTML =
+        `<div><div style="font-size:15px;font-weight:900;color:#0f2942;">🎓 Unit Mastery Achieved — ${esc(res.unit.name)} (${res.pct}%)</div>` +
+        `<div style="font-size:12.8px;color:var(--ui-muted);margin-top:2px;">You passed the ≥80% mastery standard! Claim your signed Unit Certificate ($10) — earn all 10 units to receive the Comprehensive Certificate FREE.</div></div>` +
+        `<div style="display:flex;gap:8px;flex-wrap:wrap;">` +
+        `<button class="btn btn-primary" style="background:#b45309;border-color:#b45309;" onclick="window.CLINPHARM_CERTS.issueUnit('${esc(res.unit.id)}')">🎓 ${res.alreadyIssued ? "Download Certificate PDF" : "Claim Unit Certificate ($10)"}</button>` +
+        `<button class="btn" onclick="window.CLINPHARM_CERTS.openModal()">View All 10 Units</button>` +
+        `</div>`;
+    } else if (res && res.unit) {
+      cb.style.display = "flex";
+      cb.style.flexWrap = "wrap";
+      cb.style.alignItems = "center";
+      cb.style.justifyContent = "space-between";
+      cb.style.gap = "10px";
+      cb.innerHTML =
+        `<div><div style="font-size:13.5px;font-weight:800;">🎓 Certificate Progress — ${esc(res.unit.name)}</div>` +
+        `<div style="font-size:12.5px;color:var(--ui-muted);">Score ≥80% on a block of at least 10 questions in this unit to qualify for your signed Unit Certificate ($10).</div></div>` +
+        `<button class="btn" onclick="window.CLINPHARM_CERTS.openModal()">View Certificates</button>`;
+    } else {
+      cb.style.display = "none";
+    }
+  } else if (cb) {
+    cb.style.display = "none";
+  }
+
+  const retryBtn = document.getElementById("retry-missed-btn");
+  retryBtn.style.display = missedIds.length ? "inline-flex" : "none";
+  retryBtn.dataset.ids = missedIds.join(",");
+
+  const revList = document.getElementById("review-list");
+  revList.innerHTML = appState.block.map((q, idx) => {
+    const r = appState.responses[q.id];
+    const ok = r && r.submitted && r.isCorrect;
+    const yourStr = r && r.selected.length
+      ? r.selected.map(i => `${String.fromCharCode(65 + i)}) ${q.options[i]}`).join(" | ")
+      : "Not answered";
+    const corrStr = q.correct.map(i => `${String.fromCharCode(65 + i)}) ${q.options[i]}`).join(" | ");
+    return `
+      <div class="review-item ${ok ? "correct-item" : "wrong-item"}">
+        <div style="font-size:12px;font-weight:800;color:${ok ? "#16a34a" : "#dc2626"};margin-bottom:4px;">
+          ${ok ? "✓" : "✕"} Q${idx + 1} • ${esc(q.topic)}
+        </div>
+        <div style="font-size:14px;font-weight:600;margin-bottom:6px;white-space:pre-line;">${esc(q.stem)}</div>
+        <div style="font-size:13px;"><strong>Your Answer:</strong> ${esc(yourStr)}</div>
+        <div style="font-size:13px;color:var(--ui-green-text);"><strong>Correct Answer:</strong> ${esc(corrStr)}</div>
+        ${q.rationale ? `<div style="margin-top:6px;font-size:12.8px;color:var(--ui-muted);white-space:pre-line;">${esc(q.rationale)}</div>` : ""}
+      </div>
+    `;
+  }).join("");
+}
+
+function practiceMissedFromBlock() {
+  const ids = (document.getElementById("retry-missed-btn").dataset.ids || "").split(",").filter(Boolean);
+  const idSet = new Set(ids);
+  const missedQs = DATA.questions.filter(q => idSet.has(q.id));
+  if (!missedQs.length) return;
+  appState.block = missedQs;
+  appState.idx = 0;
+  appState.responses = {};
+  appState.streak = 0;
+  document.getElementById("summary-view").style.display = "none";
+  document.getElementById("active-quiz").style.display = "block";
+  renderQuestion();
+}
+
+document.addEventListener("keydown", e => {
+  if (document.activeElement && ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+  if (document.getElementById("active-quiz").style.display === "none") return;
+  const q = appState.block[appState.idx];
+  if (!q) return;
+
+  if (e.key >= "1" && e.key <= "9") {
+    const idx = parseInt(e.key, 10) - 1;
+    if (idx < q.options.length) onOptionClick(idx);
+  } else if (e.key === "ArrowRight") {
+    goNext();
+  } else if (e.key === "ArrowLeft") {
+    goPrev();
+  } else if (e.key === "Enter") {
+    const r = appState.responses[q.id];
+    if (r && r.submitted) {
+      if (appState.idx < appState.block.length - 1) goNext();
+      else finishBlock();
+    } else if (r && r.selected.length) {
+      submitCurrentAnswer();
+    }
+  }
+});
+
+async function init() {
+  initTheme();
+  try {
+    if (window.CLINPHARM_QUESTIONS) {
+      DATA = window.CLINPHARM_QUESTIONS;
+    } else {
+      const res = await fetch("questions.json");
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      DATA = await res.json();
+    }
+    DATA.systems.forEach(s => {
+      SYS_MAP[s.id] = s;
+      (s.classes || []).forEach(c => { CLASS_NAME_MAP[c.id] = c.name; });
+    });
+
+    document.getElementById("hero-sub").textContent =
+      `Universal Graduate Healthcare Board Review (Medicine • Pharmacy • PA • Nursing) • ${DATA.meta.totalQuestions} Clean Questions (${DATA.meta.mcqCount} MCQ + ${DATA.meta.sataCount} SATA) • ${DATA.meta.withRationale} Detailed Clinical Rationales`;
+    document.getElementById("bank-summary").textContent =
+      `${DATA.meta.totalQuestions} total usable questions across ${DATA.systems.filter(s => s.count > 0).length} active systems/modules`;
+    const hqb = document.getElementById("hero-quiz-btn");
+    if (hqb) hqb.textContent = `📝 Practice Quiz (${DATA.meta.totalQuestions})`;
+
+    readInitialParams();
+    renderSystemTabs();
+    renderTopicBar();
+    rebuildSession();
+  } catch (err) {
+    document.getElementById("loading-msg").innerHTML =
+      `Could not load <code>questions.json</code> (${esc(err.message)}).<br>` +
+      `<span style="font-size:13px;font-weight:500;">Make sure <code>quiz.html</code> and <code>questions.json</code> are in the same folder on GitHub Pages or served via a local web server.</span>`;
+  }
+}
+
+init();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase_client.js"></script>
+<script src="auth_ui.js"></script>
+<script src="certificates.js"></script>
+</body>
+</html>
