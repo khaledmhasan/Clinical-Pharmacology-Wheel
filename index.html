@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Clinical Pharmacology — Interactive Drug Wheel | Dr. Khaled M. Hasan</title>
+<title>Clinical Pharmacology — Interactive Drug Wheel | Dr. Khaled Muhsen Hasan</title>
 <style>
   body {
     --ui-bg: #f4f6f9;
@@ -331,26 +331,144 @@
   .drug-chip.active.mastered::after { color: #bbf7d0; }
 
   .footer-note { margin-top: 14px; text-align: center; font-size: 12px; color: var(--ui-muted); }
+
+  .hero { flex-direction: column !important; align-items: stretch !important; gap: 11px !important; padding: 18px 22px !important; }
+  .hero h1 { font-size: 26px !important; font-weight: 900 !important; letter-spacing: -0.02em !important; line-height: 1.2 !important; text-shadow: 0 2px 6px rgba(0,0,0,0.22); }
+  .hero-kicker span { letter-spacing: 0.12em; color: #fde68a; font-weight: 800; }
+  .hero-top-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+  }
+  .hero-left { flex: 1 1 380px !important; }
+  .author-byline {
+    margin: 2px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 10px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.28);
+    border-left: 4px solid #fbbf24;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    border-right: 1px solid rgba(255, 255, 255, 0.18);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  .author-byline .author-name {
+    font-size: 21px;
+    font-weight: 900;
+    color: #fde047;
+    letter-spacing: 0.015em;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  }
+  .author-byline .author-role {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+  .free-access-banner {
+    display: block;
+    width: 100%;
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgba(16, 185, 129, 0.28) 0%, rgba(13, 148, 136, 0.24) 100%);
+    border: 1px solid rgba(110, 231, 183, 0.62);
+    color: #ecfdf5;
+    font-size: 13.8px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 1.45;
+  }
+  .btn-nav-active {
+    background: #ffffff;
+    color: #6e1e2b;
+    border-color: #ffffff;
+    font-weight: 800;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+  }
+  .btn-nav-active:hover { background: #fdf2f4; }
+  .btn-quiz-hero {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
+    font-weight: 800;
+  }
+  .btn-quiz-hero:hover { background: #ffffff; color: #6e1e2b; }
+  .practice-strip {
+    margin-top: 8px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: var(--ui-surface);
+    border: 1px solid var(--ui-border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  }
+  .practice-strip-label {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ui-muted);
+  }
+  .practice-strip-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    align-items: center;
+  }
+  .practice-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #ffffff;
+    background: var(--ui-navy);
+    border: 1px solid transparent;
+    transition: transform 0.14s, filter 0.14s;
+  }
+  .practice-btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+  .practice-btn.class-btn { background: var(--ui-maroon); }
+  .practice-btn.subtle-btn {
+    background: var(--ui-surface-alt);
+    color: var(--ui-text);
+    border-color: var(--ui-border);
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="hero">
+    <div class="hero-top-row">
     <div class="hero-left">
       <div class="hero-kicker">
         <span>GLOBAL CLINICAL PHARMACOLOGY EDUCATION</span>
-        <span class="faculty-badge" style="cursor:default">
-          Dr. Khaled M. Hasan — Professor of Clinical Pharmacology, Clinical Drug Therapy &amp; Clinical Research
-        </span>
       </div>
       <h1>Clinical Pharmacology — Interactive Drug Wheel</h1>
       <p class="hero-sub">Comprehensive Multi-Layer Study &amp; Quiz Wheel • 12 Organ Systems • 456 Medications • 5 Combination Sub-Wheels • 120 Clinical Case Studies (MCQ + Rationale) • 29 New 2024–2026 FDA Approvals</p>
     </div>
     <div class="hero-actions">
-      <a class="btn btn-yt" href="https://www.youtube.com/@AcdemicEducation" target="_blank" rel="noopener noreferrer" title="Watch Dr. Khaled M. Hasan's Clinical Pharmacology Video Lectures on YouTube">▶ Dr. Hasan's YouTube</a>
+      <a class="btn btn-nav-active" id="hero-wheel-btn" href="index.html" title="Clinical Pharmacology Interactive Drug Wheel (Current Page)">🎡 Drug Wheel</a>
+      <a class="btn btn-quiz-hero" id="hero-quiz-btn" href="quiz.html" title="Open the Full Clinical Pharmacology Practice Question Bank (1094 Questions)">📝 Practice Quiz (1094)</a>
+      <a class="btn btn-yt" href="https://www.youtube.com/@AcdemicEducation" target="_blank" rel="noopener noreferrer" title="Watch Dr. Khaled Muhsen Hasan's Clinical Pharmacology Video Lectures on YouTube">▶ Dr. Hasan's YouTube</a>
       <button class="btn btn-ghost" id="sound-btn" onclick="toggleSound()">🔊 Sound On</button>
       <button class="btn btn-ghost" id="theme-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
     </div>
+    </div>
+    <div class="author-byline">
+      <span class="author-name">Dr. Khaled Muhsen Hasan</span>
+      <span class="author-role">— Professor of Clinical Pharmacology, Clinical Drug Therapy &amp; Clinical Research</span>
+    </div>
+    <div class="free-access-banner">✓ 100% Free Courses, Drug Wheel &amp; Practice Questions Worldwide • Optional Signed Unit Certificates ($10 / Unit) — Earn All 10 &amp; Receive the Comprehensive Certificate FREE</div>
   </header>
 
   <div class="controls">
@@ -363,6 +481,7 @@
   </div>
 
   <div class="class-bar" id="class-bar"></div>
+  <div class="practice-strip" id="practice-strip"></div>
 
   <div class="stage">
     <section class="panel wheel-box">
@@ -459,7 +578,7 @@
   </div>
 
   <div class="footer-note">
-    © 2026 Dr. Khaled M. Hasan. All Rights Reserved. Free for personal &amp; classroom educational use; modification or commercial redistribution prohibited. • <a href="https://www.youtube.com/@AcdemicEducation" target="_blank" rel="noopener noreferrer" style="color:inherit;font-weight:700;text-decoration:underline;">YouTube Lectures (@AcdemicEducation)</a> • Aligned with Lippincott's &amp; Katzung Pharmacology, DiPiro Pharmacotherapy, StatPearls &amp; 2024–2026 FDA approvals. Always verify full prescribing information before clinical use.
+    © 2026 Dr. Khaled Muhsen Hasan. All Rights Reserved. Free for personal &amp; classroom educational use; modification or commercial redistribution prohibited. • <a href="https://www.youtube.com/@AcdemicEducation" target="_blank" rel="noopener noreferrer" style="color:inherit;font-weight:700;text-decoration:underline;">YouTube Lectures (@AcdemicEducation)</a> • Aligned with Lippincott's &amp; Katzung Pharmacology, DiPiro Pharmacotherapy, StatPearls &amp; 2024–2026 FDA approvals. Always verify full prescribing information before clinical use.
   </div>
 </div>
 
@@ -1195,8 +1314,111 @@ document.addEventListener("click", (e) => {
   }
 });
 
+
+// === Practice Question Bank Integration (reads live counts from questions.json) ===
+const QUIZ_META = {
+  total: 1094,
+  sysCounts: {"ans_foundations": 137, "ans": 137, "msk_immuno": 95, "msk": 95, "immuno": 95, "derm": 62, "cardio": 154, "resp_eent": 100, "resp": 100, "eent": 100, "gi": 47, "heme_onc": 80, "heme": 80, "onc": 80, "endo": 152, "cns": 147, "antimicrobials": 120},
+  sysQuizMap: {"ans_foundations": "ans_foundations", "ans": "ans_foundations", "msk_immuno": "msk_immuno", "msk": "msk_immuno", "immuno": "msk_immuno", "derm": "derm", "cardio": "cardio", "resp_eent": "resp_eent", "resp": "resp_eent", "eent": "resp_eent", "gi": "gi", "heme_onc": "heme_onc", "heme": "heme_onc", "onc": "heme_onc", "endo": "endo", "cns": "cns", "antimicrobials": "antimicrobials"},
+  sysLabelMap: {"ans_foundations": "PK/PD & ANS", "ans": "PK/PD & ANS", "msk_immuno": "Rheum & Immuno", "msk": "Rheum & Immuno", "immuno": "Rheum & Immuno", "derm": "Dermatology", "cardio": "Cardiology", "resp_eent": "Resp & EENT", "resp": "Resp & EENT", "eent": "Resp & EENT", "gi": "GI & Hepatic", "heme_onc": "Heme & Onc", "heme": "Heme & Onc", "onc": "Heme & Onc", "endo": "Endocrine", "cns": "CNS & Psych", "antimicrobials": "Antimicrobials"},
+  clsCounts: {"pkpd_pgx": 47, "chol_ag": 24, "antichol": 23, "adr_ag": 19, "adr_ant": 24, "nsaids": 14, "glucocort": 11, "ra_dmards": 21, "osteoporosis": 26, "gout": 3, "calcineurin_mtor": 9, "antiprolif": 1, "immuno_mabs": 10, "acne_rosacea": 28, "eczema_psoriasis": 34, "bb": 10, "acei": 4, "arb": 1, "ccb": 3, "other_htn": 28, "diuretics": 16, "hf_angina": 33, "arrhythmia": 32, "lipids": 27, "sab": 6, "lab": 13, "steroids_resp": 14, "novel_resp": 40, "glaucoma": 14, "ocular_inf_all": 1, "ent_agents": 12, "acid": 35, "antiemetic": 2, "lax_ibs": 10, "anemia": 23, "anticoag": 5, "antiplt": 3, "alkyl_plat": 12, "antimetab": 9, "anthra_mitotic": 9, "targeted_horm": 19, "insulins": 17, "dm_noninsulin": 28, "thyroid_para": 25, "pituitary_adrenal": 27, "repro_female": 34, "repro_male": 21, "epilepsy": 23, "anesthetics": 25, "opioids_spasm": 16, "neuro_degen": 59, "antidepressants": 12, "sed_anx": 2, "psych_mood": 10, "abx_principles": 14, "abx_cellwall": 16, "abx_protein": 14, "abx_nucleic": 13, "abx_stewardship": 5, "antifungals_lecture": 25, "antivirals_lecture": 25, "antimicrobials_core": 8}
+};
+
+function renderPracticeStrip() {
+  const strip = document.getElementById("practice-strip");
+  if (!strip) return;
+  const u = currentUnit();
+  const c = currentClass();
+  const quizSysId = QUIZ_META.sysQuizMap[u.id] || u.id;
+  const quizSysLabel = QUIZ_META.sysLabelMap[u.id] || u.short;
+  const sysCnt = QUIZ_META.sysCounts[u.id] || 0;
+  const clsCnt = (!c.isCase && !c.isCombo) ? (QUIZ_META.clsCounts[c.id] || 0) : 0;
+
+  let btns = "";
+  if (clsCnt > 0) {
+    btns += `<a class="practice-btn class-btn" href="quiz.html?system=${encodeURIComponent(quizSysId)}&class=${encodeURIComponent(c.id)}">🎯 Practice ${escapeXml(c.name)} (${clsCnt}) →</a>`;
+  }
+  if (sysCnt > 0) {
+    btns += `<a class="practice-btn" style="background:${u.color}" href="quiz.html?system=${encodeURIComponent(quizSysId)}">📝 Practice All ${escapeXml(quizSysLabel)} (${sysCnt}) →</a>`;
+  } else {
+    btns += `<a class="practice-btn subtle-btn" href="quiz.html">📝 Practice Full Quiz Bank (${QUIZ_META.total}) →</a>`;
+  }
+  if (sysCnt > 0) {
+    btns += `<a class="practice-btn subtle-btn" href="quiz.html">All 10 Units (${QUIZ_META.total})</a>`;
+  }
+
+  const labelText = sysCnt > 0
+    ? `Board-Style Practice Questions for ${quizSysLabel}:`
+    : `${u.name} practice bank coming soon — explore other systems in the Quiz Bank:`;
+
+  strip.innerHTML =
+    `<span class="practice-strip-label">${escapeXml(labelText)}</span>` +
+    `<div class="practice-strip-actions">${btns}</div>`;
+}
+
+// Wrap renderAll so the Practice Questions bar always stays in sync with the active tab/class
+const _origRenderAll = renderAll;
+renderAll = function() {
+  _origRenderAll();
+  renderPracticeStrip();
+};
+
+// Refresh counts dynamically from questions.json when hosted on GitHub Pages
+fetch("questions.json")
+  .then(r => r.ok ? r.json() : null)
+  .then(d => {
+    if (!d || !d.systems) return;
+    QUIZ_META.total = d.meta && d.meta.totalQuestions ? d.meta.totalQuestions : QUIZ_META.total;
+    const sc = {}, sqm = {}, slm = {}, cc = {};
+    d.systems.forEach(s => {
+      sc[s.id] = s.count || 0;
+      sqm[s.id] = s.id;
+      slm[s.id] = s.short || s.name;
+      (s.wheelIds || []).forEach(wid => {
+        sc[wid] = s.count || 0;
+        sqm[wid] = s.id;
+        slm[wid] = s.short || s.name;
+      });
+      (s.classes || []).forEach(c => { if (c.count > 0) cc[c.id] = c.count; });
+    });
+    QUIZ_META.sysCounts = sc;
+    QUIZ_META.sysQuizMap = sqm;
+    QUIZ_META.sysLabelMap = slm;
+    QUIZ_META.clsCounts = cc;
+    const hb = document.getElementById("hero-quiz-btn");
+    if (hb) hb.textContent = `📝 Practice Quiz (${QUIZ_META.total})`;
+    renderPracticeStrip();
+  })
+  .catch(() => {});
+
+// Support returning from quiz.html via ?system=<id>&class=<id>
+(function applyWheelUrlParams() {
+  try {
+    const p = new URLSearchParams(location.search);
+    const sysId = (p.get("system") || "").trim().toLowerCase();
+    const clsId = (p.get("class") || "").trim().toLowerCase();
+    if (sysId) {
+      const uIdx = ALL_UNITS.findIndex(u => u.id.toLowerCase() === sysId);
+      if (uIdx >= 0) {
+        state.unitIdx = uIdx;
+        state.classIdx = 0;
+        state.drugIdx = 0;
+        if (clsId) {
+          const cIdx = ALL_UNITS[uIdx].classes.findIndex(c => c.id.toLowerCase() === clsId);
+          if (cIdx >= 0) state.classIdx = cIdx;
+        }
+      }
+    }
+  } catch(e) {}
+})();
+
 renderAll();
 selectDrug(state.drugIdx, true, false);
+
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase_client.js"></script>
+<script src="auth_ui.js"></script>
+<script src="certificates.js"></script>
 </body>
 </html>
