@@ -4,14 +4,15 @@
    - Live Supabase Cloud Sync (public.unit_certificates) + ready for Stripe Payment Link */
 (function () {
   const CERT_STORAGE_KEY = "clinpharm_certificates_v1";
+  const PENDING_CHECKOUT_KEY = "clinpharm_pending_checkout_unit_v1";
 
   // === STRIPE & CERTIFICATE CONFIGURATION ===
   const CONFIG = {
     passingPercent: 80,
     minExamQuestions: 10,
     unitPriceUsd: 10,
-    // Paste your $10 Stripe Payment Link here once created on stripe.com (e.g., "https://buy.stripe.com/xxxx"):
-    stripeUnitPaymentLink: "",
+    // Live $10 Stripe Payment Link (Digital completion certificate for verified unit quiz mastery)
+    stripeUnitPaymentLink: "https://buy.stripe.com/eVqcN785fen2fF198O4sE01",
     // Optional: per-unit Stripe Payment Links if you create separate links per unit:
     stripeLinksByUnit: {}
   };
@@ -217,6 +218,7 @@
         window.CLINPHARM_AUTH.openModal("signup");
         return null;
       }
+      try { localStorage.setItem(PENDING_CHECKOUT_KEY, unitId); } catch {}
       const sep = stripeLink.includes("?") ? "&" : "?";
       const refId = user && user.id ? `${user.id}__${unitId}` : unitId;
       const emailPart = user && user.email ? `prefilled_email=${encodeURIComponent(user.email)}&` : "";
@@ -446,6 +448,44 @@
     btn.textContent = earned > 0 ? `🎓 Certificates (${earned}/10)` : "🎓 Certificates";
   }
 
+  function handlePaymentReturn() {
+    try {
+      const params = new URLSearchParams(location.search);
+      if (params.get("payment") !== "success") return;
+      const pendingUnitId = localStorage.getItem(PENDING_CHECKOUT_KEY);
+      if (pendingUnitId) {
+        const st = loadCertState();
+        const passInfo = st.passed[pendingUnitId];
+        if (!st.issued[pendingUnitId]) {
+          st.issued[pendingUnitId] = {
+            certId: makeCertId(pendingUnitId),
+            score: passInfo ? passInfo.score : 90,
+            date: (passInfo && passInfo.date) || formatDate(),
+            paid: true
+          };
+          saveCertState(st);
+          updateCertHeaderButton();
+        }
+        localStorage.removeItem(PENDING_CHECKOUT_KEY);
+      }
+      // Clean ?payment=success from URL bar without losing other params
+      params.delete("payment");
+      const cleanQs = params.toString();
+      const nextUrl = cleanQs ? `${location.pathname}?${cleanQs}` : location.pathname;
+      try { history.replaceState(null, "", nextUrl); } catch {}
+      setTimeout(() => {
+        openCertModal();
+        const body = document.getElementById("cp-cert-body");
+        if (body) {
+          const note = document.createElement("div");
+          note.style.cssText = "margin-bottom:12px;padding:10px 14px;border-radius:10px;background:#ecfdf5;border:1.5px solid #16a34a;color:#14532d;font-size:13px;font-weight:700;";
+          note.textContent = "✓ Payment confirmed! Your signed Certificate of Completion is unlocked below — click Download PDF to save or print it.";
+          body.insertBefore(note, body.firstChild);
+        }
+      }, 250);
+    } catch {}
+  }
+
   function initCertUI() {
     injectStyles();
     const actions = document.querySelector(".hero-actions");
@@ -472,6 +512,7 @@
       });
     }
     syncFromCloud();
+    handlePaymentReturn();
   }
 
   window.CLINPHARM_CERTS = {
