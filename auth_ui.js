@@ -1,16 +1,21 @@
 /* Shared Universal Account UI (Sign In / Create Account / Forgot Password / Profile / Sign Out)
+   + 5-Activity Free Preview Gate (100% Free Registration — like Coursera/edX)
    Syncs seamlessly between index.html (Drug Wheel) and quiz.html (Practice Quiz Bank).
    Powered by live Supabase Auth + public.profiles with graceful offline browser fallback. */
 (function () {
   const USERS_KEY = "clinpharm_users_v1";
   const SESSION_KEY = "clinpharm_active_user_v1";
   const PROGRESS_KEY = "drhasan_pharm_quiz_progress_v1";
+  const GUEST_COUNT_KEY = "clinpharm_guest_actions_v1";
+  const PENDING_CONFIRM_KEY = "clinpharm_pending_confirm_v1";
+  const FREE_ACTIVITY_LIMIT = 10;
 
   const sbWrap = window.CLINPHARM_SUPABASE || {};
   const sb = sbWrap.ready ? sbWrap.client : null;
 
   let cloudUser = null; // { id, name, email, discipline, mode: "cloud" }
   let modalMode = "signin"; // "signin" | "signup" | "reset" | "update_password"
+  let gateMode = false; // true when guest hits FREE_ACTIVITY_LIMIT and must register/sign in
   const listeners = [];
 
   function esc(s) {
@@ -56,8 +61,91 @@
     return getLocalActiveUser();
   }
 
+  function getGuestCount() {
+    try {
+      const n = parseInt(localStorage.getItem(GUEST_COUNT_KEY) || "0", 10);
+      return Number.isFinite(n) && n > 0 ? n : 0;
+    } catch { return 0; }
+  }
+
+  function setGuestCount(n) {
+    try { localStorage.setItem(GUEST_COUNT_KEY, String(Math.max(0, n))); } catch {}
+  }
+
+  function isUnlocked() {
+    if (getActiveUser()) return true;
+    try {
+      if (sessionStorage.getItem(PENDING_CONFIRM_KEY) === "1") return true;
+    } catch {}
+    return false;
+  }
+
+  function showPreviewToast(text) {
+    let toast = document.getElementById("cp-preview-toast");
+    if (!toast) {
+      toast = document.createElement("div");
+      toast.id = "cp-preview-toast";
+      toast.className = "cp-preview-toast";
+      document.body.appendChild(toast);
+    }
+    toast.innerHTML = text;
+    toast.classList.add("show");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => toast.classList.remove("show"), 4200);
+  }
+
+  // Returns true if user may proceed; if guest reached limit, opens free Sign-Up Gate and returns false
+  function checkGate() {
+    if (isUnlocked()) return true;
+    if (getGuestCount() >= FREE_ACTIVITY_LIMIT) {
+      openGateModal();
+      return false;
+    }
+    return true;
+  }
+
+  // Records 1 guest activity (no-op if signed in). Shows gentle heads-up near limit.
+  function recordActivity() {
+    if (isUnlocked()) return { allowed: true, count: 0, limit: FREE_ACTIVITY_LIMIT };
+    const next = getGuestCount() + 1;
+    setGuestCount(next);
+    if (next === FREE_ACTIVITY_LIMIT - 1) {
+      showPreviewToast(
+        `✨ Free preview: <strong>${next} of ${FREE_ACTIVITY_LIMIT}</strong> activities used — <button type="button" class="cp-toast-btn" onclick="window.CLINPHARM_AUTH.openModal('signup')">Create Free Account</button> for unlimited access.`
+      );
+    } else if (next === FREE_ACTIVITY_LIMIT) {
+      showPreviewToast(
+        `🎓 Final free preview activity (<strong>${next}/${FREE_ACTIVITY_LIMIT}</strong>) — sign up free next to continue unlimited practice &amp; save progress!`
+      );
+    }
+    return { allowed: true, count: next, limit: FREE_ACTIVITY_LIMIT };
+  }
+
+  // Atomic check + record for click-driven interactions (e.g. Drug Wheel tabs/spokes)
+  function gateAndRecord() {
+    if (isUnlocked()) return true;
+    if (getGuestCount() >= FREE_ACTIVITY_LIMIT) {
+      openGateModal();
+      return false;
+    }
+    recordActivity();
+    return true;
+  }
+
+  function openGateModal() {
+    gateMode = true;
+    modalMode = "signup";
+    const bd = ensureModal();
+    renderModalBody();
+    bd.classList.add("open");
+  }
+
   function notifyListeners() {
     const u = getActiveUser();
+    if (u) {
+      gateMode = false;
+      try { sessionStorage.removeItem(PENDING_CONFIRM_KEY); } catch {}
+    }
     listeners.forEach((fn) => {
       try { fn(u); } catch {}
     });
@@ -103,7 +191,6 @@
         if (prof.full_name) fullName = prof.full_name;
         if (prof.discipline) discipline = prof.discipline;
       } else {
-        // Ensure profile row exists if user signed up before trigger was added
         await sb.from("profiles").upsert({
           id: authUser.id,
           full_name: fullName,
@@ -120,6 +207,7 @@
       discipline: discipline,
       mode: "cloud"
     };
+    gateMode = false;
     updateHeaderButton();
     notifyListeners();
     return cloudUser;
@@ -147,19 +235,19 @@
       .btn-auth-hero.signed-in:hover { background: #fde68a; color: #451a03; }
       .cp-auth-backdrop {
         position: fixed; inset: 0; z-index: 9999;
-        background: rgba(15, 23, 42, 0.62);
-        backdrop-filter: blur(3px);
+        background: rgba(15, 23, 42, 0.68);
+        backdrop-filter: blur(4px);
         display: none; align-items: center; justify-content: center;
         padding: 16px;
       }
       .cp-auth-backdrop.open { display: flex; }
       .cp-auth-modal {
-        width: 100%; max-width: 440px;
+        width: 100%; max-width: 450px;
         background: var(--ui-surface, #ffffff);
         color: var(--ui-text, #1e293b);
         border: 1px solid var(--ui-border, #cbd5e1);
         border-radius: 16px;
-        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.38);
         overflow: hidden;
         font-family: inherit;
       }
@@ -177,7 +265,18 @@
         cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
       }
       .cp-auth-close:hover { background: rgba(255,255,255,0.28); }
-      .cp-auth-body { padding: 18px 20px 20px; }
+      .cp-auth-body { padding: 18px 20px 20px; max-height: 82vh; overflow-y: auto; }
+      .cp-gate-banner {
+        background: linear-gradient(135deg, #ecfdf5 0%, #fef9c3 100%);
+        border: 1.5px solid #16a34a;
+        color: #14532d;
+        border-radius: 11px;
+        padding: 11px 13px;
+        margin-bottom: 13px;
+        font-size: 12.6px;
+        line-height: 1.45;
+      }
+      .cp-gate-banner strong { display: block; font-size: 13.5px; color: #0f2942; margin-bottom: 2px; }
       .cp-auth-tabs {
         display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
         background: var(--ui-surface-alt, #f8fafc);
@@ -214,13 +313,13 @@
       .cp-auth-submit:hover { filter: brightness(1.08); }
       .cp-auth-submit:disabled { opacity: 0.65; cursor: wait; }
       .cp-auth-msg {
-        margin-top: 10px; padding: 8px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 600;
+        margin-top: 10px; padding: 9px 11px; border-radius: 8px; font-size: 12.5px; font-weight: 600;
         display: none; line-height: 1.45;
       }
       .cp-auth-msg.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
       .cp-auth-msg.ok  { display: block; background: #ecfdf5; color: #14532d; border: 1px solid #86efac; }
       .cp-auth-note {
-        margin-top: 12px; font-size: 11.5px; color: var(--ui-muted, #475569);
+        margin-top: 11px; font-size: 11.4px; color: var(--ui-muted, #475569);
         line-height: 1.45; text-align: center;
       }
       .cp-sync-pill {
@@ -259,6 +358,20 @@
         font-size: 13px; font-weight: 800; cursor: pointer;
       }
       .cp-btn-logout:hover { background: #fef2f2; }
+      .cp-preview-toast {
+        position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%) translateY(20px);
+        z-index: 9990; opacity: 0; pointer-events: none;
+        background: #0f2942; color: #ffffff; border: 1.5px solid #fbbf24;
+        border-radius: 999px; padding: 9px 18px; font-size: 12.8px; font-weight: 600;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+        transition: opacity 0.22s ease, transform 0.22s ease;
+        max-width: 92vw; text-align: center;
+      }
+      .cp-preview-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+      .cp-toast-btn {
+        background: #fde047; color: #0f2942; border: none; border-radius: 999px;
+        padding: 3px 10px; font-size: 12px; font-weight: 800; cursor: pointer; margin: 0 3px;
+      }
     `;
     document.head.appendChild(style);
   }
@@ -279,11 +392,13 @@
       </div>
       <div class="cp-auth-body" id="cp-auth-body"></div>
     </div>`;
-    bd.addEventListener("click", (e) => { if (e.target === bd) closeModal(); });
+    bd.addEventListener("click", (e) => {
+      if (e.target === bd && !gateMode) closeModal();
+    });
     document.body.appendChild(bd);
-    document.getElementById("cp-auth-close").onclick = closeModal;
+    document.getElementById("cp-auth-close").onclick = () => { if (!gateMode) closeModal(); };
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && bd.classList.contains("open")) closeModal();
+      if (e.key === "Escape" && bd.classList.contains("open") && !gateMode) closeModal();
     });
     return bd;
   }
@@ -291,13 +406,18 @@
   function closeModal() {
     const bd = document.getElementById("cp-auth-backdrop");
     if (bd) bd.classList.remove("open");
+    gateMode = false;
   }
 
   function renderModalBody() {
     const body = document.getElementById("cp-auth-body");
     const title = document.getElementById("cp-auth-title");
+    const closeBtn = document.getElementById("cp-auth-close");
     if (!body) return;
     const user = getActiveUser();
+
+    // Hide close button while guest gate requires free registration
+    if (closeBtn) closeBtn.style.display = (gateMode && !user) ? "none" : "inline-flex";
 
     // Password recovery completion screen (after clicking email reset link)
     if (modalMode === "update_password" && sb) {
@@ -350,7 +470,7 @@
           <div class="cp-profile-name">👤 ${esc(user.name)}</div>
           <div class="cp-profile-meta">${esc(user.email)}</div>
           <div class="cp-profile-meta" style="margin-top:4px;font-weight:700;">${esc(user.discipline || "Healthcare Graduate Learner")}</div>
-          <span class="cp-sync-pill">${user.mode === "cloud" ? "☁️ Global Cloud Account Active" : "💾 Local Browser Mode"}</span>
+          <span class="cp-sync-pill">${user.mode === "cloud" ? "☁️ Global Cloud Account Active — Unlimited Free Access" : "💾 Local Browser Mode"}</span>
         </div>
         <div class="cp-profile-stats">
           <div class="cp-stat-box">
@@ -378,6 +498,7 @@
         } else {
           setLocalActiveEmail(null);
         }
+        try { sessionStorage.removeItem(PENDING_CONFIRM_KEY); } catch {}
         updateHeaderButton();
         notifyListeners();
         closeModal();
@@ -447,6 +568,7 @@
         users[email].passHash = simpleHash(email + ":" + newPass);
         saveLocalUsers(users);
         setLocalActiveEmail(email);
+        gateMode = false;
         updateHeaderButton();
         notifyListeners();
         msg.className = "cp-auth-msg ok";
@@ -456,11 +578,21 @@
       return;
     }
 
-    title.textContent = modalMode === "signup" ? "Create Free Account" : "Sign In";
+    title.textContent = gateMode
+      ? "Create a Free Account to Continue"
+      : (modalMode === "signup" ? "Create Free Account" : "Sign In");
+
+    const gateBannerHtml = gateMode ? `
+      <div class="cp-gate-banner">
+        <strong>🎓 You've completed your ${FREE_ACTIVITY_LIMIT} free preview activities!</strong>
+        Create a <b>100% FREE</b> learner account (takes 15 seconds — no payment required) to unlock unlimited access to the Interactive Drug Wheel and all 1,094 Practice Questions, and save your progress across devices.
+      </div>` : "";
+
     body.innerHTML = `
+      ${gateBannerHtml}
       <div class="cp-auth-tabs">
         <button class="cp-auth-tab ${modalMode === "signin" ? "active" : ""}" id="cp-tab-signin">Sign In</button>
-        <button class="cp-auth-tab ${modalMode === "signup" ? "active" : ""}" id="cp-tab-signup">Create Account</button>
+        <button class="cp-auth-tab ${modalMode === "signup" ? "active" : ""}" id="cp-tab-signup">Create Free Account</button>
       </div>
       <form id="cp-auth-form">
         ${modalMode === "signup" ? `
@@ -490,14 +622,12 @@
         </div>
         ${modalMode === "signin" ? `<div class="cp-forgot-row"><button type="button" class="cp-link-btn" id="cp-forgot-btn">Forgot password?</button></div>` : ""}
         <button type="submit" class="cp-auth-submit" id="cp-auth-submit-btn">
-          ${modalMode === "signup" ? "Create Free Account" : "Sign In"}
+          ${modalMode === "signup" ? "Create 100% Free Account & Continue" : "Sign In & Continue"}
         </button>
         <div class="cp-auth-msg" id="cp-auth-msg"></div>
       </form>
       <div class="cp-auth-note">
-        ${sb
-          ? "100% free for all healthcare learners worldwide. Secured with encrypted cloud sync for your 10-Unit Certificates."
-          : "100% free for all healthcare learners worldwide. Currently running in offline browser mode."}
+        🔒 <strong>Privacy Notice:</strong> Your name, discipline, and email are used solely for your free learning account, progress sync, and optional certificate verification — never sold or shared with third-party marketers.
       </div>`;
 
     document.getElementById("cp-tab-signin").onclick = () => { modalMode = "signin"; renderModalBody(); };
@@ -543,11 +673,16 @@
             if (data && data.session && data.user) {
               await hydrateCloudUser(data.user);
               msg.className = "cp-auth-msg ok";
-              msg.textContent = `Welcome, ${name}! Your global account is active.`;
-              setTimeout(() => renderModalBody(), 550);
+              msg.textContent = `Welcome, ${name}! Your free global account is active.`;
+              setTimeout(() => closeModal(), 650);
             } else {
+              try { sessionStorage.setItem(PENDING_CONFIRM_KEY, "1"); } catch {}
+              gateMode = false;
+              if (closeBtn) closeBtn.style.display = "inline-flex";
               msg.className = "cp-auth-msg ok";
-              msg.textContent = `Account created for ${name}! Please check your email inbox and click the confirmation link, then sign in.`;
+              msg.innerHTML =
+                `✓ Account created for <strong>${esc(name)}</strong>! Please check your email inbox and click the verification link.<br>` +
+                `<button type="button" class="cp-auth-submit" style="margin-top:8px;background:#15803d;" onclick="document.getElementById('cp-auth-backdrop').classList.remove('open')">Continue Learning While Confirming →</button>`;
             }
           } else {
             const { data, error } = await sb.auth.signInWithPassword({ email, password: pass });
@@ -586,19 +721,21 @@
         users[email] = { name, email, discipline, passHash: simpleHash(email + ":" + pass), createdAt: new Date().toISOString() };
         saveLocalUsers(users);
         setLocalActiveEmail(email);
+        gateMode = false;
         updateHeaderButton();
         notifyListeners();
         msg.className = "cp-auth-msg ok";
-        msg.textContent = `Welcome, ${name}! Your account is active.`;
-        setTimeout(() => renderModalBody(), 550);
+        msg.textContent = `Welcome, ${name}! Your free account is active.`;
+        setTimeout(() => closeModal(), 650);
       } else {
         const u = users[email];
         if (!u || u.passHash !== simpleHash(email + ":" + pass)) {
           msg.className = "cp-auth-msg err";
-          msg.textContent = "Email or password not found on this device. Click Create Account if you're new.";
+          msg.textContent = "Email or password not found on this device. Click Create Free Account if you're new.";
           return;
         }
         setLocalActiveEmail(email);
+        gateMode = false;
         updateHeaderButton();
         notifyListeners();
         closeModal();
@@ -607,6 +744,7 @@
   }
 
   function openModal(mode) {
+    gateMode = false;
     if (mode) modalMode = mode;
     const bd = ensureModal();
     renderModalBody();
@@ -669,8 +807,12 @@
   }
 
   window.CLINPHARM_AUTH = {
+    FREE_ACTIVITY_LIMIT,
     getUser: getActiveUser,
     openModal: openModal,
+    checkGate: checkGate,
+    recordActivity: recordActivity,
+    gateAndRecord: gateAndRecord,
     onChange: (fn) => { if (typeof fn === "function") listeners.push(fn); }
   };
 

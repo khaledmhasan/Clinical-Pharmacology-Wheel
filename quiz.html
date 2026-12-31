@@ -676,6 +676,7 @@
           <option value="10">10-Question Block</option>
           <option value="20" selected>20-Question Block</option>
           <option value="40">40-Question Block</option>
+          <option value="cert50">🎓 Certificate Exam (50% of Unit)</option>
         </select>
         <label style="font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;gap:5px;cursor:pointer;">
           <input type="checkbox" id="shuffle-chk" checked onchange="rebuildSession()" /> Shuffle
@@ -765,8 +766,9 @@
     © 2026 Dr. Khaled Muhsen Hasan, MD, MS, PhD • Educational use only — not medical advice. •
     <a href="index.html" style="color:inherit;font-weight:700;">Interactive Clinical Pharmacology Drug Wheel</a> •
     <a href="https://www.youtube.com/@AcdemicEducation" target="_blank" rel="noopener noreferrer" style="color:inherit;font-weight:700;">YouTube Lectures (@AcdemicEducation)</a>
-    <div style="margin-top:8px;padding:7px 12px;border-radius:8px;border:1px solid var(--ui-border);background:var(--ui-surface);font-size:11.5px;line-height:1.45;max-width:960px;margin-left:auto;margin-right:auto;">
-      <strong>Independent Educational Resource Notice:</strong> This website and its optional completion certificates are independent, open-access educational resources authored solely by Dr. Khaled Muhsen Hasan on personal time and personal platforms. They are not affiliated with, sponsored by, endorsed by, or conferring academic credit or CME from any university or accrediting body.
+    <div style="margin-top:8px;padding:8px 13px;border-radius:8px;border:1px solid var(--ui-border);background:var(--ui-surface);font-size:11.5px;line-height:1.48;max-width:960px;margin-left:auto;margin-right:auto;text-align:left;">
+      <div><strong>Independent Educational Resource Notice:</strong> This website and its optional completion certificates are independent, open-access educational resources authored solely by Dr. Khaled Muhsen Hasan on personal time and personal platforms. They are not affiliated with, sponsored by, endorsed by, or conferring academic credit or CME from any university or accrediting body.</div>
+      <div style="margin-top:5px;padding-top:5px;border-top:1px dashed var(--ui-border);"><strong>Privacy &amp; Learner Data Notice:</strong> Free account registration collects your name, healthcare discipline, and email address solely to verify your learner profile, save quiz progress across devices, and issue optional verified Certificates of Completion. Passwords are encrypted via Supabase Auth, optional payments are processed securely by Stripe (card details are never stored on this site), and learner data is never sold or shared with third-party marketers.</div>
     </div>
   </div>
 </div>
@@ -1072,13 +1074,36 @@ function renderContextBanner(totalMatching) {
       scopeText += ` › ${appState.topic}`;
     }
   }
+  const reqQs = sys ? Math.ceil(sys.count * 0.5) : 0;
+  const isCertBlock = sys && appState.mode === "exam" && document.getElementById("block-size").value === "cert50" && !appState.wheelClassId && !appState.search;
   banner.style.display = "flex";
   banner.innerHTML =
-    `<div><strong>Active Filter:</strong> ${esc(scopeText)} • <strong>${totalMatching}</strong> matching question${totalMatching === 1 ? "" : "s"}</div>` +
+    `<div><strong>${isCertBlock ? "🎓 Official Certificate Exam:" : "Active Filter:"}</strong> ${esc(scopeText)} • <strong>${isCertBlock ? `${reqQs} randomized questions (50% of ${sys.count}-Q bank • Exam Mode • ≥80% to pass)` : `${totalMatching} matching question${totalMatching === 1 ? "" : "s"}`}</strong></div>` +
     `<div style="display:flex;gap:8px;flex-wrap:wrap;">` +
+    (sys && !isCertBlock ? `<button class="btn" style="padding:4px 10px;font-size:12px;background:#b45309;border-color:#b45309;color:#fff;font-weight:800;" onclick="startCertificateExam('${esc(sys.id)}')">🎓 Take Certificate Exam (${reqQs} Qs)</button>` : "") +
     (appState.wheelClassId && sys ? `<button class="btn" style="padding:4px 10px;font-size:12px;" onclick="appState.wheelClassId='';renderTopicBar();rebuildSession();">Practice All ${esc(sys.short)} (${sys.count})</button>` : "") +
     `<button class="btn" style="padding:4px 10px;font-size:12px;" onclick="clearFilters()">Reset Filters</button>` +
     `</div>`;
+}
+
+function startCertificateExam(unitId) {
+  if (unitId && SYS_MAP[unitId]) {
+    appState.systemId = unitId;
+  }
+  appState.topic = "all";
+  appState.wheelClassId = "";
+  appState.search = "";
+  document.getElementById("search-box").value = "";
+  document.getElementById("filter-subset").value = "all";
+  document.getElementById("shuffle-chk").checked = true;
+  document.getElementById("block-size").value = "cert50";
+  appState.mode = "exam";
+  document.getElementById("mode-study").classList.remove("active");
+  document.getElementById("mode-exam").classList.add("active");
+  document.getElementById("mode-pill").textContent = "Exam Mode";
+  renderSystemTabs();
+  renderTopicBar();
+  rebuildSession(true);
 }
 
 function rebuildSession(forceReshuffle = false) {
@@ -1115,7 +1140,11 @@ function rebuildSession(forceReshuffle = false) {
     pool = shuffleArr(pool);
   }
   const sz = document.getElementById("block-size").value;
-  if (sz !== "all") {
+  if (sz === "cert50") {
+    const sys = SYS_MAP[appState.systemId];
+    const targetCnt = sys ? Math.ceil(sys.count * 0.5) : Math.ceil(pool.length * 0.5);
+    pool = pool.slice(0, targetCnt);
+  } else if (sz !== "all") {
     pool = pool.slice(0, parseInt(sz, 10));
   }
 
@@ -1241,7 +1270,10 @@ function renderQuestion() {
   document.getElementById("yt-topic-btn").href = `https://www.youtube.com/@AcdemicEducation/search?query=${ytQ}`;
 }
 
+const _countedQuizIds = new Set();
+
 function onOptionClick(optIdx) {
+  if (window.CLINPHARM_AUTH && !window.CLINPHARM_AUTH.checkGate()) return;
   const q = appState.block[appState.idx];
   const cur = appState.responses[q.id] || { selected: [], submitted: false, isCorrect: false };
   if (cur.submitted && appState.mode === "study") return;
@@ -1262,6 +1294,10 @@ function onOptionClick(optIdx) {
     } else {
       cur.submitted = true;
       cur.isCorrect = evaluateCorrect(q, cur.selected);
+      if (window.CLINPHARM_AUTH && !_countedQuizIds.has(q.id)) {
+        _countedQuizIds.add(q.id);
+        window.CLINPHARM_AUTH.recordActivity();
+      }
       renderQuestion();
     }
   }
@@ -1275,12 +1311,17 @@ function evaluateCorrect(q, selected) {
 }
 
 function submitCurrentAnswer() {
+  if (window.CLINPHARM_AUTH && !window.CLINPHARM_AUTH.checkGate()) return;
   const q = appState.block[appState.idx];
   const cur = appState.responses[q.id] || { selected: [], submitted: false, isCorrect: false };
   if (!cur.selected.length) return;
   cur.submitted = true;
   cur.isCorrect = evaluateCorrect(q, cur.selected);
   appState.responses[q.id] = cur;
+  if (window.CLINPHARM_AUTH && !_countedQuizIds.has(q.id)) {
+    _countedQuizIds.add(q.id);
+    window.CLINPHARM_AUTH.recordActivity();
+  }
 
   // Track persistent missed/mastered
   const missed = new Set(appState.history.missed || []);
@@ -1300,12 +1341,17 @@ function submitCurrentAnswer() {
 }
 
 function revealAnswer() {
+  if (window.CLINPHARM_AUTH && !window.CLINPHARM_AUTH.checkGate()) return;
   const q = appState.block[appState.idx];
   const cur = appState.responses[q.id] || { selected: [], submitted: false, isCorrect: false };
   cur.submitted = true;
   cur.isCorrect = false;
   appState.responses[q.id] = cur;
   appState.streak = 0;
+  if (window.CLINPHARM_AUTH && !_countedQuizIds.has(q.id)) {
+    _countedQuizIds.add(q.id);
+    window.CLINPHARM_AUTH.recordActivity();
+  }
   renderQuestion();
 }
 
@@ -1317,6 +1363,7 @@ function goPrev() {
 }
 
 function goNext() {
+  if (window.CLINPHARM_AUTH && !window.CLINPHARM_AUTH.checkGate()) return;
   if (appState.idx < appState.block.length - 1) {
     appState.idx++;
     renderQuestion();
@@ -1359,7 +1406,7 @@ function finishBlock() {
     <div class="summary-card"><div class="summary-val">${(appState.history.mastered || []).length}</div><div class="summary-lbl">Total Mastered</div></div>
   `;
 
-  // Automatic Unit Certificate eligibility check (>=80% on >=10 questions of a specific unit)
+  // Automatic Unit Certificate eligibility check (Exam Mode + >=50% of unit bank + >=80% score)
   const cb = document.getElementById("cert-banner");
   if (cb && window.CLINPHARM_CERTS && appState.systemId && appState.systemId !== "all") {
     const res = window.CLINPHARM_CERTS.recordUnitAttempt(appState.systemId, correct, total, appState.mode);
@@ -1370,22 +1417,32 @@ function finishBlock() {
       cb.style.justifyContent = "space-between";
       cb.style.gap = "10px";
       cb.innerHTML =
-        `<div><div style="font-size:15px;font-weight:900;color:#0f2942;">🎓 Unit Mastery Achieved — ${esc(res.unit.name)} (${res.pct}%)</div>` +
-        `<div style="font-size:12.8px;color:var(--ui-muted);margin-top:2px;">You passed the ≥80% mastery standard! Claim your signed Unit Certificate ($10) — earn all 10 units to receive the Comprehensive Certificate FREE.</div></div>` +
+        `<div><div style="font-size:15px;font-weight:900;color:#0f2942;">🎓 Unit Mastery Achieved — ${esc(res.unit.name)} (${res.pct}% on ${total} Exam Qs)</div>` +
+        `<div style="font-size:12.8px;color:var(--ui-muted);margin-top:2px;">You passed the 50% Exam Mode mastery standard (≥80%)! Claim your signed Unit Certificate ($10) — earn all 10 units to receive the Comprehensive Certificate FREE.</div></div>` +
         `<div style="display:flex;gap:8px;flex-wrap:wrap;">` +
         `<button class="btn btn-primary" style="background:#b45309;border-color:#b45309;" onclick="window.CLINPHARM_CERTS.issueUnit('${esc(res.unit.id)}')">🎓 ${res.alreadyIssued ? "Download Certificate PDF" : "Claim Unit Certificate ($10)"}</button>` +
         `<button class="btn" onclick="window.CLINPHARM_CERTS.openModal()">View All 10 Units</button>` +
         `</div>`;
     } else if (res && res.unit) {
+      const reqQs = res.requiredQuestions || Math.ceil(res.unit.count * 0.5);
+      let reason = `To qualify for your signed ${res.unit.short} Certificate ($10), score ≥80% in Exam Mode on a ${reqQs}-question block (50% of the ${res.unit.count}-question unit bank).`;
+      if (res.needExamMode) {
+        reason = `Great Study Mode practice (${res.pct}%)! To earn your signed ${res.unit.short} Certificate ($10), switch to Exam Mode and score ≥80% on a ${reqQs}-question block (50% of the ${res.unit.count}-Q bank).`;
+      } else if (res.needMoreQuestions) {
+        reason = `You completed ${total} questions (${res.pct}%). To qualify for your signed ${res.unit.short} Certificate ($10), pass a ${reqQs}-question Exam Mode block (50% of the ${res.unit.count}-Q bank) with ≥80%.`;
+      }
       cb.style.display = "flex";
       cb.style.flexWrap = "wrap";
       cb.style.alignItems = "center";
       cb.style.justifyContent = "space-between";
       cb.style.gap = "10px";
       cb.innerHTML =
-        `<div><div style="font-size:13.5px;font-weight:800;">🎓 Certificate Progress — ${esc(res.unit.name)}</div>` +
-        `<div style="font-size:12.5px;color:var(--ui-muted);">Score ≥80% on a block of at least 10 questions in this unit to qualify for your signed Unit Certificate ($10).</div></div>` +
-        `<button class="btn" onclick="window.CLINPHARM_CERTS.openModal()">View Certificates</button>`;
+        `<div><div style="font-size:13.5px;font-weight:800;">🎓 Certificate Standard — ${esc(res.unit.name)}</div>` +
+        `<div style="font-size:12.5px;color:var(--ui-muted);">${esc(reason)}</div></div>` +
+        `<div style="display:flex;gap:8px;flex-wrap:wrap;">` +
+        `<button class="btn btn-primary" style="background:#b45309;border-color:#b45309;" onclick="startCertificateExam('${esc(res.unit.id)}')">🎓 Start ${reqQs}-Q Certificate Exam →</button>` +
+        `<button class="btn" onclick="window.CLINPHARM_CERTS.openModal()">View Certificates</button>` +
+        `</div>`;
     } else {
       cb.style.display = "none";
     }
@@ -1480,9 +1537,14 @@ async function init() {
     if (hqb) hqb.textContent = `📝 Practice Quiz (${DATA.meta.totalQuestions})`;
 
     readInitialParams();
-    renderSystemTabs();
-    renderTopicBar();
-    rebuildSession();
+    const urlParams = new URLSearchParams(location.search);
+    if (urlParams.get("cert") === "1" && appState.systemId && appState.systemId !== "all") {
+      startCertificateExam(appState.systemId);
+    } else {
+      renderSystemTabs();
+      renderTopicBar();
+      rebuildSession();
+    }
   } catch (err) {
     document.getElementById("loading-msg").innerHTML =
       `Could not load <code>questions.json</code> (${esc(err.message)}).<br>` +
@@ -1493,8 +1555,8 @@ async function init() {
 init();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="supabase_client.js"></script>
-<script src="auth_ui.js"></script>
-<script src="certificates.js"></script>
+<script src="supabase_client.js?v=2"></script>
+<script src="auth_ui.js?v=2"></script>
+<script src="certificates.js?v=2"></script>
 </body>
 </html>
